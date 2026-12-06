@@ -27,6 +27,10 @@ color-by-numbers/
   index.html                     App support page
   privacy.html                   Privacy Policy
   terms.html                     Terms of Service
+timer-reminder/
+  index.html                     App support page
+  privacy.html                   Privacy Policy
+  terms.html                     Terms of Service
 mantel/
   index.html                     App support page
   privacy.html                   Privacy Policy
