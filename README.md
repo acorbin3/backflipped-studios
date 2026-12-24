@@ -31,6 +31,11 @@ timer-reminder/
   index.html                     App support page
   privacy.html                   Privacy Policy
   terms.html                     Terms of Service
+piano-pals/
+  index.html                     App support page
+  privacy.html                   Privacy Policy
+  terms.html                     Terms of Use
+  icon.png                       App icon
 mantel/
   index.html                     App support page
   privacy.html                   Privacy Policy
