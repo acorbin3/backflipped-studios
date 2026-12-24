@@ -1,0 +1,104 @@
+# Timer Reminder
+
+> Repeating reminders for medication, water or anything else, at an interval you choose.
+
+Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free, with no ads, no purchases and no account. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.timer_reminder)
+
+## Features
+
+- [Timer Reminder overview](https://backflippedstudios.com/timer-reminder/): Set a reminder to repeat every few hours for medication, water or anything else. The alarm stays due until you answer it. Free, no ads, no account.
+- [A reminder that repeats every few hours](https://backflippedstudios.com/timer-reminder/reminder-every-few-hours/): Set a reminder to repeat every 30 minutes, every 2 hours, every 4 hours or any gap you type in. Free Android app with no ads and no account.
+- [A reminder that keeps reminding until you answer it](https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/): A due reminder fills the screen and waits for Taken, Snooze or Skip. Miss it and it is still waiting when you open the app. Free on Android.
+- [A medication reminder for the week after surgery](https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/): Keep several medicines on their own intervals after surgery. Timer Reminder alerts you on the schedule you set and logs each answer. Free on Android.
+- [Track which medicine you took when you are alternating](https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/): List two medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time and when. Free on Android, no account.
+- [A water reminder app with no ads and no account](https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/): A plain drink-water reminder at the interval you choose. No ads, no account, no subscription, and nothing leaves your phone. Free on Android.
+- [Repeating reminders with quiet hours](https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/): Set quiet hours so repeating reminders stay silent overnight. A reminder that comes due in that window alerts when it ends. Free on Android.
+
+## Guides
+
+- [How to set a reminder that repeats every few hours on Android](https://backflippedstudios.com/timer-reminder/guides/set-hourly-reminders-on-android/): Android's built-in apps repeat by day. Three ways to get a reminder every hour or every few hours instead.
+- [Interval reminders and clock-time alarms: how they differ](https://backflippedstudios.com/timer-reminder/guides/interval-reminders-vs-clock-alarms/): Clock alarms ring at set times. Interval reminders ring a set gap after the last one. When to use each.
+- [Why phone reminders get missed and how to make them harder to ignore](https://backflippedstudios.com/timer-reminder/guides/why-you-miss-phone-reminders/): Reminders fail when they are quiet, badly timed or gone after one swipe. Practical ways to fix each problem.
+- [Reminder notifications not going off on Android: what to check](https://backflippedstudios.com/timer-reminder/guides/android-reminder-notifications-not-working/): Late, silent or missing reminders on Android usually come down to four settings. Check them in this order.
+- [How to keep track of several medicines after surgery](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-medications-after-surgery/): One list from your discharge papers, one log of every dose and a reminder per medicine. How to set it up.
+- [How to keep track when you are alternating two medicines](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-alternating-medicines/): Record the name and time of every dose in one place, so the last line always shows which medicine came last.
+- [What to do when you can't remember if you took your medicine](https://backflippedstudios.com/timer-reminder/guides/cant-remember-if-i-took-my-medicine/): Do not guess. How to check, who to ask, and simple ways to leave a mark each time you take a dose.
+- [How to remember to drink water during the day](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-drink-water/): Keep water in sight, attach it to habits you already have, and add a timed nudge for the long gaps.
+- [How to keep a simple log of when you last did something](https://backflippedstudios.com/timer-reminder/guides/log-when-you-last-did-something/): Three low-effort ways to record when you last did a recurring task, and how to make the habit last.
+- [Quiet hours vs Do Not Disturb: keeping reminders silent at night](https://backflippedstudios.com/timer-reminder/guides/quiet-hours-vs-do-not-disturb/): Do Not Disturb silences the whole phone. Quiet hours hold one app's alerts. What each does to overnight reminders.
+- [How to remind yourself to stand up, stretch and take breaks](https://backflippedstudios.com/timer-reminder/guides/remind-yourself-to-take-breaks/): Pick a gap you will keep to, name the action, and choose a tool that repeats without being restarted.
+- [How to remember to give your pet its medicine](https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
+- [How to keep track of an eye drop schedule](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
+- [Things worth setting a repeating interval reminder for](https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+
+## Every N hours
+
+- [Every N hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/): Clock time charts and calculators for every 2, 3, 4, 6, 8 and 12 hours, and more.
+- [Every 2 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-2-hours/): 12 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 3 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-3-hours/): 8 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 4 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-4-hours/): 6 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 5 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-5-hours/): 4 or 5 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 6 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-6-hours/): 4 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 8 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-8-hours/): 3 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 10 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-10-hours/): 2 or 3 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 12 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-12-hours/): 2 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 24 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-24-hours/): Once a day at a fixed clock time. How that differs from once a day, and a calculator.
+- [Every 36 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-36-hours/): A day and a half: morning one time, evening the next. Calendar, weekday pattern and calculator.
+- [Every 48 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-48-hours/): Every other day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every 72 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-72-hours/): Every third day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every hour: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-hour/): 24 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 90 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-90-minutes/): 16 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 45 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-45-minutes/): 32 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 30 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-30-minutes/): 48 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 20 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-20-minutes/): 72 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 15 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-15-minutes/): 96 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+
+## Time calculators
+
+- [Time calculators for hours, intervals and schedules](https://backflippedstudios.com/timer-reminder/time-calculators/): Calculators for adding hours, hours between times, times a day and repeating schedules.
+- [What time will it be in a number of hours?](https://backflippedstudios.com/timer-reminder/time-calculators/what-time-will-it-be/): Add hours and minutes to a start time and see the clock time and the day it lands on.
+- [Hours between two times](https://backflippedstudios.com/timer-reminder/time-calculators/hours-between-two-times/): Hours and minutes between two clock times, as decimal hours too. Works across midnight.
+- [How many times a day is every N hours?](https://backflippedstudios.com/timer-reminder/time-calculators/how-many-times-a-day/): Turn an interval into a count: times in 24 hours and times while you are awake.
+- [Next time calculator](https://backflippedstudios.com/timer-reminder/time-calculators/next-time-calculator/): Last time plus an interval gives the next time and the ones after. Arithmetic only.
+- [How many hours apart is N times a day?](https://backflippedstudios.com/timer-reminder/time-calculators/times-a-day-to-hours/): Turn times a day into hours apart, around the clock or across your waking hours.
+- [Repeating schedule builder](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-schedule-builder/): Start time, interval and an end: get a printable tick-off list of every time.
+- [Countdown to a time](https://backflippedstudios.com/timer-reminder/time-calculators/countdown-to-a-time/): A live countdown in hours, minutes and seconds to any clock time, today or tomorrow.
+- [Online repeating timer](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-timer/): An interval timer in your browser that beeps every few minutes and restarts by itself.
+- [Add or subtract time](https://backflippedstudios.com/timer-reminder/time-calculators/add-or-subtract-time/): Add or subtract hours and minutes from a clock time, or total several lengths of time.
+- [Minutes to hours converter](https://backflippedstudios.com/timer-reminder/time-calculators/minutes-to-hours/): Minutes to hours and minutes, minutes to decimal hours, and back again, with a chart.
+- [Hours to days converter](https://backflippedstudios.com/timer-reminder/time-calculators/hours-to-days/): Convert hours to days and see what weekday and time a number of hours from a start lands on.
+- [24-hour time converter and chart](https://backflippedstudios.com/timer-reminder/time-calculators/24-hour-time-converter/): Convert 24-hour time to AM and PM and back, with a chart of all 24 hours.
+
+## Printable charts
+
+- [Printable charts and logs](https://backflippedstudios.com/timer-reminder/printable-charts/): Blank one-page charts and logs to print for medicines, water, habits and care routines.
+- [Printable medication log](https://backflippedstudios.com/timer-reminder/printable-charts/medication-log/): A one-page log with a line for each time a medicine is given: date, time, name, initials.
+- [Printable weekly medication chart](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-medication-chart/): One row per medicine and time, with a tick box for each day of the week.
+- [Printable log for alternating two medicines](https://backflippedstudios.com/timer-reminder/printable-charts/alternating-two-medicines-log/): Two side-by-side columns, one per medicine, to record which was given and when.
+- [Printable weekly pill organizer checklist](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-pill-organizer-checklist/): A sheet laid out like a 7-day pill box, with Filled and Taken boxes for each compartment.
+- [Printable medication list](https://backflippedstudios.com/timer-reminder/printable-charts/medication-list/): A blank one-page list of your medicines, allergies and contacts to take to appointments.
+- [Printable eye drops schedule chart](https://backflippedstudios.com/timer-reminder/printable-charts/eye-drops-schedule-chart/): A weekly chart for up to three eye drop bottles, with a circle to tick for each time.
+- [Printable pet medication log](https://backflippedstudios.com/timer-reminder/printable-charts/pet-medication-log/): A two-week chart for a pet's medicine with time and initials for each time of day.
+- [Printable daily water tracker](https://backflippedstudios.com/timer-reminder/printable-charts/daily-water-tracker/): A week of cup outlines to tick off, one row per day, with no targets.
+- [Printable habit tracker by the hour](https://backflippedstudios.com/timer-reminder/printable-charts/habit-tracker-by-the-hour/): A weekly grid with a column for every hour, for habits repeated through the day.
+- [Printable baby feeding and diaper log](https://backflippedstudios.com/timer-reminder/printable-charts/baby-feeding-and-diaper-log/): A one-page daily log with a row per hour for feeds, diapers and sleep.
+- [Printable blood pressure log](https://backflippedstudios.com/timer-reminder/printable-charts/blood-pressure-log/): Fourteen days of morning and evening readings: time, systolic, diastolic, pulse, notes.
+- [Printable temperature log](https://backflippedstudios.com/timer-reminder/printable-charts/temperature-log/): Fourteen rows for readings and medicines given, plus a blank graph you scale yourself.
+- [Printable hourly rounding and turning log](https://backflippedstudios.com/timer-reminder/printable-charts/hourly-rounding-log/): A 24-hour sheet for carers: time checked, position, toilet, drink and initials each hour.
+
+## Common questions
+
+- Is Timer Reminder free? Yes. It is free, with no ads, no purchases, no subscription and no account.
+- Is Timer Reminder available for iPhone? The Android version is on Google Play now. The iPhone and iPad version is coming soon.
+- Where is my data stored? On your device only. The app makes no network requests and has no analytics, and uninstalling it removes your reminders and history.
+- What happens if I miss a reminder? It stays due. When you open the app the alarm appears and shows how long ago it was due, so you can answer it then.
+- Is Timer Reminder a medical app? No. It is a reminder tool that is not a medical device and gives no medical advice. It reminds you at the intervals you set, so follow the instructions of your doctor or pharmacist.
+- Why did an alert arrive late or not at all? Your phone can delay or silence notifications, for example in Do Not Disturb or battery saver. Keep notifications allowed for the app, and do not rely on it as your only safeguard for critical medication.
+
+## Optional
+
+- [Full text of every page](https://backflippedstudios.com/timer-reminder/llms-full.txt)

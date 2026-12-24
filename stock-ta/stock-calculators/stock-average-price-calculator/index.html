@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock average price calculator (average down)</title>
+<meta name="description" content="Enter the shares and price of each purchase to get your average price per share, total cost and break-even. Works for averaging down or up.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Stock-TA">
+<meta property="og:title" content="Stock average price calculator (average down)">
+<meta property="og:description" content="Enter the shares and price of each purchase to get your average price per share, total cost and break-even. Works for averaging down or up.">
+<meta property="og:url" content="https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/">
+<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/", "url": "https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/", "name": "Stock average price calculator", "description": "Enter the shares and price of each purchase to get your average price per share, total cost and break-even. Works for averaging down or up.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stock-TA", "item": "https://backflippedstudios.com/stock-ta/"}, {"@type": "ListItem", "position": 2, "name": "Stock calculators", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/"}, {"@type": "ListItem", "position": 3, "name": "Stock average price calculator", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate the average price of my shares?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the shares by the price for each purchase, add those costs together, and divide by the total number of shares. Do not average the prices directly unless every purchase was the same size."}}, {"@type": "Question", "name": "Does averaging down reduce my loss?", "acceptedAnswer": {"@type": "Answer", "text": "Not at the moment you buy. The loss on the shares you already hold stays the same. Your average price drops, so the stock has less distance to cover to reach your break-even, and your position is larger."}}, {"@type": "Question", "name": "Will this match the cost basis my broker shows?", "acceptedAnswer": {"@type": "Answer", "text": "It may differ. Brokers usually track each purchase as a separate lot, include fees, and apply rules that can adjust the figures. This calculator does plain arithmetic on the numbers you enter."}}, {"@type": "Question", "name": "Can I include fees?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, by hand. Add the fee for a purchase to its cost by raising that purchase's price per share by the fee divided by the shares."}}]}</script>
+<style>
+.x-fig{margin:0;display:grid;gap:8px}
+.x-cs,.x-cp{width:100%;height:auto;display:block}
+.x-bg{fill:var(--surface);stroke:var(--line)}
+.x-band{fill:var(--tint)}
+.x-grid{stroke:var(--line);stroke-width:1}
+.x-ax{fill:var(--muted);font:500 12px var(--body)}
+.x-lab{fill:var(--ink);font:700 12.5px var(--body)}
+.x-up{fill:var(--surface);stroke:#3ddc97;stroke-width:2}
+.x-dn{fill:#ff6b6b;stroke:#ff6b6b;stroke-width:2}
+.x-wu{stroke:#3ddc97;stroke-width:2}
+.x-wd{stroke:#ff6b6b;stroke-width:2}
+.x-in .x-up{fill:var(--tint)}
+.x-lead{opacity:.62}
+.x-key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.x-key svg{width:.8em;height:1.3em;display:inline-block}
+.x-keys{display:grid;gap:4px}
+@media(max-width:480px){.x-idx{font-size:.84rem}.x-idx td,.x-idx th{padding:8px 6px}}
+.x-price{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.x-dot{fill:var(--ink)}
+.x-pl{stroke:var(--link);stroke-width:2;stroke-dasharray:6 4;fill:none}
+.x-pt{fill:var(--link);font:700 12px var(--body)}
+.x-facts li{font-size:.96rem}
+.x-formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);overflow-x:auto;line-height:1.7}
+.x-formula span{display:block;padding-left:1.6em;text-indent:-1.6em}
+.x-idx td:first-child a{font-weight:700}
+.x-hint{color:var(--muted);font-size:.9rem;margin:0}
+.x-fig figcaption{margin-top:0}
+
+.x-calc .row label{flex:1 1 9.5rem;min-width:0}
+.x-calc input,.x-calc select,.x-calc textarea{width:100%}
+.x-calc textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--strong);background:var(--surface);
+color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
+.x-sub{color:var(--soft);font-size:.98rem;margin:0}
+.x-lot{border:1.5px solid var(--strong);border-radius:12px;padding:6px 12px 12px;margin:0;min-width:0}
+.x-lot legend{font-weight:700;color:var(--ink);padding:0 6px;font-size:.92rem}
+.x-rows{display:grid;gap:12px}
+.x-num td,.x-num th{text-align:right;font-variant-numeric:tabular-nums}
+.x-num th:first-child,.x-num td:first-child{text-align:left}
+.x-tight{font-size:.84rem}
+.x-tight td,.x-tight th{padding:8px 6px}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Stock-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock-TA</a> <span aria-hidden="true">/</span> <a href="../">Stock calculators</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Stock calculators</p>
+    <h1>Stock average price calculator</h1>
+    <p class="lede">Your average price per share is the total you paid divided by the total number of shares you hold. If you bought 100 shares at $50 and 100 more at $40, you paid $9,000 for 200 shares, an average of $45. Enter each purchase below to work out yours, including when you average down.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody">
+<h2>Stock average price calculator</h2>
+<div class="tool x-calc">
+  <div class="x-rows" id="ap-rows"><fieldset class="x-lot"><legend>Purchase 1</legend><div class="row"><label for="ap-s1">Shares <input id="ap-s1" type="text" inputmode="decimal" autocomplete="off" value="100"></label><label for="ap-p1">Price per share ($) <input id="ap-p1" type="text" inputmode="decimal" autocomplete="off" value="50"></label></div></fieldset><fieldset class="x-lot"><legend>Purchase 2</legend><div class="row"><label for="ap-s2">Shares <input id="ap-s2" type="text" inputmode="decimal" autocomplete="off" value="100"></label><label for="ap-p2">Price per share ($) <input id="ap-p2" type="text" inputmode="decimal" autocomplete="off" value="40"></label></div></fieldset><fieldset class="x-lot"><legend>Purchase 3</legend><div class="row"><label for="ap-s3">Shares <input id="ap-s3" type="text" inputmode="decimal" autocomplete="off" value=""></label><label for="ap-p3">Price per share ($) <input id="ap-p3" type="text" inputmode="decimal" autocomplete="off" value=""></label></div></fieldset><fieldset class="x-lot"><legend>Purchase 4</legend><div class="row"><label for="ap-s4">Shares <input id="ap-s4" type="text" inputmode="decimal" autocomplete="off" value=""></label><label for="ap-p4">Price per share ($) <input id="ap-p4" type="text" inputmode="decimal" autocomplete="off" value=""></label></div></fieldset></div>
+  <div class="row"><button class="btn primary small" type="button" id="ap-add">Add a purchase</button></div>
+  <div class="row"><label for="ap-cur">Current price ($, optional) <input id="ap-cur" type="text" inputmode="decimal" autocomplete="off" value=""></label></div>
+  <div aria-live="polite"><p class="out" id="ap-out">Average price: $45.00 per share</p><p class="x-sub" id="ap-sub">200 shares for $9,000.00 in total.</p></div>
+</div>
+<h2>The formula</h2>
+<p class="x-formula"><span>total cost = (shares &times; price) added up over every purchase</span><span>average price = total cost &divide; total shares</span></p>
+<p>This is a weighted average. A purchase of 150 shares pulls the average three times as hard as a purchase of 50 shares, which is why you cannot simply average the prices.</p>
+<h2>Worked example</h2>
+<p>You bought 50 shares at $60 and later 150 shares at $40.</p>
+<div class="scroll"><table class="data x-num"><thead><tr><th scope="col"></th><th scope="col">Shares</th><th scope="col">Price</th><th scope="col">Cost</th></tr></thead><tbody><tr><th scope="row">Purchase 1</th><td>50</td><td>$60.00</td><td>$3,000.00</td></tr><tr><th scope="row">Purchase 2</th><td>150</td><td>$40.00</td><td>$6,000.00</td></tr><tr><th scope="row">Total</th><td>200</td><td></td><td>$9,000.00</td></tr></tbody></table></div>
+<p>Average price = $9,000 &divide; 200 = <strong>$45.00</strong>. The plain average of $60 and $40 would be $50, which is wrong here because the second purchase was three times larger.</p>
+<h2>What averaging down changes, and what it does not</h2>
+<p>Buying more shares below your first price is called averaging down. Buying more above it is averaging up. Either way the arithmetic is the same, and it does three things at once:</p>
+<ul>
+<li>It moves your average price toward the new purchase price.</li>
+<li>It makes the position bigger, so each dollar the stock moves now changes your total by more.</li>
+<li>It leaves the loss or gain on the shares you already held exactly where it was at that moment.</li>
+</ul>
+<p>The average price is also your break-even price before fees. If you want to know how far the stock has to rise from today's price to reach it, enter the current price above, or see the <a href="../break-even-calculator/">break-even calculator</a>. This page does the arithmetic only. Whether to buy more of anything is outside what a calculator can tell you.</p>
+<p>To turn the result into a percentage gain or loss at any price, use the <a href="../percentage-gain-loss-calculator/">percentage gain and loss calculator</a>.</p>
+</article>
+  <aside class="side late"><div class="sidebox"><p><strong>Watching a price level</strong></p><p>Stock-TA can send a notification when a US stock goes above or below a price you type, such as your average price. Alerts are checked on your phone and can arrive a few minutes after the move.</p><p><a href="../../stock-price-alert-app/">A stock price alert app with no sign-up</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-stock-average-price-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do I calculate the average price of my shares?</h3><p>Multiply the shares by the price for each purchase, add those costs together, and divide by the total number of shares. Do not average the prices directly unless every purchase was the same size.</p></div><div class="qa"><h3>Does averaging down reduce my loss?</h3><p>Not at the moment you buy. The loss on the shares you already hold stays the same. Your average price drops, so the stock has less distance to cover to reach your break-even, and your position is larger.</p></div><div class="qa"><h3>Will this match the cost basis my broker shows?</h3><p>It may differ. Brokers usually track each purchase as a separate lot, include fees, and apply rules that can adjust the figures. This calculator does plain arithmetic on the numbers you enter.</p></div><div class="qa"><h3>Can I include fees?</h3><p>Yes, by hand. Add the fee for a purchase to its cost by raising that purchase&#x27;s price per share by the fee divided by the shares.</p></div></div></section>
+<section class="wrap noprint"><h2>More stock calculators</h2><div class="rels"><a class="rel" href="../../stock-calculators/percentage-gain-loss-calculator/"><strong>Percentage gain or loss</strong><span>Percent and dollar change between a buy price and a sell or current price.</span></a><a class="rel" href="../../stock-calculators/break-even-calculator/"><strong>Break-even after a loss</strong><span>The percentage gain needed to get back to even after a loss, with a full table.</span></a><a class="rel" href="../../stock-calculators/dividend-yield-calculator/"><strong>Dividend yield</strong><span>Dividend yield and yearly income from a dividend, its frequency and a share price.</span></a><a class="rel" href="../../stock-calculators/cagr-calculator/"><strong>CAGR</strong><span>Compound annual growth rate from a starting value, an ending value and a number of years.</span></a><a class="rel" href="../../stock-calculators/pivot-point-calculator/"><strong>Pivot points</strong><span>Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.</span></a><a class="rel" href="../../stock-calculators/moving-average-calculator/"><strong>SMA and EMA</strong><span>Simple and exponential moving averages from a pasted list of closing prices.</span></a><a class="rel" href="../"><strong>Stock calculators</strong><span>Nine stock calculators, each with its formula and a worked example.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Stock-TA</h2><p>Stock charts with 57 technical indicators, strategy backtests and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-stock-average-price-calculator-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div>
+  </div>
+</section>
+</main>
+<script>
+function num(s){s=String(s==null?"":s).replace(/[\s,$%]/g,"");return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN;}
+function fmt(v,d){if(!isFinite(v))return"n/a";if(d==null)d=2;var s=Math.abs(v).toFixed(d),p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,",");return(v<0&&parseFloat(s)!==0?"-":"")+p.join(".");}
+function money(v){return(v<0&&Math.abs(v)>=0.005?"-":"")+"$"+fmt(Math.abs(v),2);}
+function pct(v,d){return fmt(v,d==null?2:d)+"%";}
+function count(v){return fmt(v,v%1?2:0);}
+function pctChange(a,b){return(b-a)/a*100;}
+function avgCost(lots){var sh=0,cost=0,i;for(i=0;i<lots.length;i++){sh+=lots[i][0];cost+=lots[i][0]*lots[i][1];}return sh>0?{shares:sh,cost:cost,avg:cost/sh}:null;}
+function cagr(start,end,years){return Math.pow(end/start,1/years)-1;}
+function pivots(h,l,c,o){var r=h-l,p=(h+l+c)/3,w=(h+l+2*(o==null?c:o))/4,m=r*1.1;return{
+classic:{P:p,R1:2*p-l,S1:2*p-h,R2:p+r,S2:p-r,R3:h+2*(p-l),S3:l-2*(h-p)},
+fibonacci:{P:p,R1:p+0.382*r,S1:p-0.382*r,R2:p+0.618*r,S2:p-0.618*r,R3:p+r,S3:p-r},
+woodie:{P:w,R1:2*w-l,S1:2*w-h,R2:w+r,S2:w-r},
+camarilla:{P:p,R1:c+m/12,S1:c-m/12,R2:c+m/6,S2:c-m/6,R3:c+m/4,S3:c-m/4,R4:c+m/2,S4:c-m/2}};}
+function sma(v,n){var out=[],s=0,i;for(i=0;i<v.length;i++){s+=v[i];if(i>=n)s-=v[i-n];out.push(i>=n-1?s/n:null);}return out;}
+function ema(v,n){var out=[],k=2/(n+1),s=0,prev=null,i;for(i=0;i<v.length;i++){if(i<n-1){s+=v[i];out.push(null);}else if(i===n-1){s+=v[i];prev=s/n;out.push(prev);}else{prev=v[i]*k+prev*(1-k);out.push(prev);}}return out;}
+function parseList(t){var raw=String(t).replace(/\$/g,"").split(/[^0-9.\-]+/),v=[],bad=0,i,x;for(i=0;i<raw.length;i++){if(raw[i]==="")continue;x=num(raw[i]);if(isNaN(x)||x<0)bad++;else v.push(x);}return{values:v,bad:bad};}
+function breakEven(loss){return loss/(100-loss)*100;}
+function riskReward(entry,stop,target){var risk=Math.abs(entry-stop),reward=Math.abs(target-entry);if(!(risk>0)||!(reward>0)||(stop<entry)!==(target>entry))return null;return{side:stop<entry?"long":"short",risk:risk,reward:reward,ratio:reward/risk,breakeven:risk/(risk+reward)*100};}
+function divYield(perPayment,perYear,price){var annual=perPayment*perYear;return{annual:annual,yield:annual/price*100};}
+function fibLevels(low,high){var r=high-low;return[0.236,0.382,0.5,0.618,0.786].map(function(q){return{ratio:q,afterRise:high-r*q,afterFall:low+r*q};});}
+
+function el(id){return document.getElementById(id);}
+function val(id){return num(el(id).value);}
+function show(id,text){el(id).textContent=text;}
+function wire(ids,fn){ids.forEach(function(id){el(id).addEventListener("input",fn);el(id).addEventListener("change",fn);});fn();}
+
+(function(){var box=el("ap-rows"),n=box.querySelectorAll("fieldset").length;
+function calc(){var lots=[],bad=false,i,sv,pv,s,p;
+for(i=1;i<=n;i++){sv=el("ap-s"+i).value.trim();pv=el("ap-p"+i).value.trim();if(sv===""&&pv==="")continue;s=num(sv);p=num(pv);if(!(s>0)||!(p>0)){bad=true;continue;}lots.push([s,p]);}
+var r=avgCost(lots),cur=val("ap-cur");
+if(!r){show("ap-out","Enter the shares and price of at least one purchase.");show("ap-sub","");return;}
+show("ap-out","Average price: "+money(r.avg)+" per share");
+var t=count(r.shares)+" shares for "+money(r.cost)+" in total.";
+if(bad)t+=" Rows with a missing or invalid number were left out.";
+if(cur>0){var d=pctChange(r.avg,cur);t+=" At "+money(cur)+" the position is "+(d>=0?"up ":"down ")+pct(Math.abs(d))+", or "+money(Math.abs(cur-r.avg)*r.shares)+".";}
+show("ap-sub",t);}
+el("ap-add").addEventListener("click",function(){if(n>=12)return;n++;var f=document.createElement("fieldset");f.className="x-lot";
+f.innerHTML='<legend>Purchase '+n+'</legend><div class="row"><label for="ap-s'+n+'">Shares <input id="ap-s'+n+'" type="text" inputmode="decimal" autocomplete="off"></label><label for="ap-p'+n+'">Price per share ($) <input id="ap-p'+n+'" type="text" inputmode="decimal" autocomplete="off"></label></div>';
+box.appendChild(f);if(n>=12)this.disabled=true;el("ap-s"+n).focus();});
+box.addEventListener("input",calc);el("ap-cur").addEventListener("input",calc);calc();})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Stock-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../stock-chart-technical-indicators/">Technical indicators</a></li><li><a href="../../backtest-trading-strategy-stocks/">Strategy backtests</a></li><li><a href="../../stock-price-alert-app/">Price alerts</a></li><li><a href="../../most-active-stocks-app/">Market overview</a></li><li><a href="../../stock-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../stock-app-no-account/">No account needed</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../candlestick-patterns/">Candlestick patterns</a></li><li><a href="../../chart-patterns/">Chart patterns</a></li><li><a href="../../stock-calculators/">Stock calculators</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/stock-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/stock-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/stock-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

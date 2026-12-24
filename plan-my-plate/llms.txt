@@ -1,0 +1,103 @@
+# PlanMyPlate
+
+> Plan the week's dinners and get the grocery list written for you.
+
+PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839)
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate)
+
+## Features
+
+- [PlanMyPlate overview](https://backflippedstudios.com/plan-my-plate/): Pick the week's dinners once and PlanMyPlate writes the grocery list, grouped by store section. Free to download on iPhone and Android.
+- [Turn your meal plan into a grocery list](https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/): Plan the week's dinners and PlanMyPlate puts every ingredient on one grocery list, tagged with its meal. Free on iPhone and Android.
+- [A grocery list sorted the way your store is laid out](https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/): PlanMyPlate groups your grocery list by store section and learns your store's aisle order from how you check items off. Free on iPhone and Android.
+- [Import a recipe from a link into your meal plan](https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/): Paste a link from a recipe site and PlanMyPlate brings in the ingredients and steps, ready for your week and grocery list. 3 imports free.
+- [Auto-plan a week of dinners from meals you already make](https://backflippedstudios.com/plan-my-plate/auto-weekly-meal-planner/): Auto-plan fills the empty days of your week with dinners from your own meal library. Shuffle or move any pick first. Premium, with a 7-day trial.
+- [Share your meal plan and grocery list with your partner](https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/): Share the week's dinners and the grocery list with your partner in PlanMyPlate. They see the plan on their own phone. Sharing is free.
+- [Type a dish name and get the recipe written for you](https://backflippedstudios.com/plan-my-plate/ai-recipe-from-dish-name/): Type a meal's name and PlanMyPlate uses AI to write the ingredients and instructions, ready for your week and grocery list. Part of Premium.
+
+## Guides
+
+- [How to meal plan for a week](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-a-week/): A beginner's method: check the calendar, pick dinners you know, write one grocery list and shop once.
+- [How to make a grocery list from a meal plan](https://backflippedstudios.com/plan-my-plate/guides/make-grocery-list-from-meal-plan/): Five steps from a week of planned dinners to one complete shopping list, with nothing bought twice.
+- [How to organize a grocery list by aisle](https://backflippedstudios.com/plan-my-plate/guides/organize-grocery-list-by-aisle/): Group items by store section, then order the sections the way you walk your own store.
+- [How to stop asking what's for dinner every night](https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/): Answer the dinner question once a week, make the choosing smaller and put the plan where the whole house can see it.
+- [Meal planning for two](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-two/): Plan fewer cooking nights than days, let each recipe cover two meals and buy amounts two people can finish.
+- [How to meal plan for a family](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-family/): Plan from the family calendar, use dinners the table already eats and give everyone a pick.
+- [How to plan takeout nights into your meal plan](https://backflippedstudios.com/plan-my-plate/guides/how-to-plan-takeout-nights/): Pick the takeout night ahead of time, shop for fewer dinners and keep restaurant details where you can find them.
+- [How to save recipes from websites in one place](https://backflippedstudios.com/plan-my-plate/guides/how-to-save-recipes-from-websites/): Four ways to keep web recipes together, what to save with each one and how to sort them so you can find dinner.
+- [How to share a grocery list with your partner or household](https://backflippedstudios.com/plan-my-plate/guides/how-to-share-a-grocery-list/): Four ways to share a grocery list compared, plus the habits that keep everyone on one list.
+- [Dinner theme nights: ideas and how to set up a week](https://backflippedstudios.com/plan-my-plate/guides/dinner-theme-night-ideas/): Theme ideas by cuisine, dish, method and effort, with a sample week and ways to keep it from going stale.
+- [How to make a dinner rotation](https://backflippedstudios.com/plan-my-plate/guides/how-to-make-dinner-rotation/): Build a repeating list of dinners your household likes, pick a cycle length and keep one slot open for new recipes.
+- [How to meal plan for a month](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-month/): Mark the calendar, fill the open nights from your regular dinners and shop one week at a time.
+- [How to stick to meal planning](https://backflippedstudios.com/plan-my-plate/guides/how-to-stick-to-meal-planning/): Fix a planning day, keep the plan small, make each week quicker and restart without guilt after a miss.
+- [Meal planning vs meal prep: what is the difference](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-vs-meal-prep/): Planning is deciding and shopping. Prep is cooking ahead. What each involves and which to start with.
+
+## Meal planner templates
+
+- [Free printable meal planner templates](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/): 15 printable planners, grocery lists and kitchen inventories. Type in them or print them blank.
+- [Weekly dinner planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-dinner-planner/): One row per night for dinner and a side or note, on a single printable page.
+- [Weekly meal planner with breakfast, lunch and dinner](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-meal-planner-breakfast-lunch-dinner/): A seven-day grid with rows for breakfast, lunch, dinner and snacks. Prints sideways.
+- [Weekly meal planner with grocery list](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-meal-planner-with-grocery-list/): Seven dinner boxes and a 26-line grocery list side by side on one page.
+- [Two-week meal planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/two-week-meal-planner/): Fourteen dinners in two side-by-side columns, with a shopping box for each week.
+- [Monthly dinner calendar template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/monthly-dinner-calendar/): A month grid for dinners. Print it blank or have the dates filled in for any month.
+- [Grocery list by aisle template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/grocery-list-by-aisle/): 9 store sections with checkbox lines. Rename the headings to match your store.
+- [Blank grocery list with checkboxes](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/blank-grocery-list/): 84 checkbox lines in three columns. Type your list in or print it empty.
+- [Pantry inventory template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/pantry-inventory/): 6 pantry groups with columns for what you have and what to buy.
+- [Freezer inventory template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/freezer-inventory/): 26 lines for what is in the freezer, with portion boxes to cross off.
+- [Fridge clean-out list](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/fridge-clean-out-list/): A use-it-up table, a zone-by-zone checklist and grocery lines for a weekly fridge clean-out.
+- [Meal rotation chart template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/meal-rotation-chart/): Four week blocks for a repeating dinner cycle, with lines for dinners waiting to join.
+- [Theme night planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/theme-night-planner/): A band per day for a dinner theme and four dishes that take turns in it.
+- [Family favorites list template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/family-favorites-list/): 30 numbered lines for the dinners your household likes, each with a note.
+- [Leftovers plan template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/leftovers-plan/): A row for each dinner that makes extra: what is left, what it becomes and when.
+- [Party and holiday meal planner](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/party-meal-planner/): One page for a big meal: menu, who brings what, a four-part timeline and serving dishes.
+
+## Dinner ideas
+
+- [What should I make for dinner?](https://backflippedstudios.com/plan-my-plate/dinner-ideas/): A one-tap dinner idea picker, plus 23 lists of dishes by theme, cooking method, season and household.
+- [37 taco night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/taco-night-ideas/): Taco fillings by type, from ground beef and carnitas to fish and black beans, plus other shapes for the same fillings.
+- [39 pasta night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/pasta-night-ideas/): Pasta dinners sorted by sauce, from marinara and carbonara to baked ziti, shrimp scampi and one-pot pasta.
+- [38 soup night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/soup-night-ideas/): Dinner soups by type: chicken, vegetable and bean, beef and sausage, chowders and noodle soups.
+- [38 breakfast for dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/breakfast-for-dinner-ideas/): Breakfast dishes that work at dinner time: eggs, pancakes and waffles, hash, casseroles and build-your-own boards.
+- [38 sheet pan dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sheet-pan-dinner-ideas/): One-tray dinners sorted by main ingredient: chicken, sausage and pork, beef, fish and meatless.
+- [38 slow cooker dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/slow-cooker-dinner-ideas/): Dinners for the slow cooker by main ingredient: beef, pork, chicken, meatless pots and rice or pasta dishes.
+- [41 meatless dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/meatless-dinner-ideas/): Familiar dinners without meat or fish: pasta, beans and lentils, eggs and cheese, and vegetable mains.
+- [39 pizza night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/pizza-night-ideas/): Pizza night by topping, sauce, crust and format, from Margherita and pepperoni to calzones and make-your-own.
+- [41 stir fry night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/stir-fry-night-ideas/): Stir fries by main ingredient, plus stir-fried noodle dishes and fried rice from several cuisines.
+- [45 sandwich and wrap night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sandwich-and-wrap-night-ideas/): Dinner sandwiches by type: hot, deli, burgers and buns, wraps and pitas, with ways to serve them.
+- [43 rice bowl ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/rice-bowl-ideas/): Dinner rice bowls by topping, plus one-pot rice dishes such as jambalaya, biryani and arroz con pollo.
+- [43 leftover night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/leftover-night-ideas/): Second-night dinners grouped by the leftover you have: chicken, beef, pork, rice, pasta, potatoes, bread or vegetables.
+- [45 dinner ideas for picky eaters](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-picky-eaters/): Familiar, plain dinners and build-your-own meals for a table with a picky eater.
+- [45 dinner ideas for two](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-two/): Dinners that work in small amounts for two people, plus a few worth cooking big for a second meal.
+- [45 dinner ideas for a family of six](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-family-of-six/): Dinners that are easy to make for six: casseroles, big pots, sheet pans, build-your-own tables and roasts.
+- [42 dinners kids can help make](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinners-kids-can-help-make/): Dinners with a real job for a child: assembling, mixing, rolling, topping and layering.
+- [45 make-ahead and freezer dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/make-ahead-freezer-dinner-ideas/): Dinners commonly cooked ahead or frozen: casseroles, soups and sauces, cooked meats, filled foods and prep kits.
+- [45 no-oven summer dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/no-oven-summer-dinner-ideas/): Summer dinners with the oven off: grilled, main salads, cold and no-cook, stovetop and slow cooker.
+- [44 cozy winter dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/cozy-winter-dinner-ideas/): Winter dinners by type: soups and stews, roasts and braises, baked dishes and stovetop comfort food.
+- [44 Sunday dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sunday-dinner-ideas/): Sunday dinners by type: roasts, braises, family-style classics, big bakes and relaxed options.
+- [45 lunch ideas for the week](https://backflippedstudios.com/plan-my-plate/dinner-ideas/lunch-ideas-for-the-week/): Packable lunches by type: sandwiches and wraps, salads and bowls, hot lunches, snack boxes and dinner leftovers.
+- [45 side dish ideas for dinner](https://backflippedstudios.com/plan-my-plate/dinner-ideas/side-dish-ideas/): Dinner sides by type: vegetables, potatoes, rice and grains, salads and slaws, breads and beans.
+- [30 dinner theme night names](https://backflippedstudios.com/plan-my-plate/dinner-ideas/theme-night-names/): 30 named dinner themes by day, dish, method, effort and who chooses, with what each one means.
+
+## Meal planning tools
+
+- [Free meal planning tools](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/): A serving scaler, a weekly dinner randomizer and a grocery list sorter. Free, in your browser.
+- [Recipe serving scaler](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/): Multiply every amount in an ingredient list by a serving factor, with fractions kept readable.
+- [Weekly dinner randomizer](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/weekly-dinner-randomizer/): Paste your own dinners and get a random week of seven. Keep, reshuffle or swap any day.
+- [Grocery list sorter](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/): Paste a list and get it grouped by store section. A best guess from a table of grocery words.
+
+## Common questions
+
+- Is PlanMyPlate free? Yes. Planning, grocery lists and sharing are free, with room for 30 of your own meals and 3 recipe imports. Premium is an optional subscription that removes both limits and adds Auto-plan and recipe fill.
+- Do I need to create an account? No. You can plan weeks and build grocery lists as a guest. You only need to sign in, with Google or with Apple on iPhone and iPad, to share a plan with someone or to import recipes.
+- Is it available for both iPhone and Android? Yes. PlanMyPlate is on the App Store for iPhone and iPad and on Google Play for Android phones.
+- Can I put takeout nights on the plan? Yes. Mark a meal as takeout and save the restaurant's address and phone number with it. You can call or get directions from the meal's page.
+- Will the app remind me what's for dinner? If you turn reminders on. There is a dinner reminder that names tonight's meal, a weekly planning reminder on the day and time you pick, and a nudge when the coming week has no meals yet.
+- Does PlanMyPlate give nutrition or diet advice? No. It is a planning and organizing tool. It does not give medical, nutritional or dietary advice, so check ingredients yourself if you have allergies or dietary needs.
+
+## Optional
+
+- [Full text of every page](https://backflippedstudios.com/plan-my-plate/llms-full.txt)

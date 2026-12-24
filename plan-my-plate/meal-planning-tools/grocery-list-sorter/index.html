@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grocery List Sorter: Group a List by Store Section</title>
+<meta name="description" content="Paste a grocery list and this tool groups the items by store section, such as produce, dairy and frozen. A best guess from a table of common grocery words.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="PlanMyPlate">
+<meta property="og:title" content="Grocery List Sorter: Group a List by Store Section">
+<meta property="og:description" content="Paste a grocery list and this tool groups the items by store section, such as produce, dairy and frozen. A best guess from a table of common grocery words.">
+<meta property="og:url" content="https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/">
+<meta property="og:image" content="https://backflippedstudios.com/plan-my-plate/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/", "url": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/", "name": "Grocery list sorter", "description": "Paste a grocery list and this tool groups the items by store section, such as produce, dairy and frozen. A best guess from a table of common grocery words.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/plan-my-plate/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PlanMyPlate", "item": "https://backflippedstudios.com/plan-my-plate/"}, {"@type": "ListItem", "position": 2, "name": "Meal planning tools", "item": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/"}, {"@type": "ListItem", "position": 3, "name": "Grocery list sorter", "item": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the sorter know which section an item belongs to?", "acceptedAnswer": {"@type": "Answer", "text": "It compares the words in each item with a table of 372 common grocery words and phrases. The last matching word in the item decides the section, and longer phrases take priority over single words."}}, {"@type": "Question", "name": "Why did an item land in the wrong section?", "acceptedAnswer": {"@type": "Answer", "text": "The table is general and your store is specific. Items such as tortillas, tofu or nuts are shelved in different places in different stores, and an unusual name may not be in the table. Move it by hand after you copy the list."}}, {"@type": "Question", "name": "Does it sort the sections in the order of my store?", "acceptedAnswer": {"@type": "Answer", "text": "No. The sections always come out in the same order, starting with fruits and vegetables. Stores are laid out differently, so rearrange the sections to match the way you walk yours."}}, {"@type": "Question", "name": "Is my list sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The sorting happens in your browser and the page makes no network requests with your list. Nothing is stored after you close the tab."}}]}</script>
+<style>
+.tool textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--strong);background:var(--surface);color:var(--ink);width:100%;min-height:10.5rem;resize:vertical;line-height:1.45}
+.tool textarea:focus-visible,.tool input:focus-visible,.tool select:focus-visible{outline:3px solid var(--link);outline-offset:1px}
+.x-ghost{background:transparent;border-color:var(--strong);color:var(--ink)}
+.x-res{background:var(--surface);border:1.5px solid var(--strong);border-radius:12px;padding:14px 18px}
+.x-res ul{list-style:none;padding:0 !important;gap:0 !important}
+.x-res li{padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.x-res li:last-child{border-bottom:0}
+.x-res li.x-same{color:var(--muted)}
+.x-status{font-size:.92rem;color:var(--soft);font-weight:400;min-height:1.4em}
+.x-quick{display:flex;flex-wrap:wrap;gap:8px}
+.tool input[type=number]{width:6.5em}
+
+.x-sorted{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px 28px;background:var(--surface);border:1.5px solid var(--strong);border-radius:12px;padding:18px 20px}
+.x-sorted h3{font-size:1rem;margin:0 0 4px;padding-bottom:4px;border-bottom:2px solid var(--ink);color:var(--ink)}
+.x-sorted ul{list-style:none;padding:0 !important;gap:0 !important}
+.x-sorted li{display:flex;align-items:center;gap:9px;padding:5px 0;color:var(--ink)}
+.x-sorted .x-box{flex:none;width:1em;height:1em;border:1.5px solid var(--ink);border-radius:3px}
+.x-sorted .x-empty{color:var(--soft)}
+@media print{
+@page{margin:12mm}
+html,body{background:#fff !important}
+.fhero,.xbody>:not(.x-sorted){display:none !important}
+main>.wrap{max-width:none;padding:0}
+.article,.article.wide{display:block;padding:0}
+.article .prose,.article.wide .prose{display:block;max-width:none}
+.x-sorted{display:block;columns:2;column-gap:12mm;border:0;padding:0;background:#fff}
+.x-sorted section{break-inside:avoid;margin-bottom:5mm}
+.x-sorted h3,.x-sorted li{color:#000;border-color:#000}
+.x-sorted .x-box{border-color:#000}
+}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>PlanMyPlate</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">PlanMyPlate</a> <span aria-hidden="true">/</span> <a href="../">Meal planning tools</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Meal planning tools</p>
+    <h1>Grocery list sorter</h1>
+    <p class="lede">Paste a grocery list and this tool groups the items by store section: fruits and vegetables, bakery, meat and seafood, dairy and eggs, and so on. It matches each item against a table of 372 common grocery words, so the result is a best guess. Anything it does not recognize goes under Other for you to place.</p>
+    <p class="noprint"><button class="btn primary small" type="button" onclick="window.print()">Print this page</button></p>
+  </div>
+  <div class="article wide">
+    <article class="prose xbody"><h2>Sort a grocery list by store section</h2><p id="x-nojs">The sorter needs JavaScript. The table further down shows the words it looks for in each section.</p><div class="tool" id="x-sort" hidden><label for="x-list">Your list, one item per line or separated by commas<textarea id="x-list" rows="10" spellcheck="false">2 lbs chicken thighs
+milk
+eggs
+bananas
+frozen peas
+spaghetti
+tomato sauce
+shredded cheddar
+sandwich bread
+tortilla chips
+coffee
+paper towels
+dish soap
+yellow onions
+garlic
+olive oil
+orange juice
+ice cream
+birthday candles
+sriracha</textarea></label><div class="row"><button class="btn primary small" type="button" id="x-scopy">Copy the sorted list</button><button class="btn small x-ghost" type="button" id="x-sprint">Print the sorted list</button><span class="x-status" id="x-sstat" role="status" aria-live="polite"></span></div></div><div class="x-sorted" id="x-sorted" hidden aria-live="polite" aria-label="Sorted list"></div><h2>How it decides</h2><p>The sorter is a lookup, and its answer is a best guess. It holds a table of 372 common grocery words and phrases, each filed under one store section. For every item you type it looks for those words, ignoring amounts and plural endings.</p><ul><li><strong>The last matching word wins.</strong> In English the thing itself usually comes last, so chicken broth is filed with broth and orange juice with juice.</li><li><strong>A longer phrase beats a shorter one.</strong> Peanut butter is matched as a phrase and goes with canned and dry goods, where butter alone would go to dairy.</li><li><strong>Frozen, canned and dried settle it.</strong> If one of those words is in the item, it goes to frozen foods or to canned and dry goods whatever else it says.</li><li><strong>No match means Other.</strong> Items the table does not know are listed last, for you to place.</li></ul><h2>Where it gets things wrong</h2><p>Stores disagree about where things live, and a word table cannot see your store. Tortillas may be in the bakery or with the canned goods. Tofu and hummus move around. Fresh herbs and dried herbs share a name, and the sorter files plain basil or thyme with produce. Read the result before you shop and move anything that is in the wrong place for your store. The sections also come out in a fixed order, which may differ from the order you walk the aisles.</p><h2>Words the sorter looks for</h2><div class="scroll"><table class="data"><thead><tr><th scope="col">Section</th><th scope="col">Examples from the table</th></tr></thead><tbody><tr><th scope="row">Fruits and vegetables</th><td>apple, banana, orange, lemon, lime, grape, berry, strawberry, blueberry, raspberry, blackberry, cranberry, melon, watermelon, and 81 more</td></tr><tr><th scope="row">Bakery</th><td>bread, loaf, bun, roll, bagel, baguette, croissant, muffin, tortilla, pita, naan, flatbread, donut, doughnut, and 15 more</td></tr><tr><th scope="row">Meat and seafood</th><td>chicken, beef, pork, turkey, lamb, veal, steak, bacon, ham, sausage, bratwurst, kielbasa, chorizo, hot dog, and 34 more</td></tr><tr><th scope="row">Dairy and eggs</th><td>milk, cream, half and half, butter, cheese, cheddar, mozzarella, parmesan, feta, ricotta, swiss, provolone, gouda, brie, and 10 more</td></tr><tr><th scope="row">Canned and dry goods</th><td>rice, pasta, spaghetti, penne, macaroni, noodle, lasagna, flour, sugar, salt, black pepper, white pepper, ground pepper, salt and pepper, and 83 more</td></tr><tr><th scope="row">Frozen foods</th><td>ice cream, ice pop, pizza, french fry, fries, waffle, fish stick, ice, sorbet, gelato, pot pie, nugget</td></tr><tr><th scope="row">Drinks and snacks</th><td>water, seltzer, soda, cola, juice, coffee, tea, beer, wine, lemonade, kombucha, drink, chip, cracker, and 11 more</td></tr><tr><th scope="row">Household and personal care</th><td>paper towel, toilet paper, towel roll, paper roll, tissue, napkin, trash bag, garbage bag, foil, plastic wrap, parchment, sandwich bag, storage bag, freezer bag, and 28 more</td></tr></tbody></table></div><h2>Paper and app versions</h2><p>To write a sorted list by hand, print the <a href="../../meal-planner-templates/grocery-list-by-aisle/">grocery list by aisle</a>, which has the same sections with headings you can rename, or the <a href="../../meal-planner-templates/blank-grocery-list/">blank grocery list</a>. The guide on <a href="../../guides/organize-grocery-list-by-aisle/">how to organize a grocery list by aisle</a> explains how to put the sections in the order of your own store.</p><p>PlanMyPlate files each item on your list under a store section and remembers your corrections. It can also give you a <a href="../../grocery-list-sorted-by-aisle/">grocery list sorted by the layout of your store</a>, which it learns from the order you check items off.</p></article>
+  <aside class="side late"><div class="sidebox"><p><strong>A list in the order you walk the store</strong></p><p>PlanMyPlate groups your grocery list by store section, and it can learn the order of the sections in the store where you shop.</p><p><a href="../../grocery-list-sorted-by-aisle/">A grocery list sorted the way your store is laid out</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dmeal-planning-tools-grocery-list-sorter" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How does the sorter know which section an item belongs to?</h3><p>It compares the words in each item with a table of 372 common grocery words and phrases. The last matching word in the item decides the section, and longer phrases take priority over single words.</p></div><div class="qa"><h3>Why did an item land in the wrong section?</h3><p>The table is general and your store is specific. Items such as tortillas, tofu or nuts are shelved in different places in different stores, and an unusual name may not be in the table. Move it by hand after you copy the list.</p></div><div class="qa"><h3>Does it sort the sections in the order of my store?</h3><p>No. The sections always come out in the same order, starting with fruits and vegetables. Stores are laid out differently, so rearrange the sections to match the way you walk yours.</p></div><div class="qa"><h3>Is my list sent anywhere?</h3><p>No. The sorting happens in your browser and the page makes no network requests with your list. Nothing is stored after you close the tab.</p></div></div></section>
+<section class="wrap noprint"><h2>More meal planning tools</h2><div class="rels"><a class="rel" href="../../meal-planning-tools/weekly-dinner-randomizer/"><strong>Weekly dinner randomizer</strong><span>Paste your own dinners and get a random week of seven. Keep, reshuffle or swap any day.</span></a><a class="rel" href="../../meal-planning-tools/recipe-serving-scaler/"><strong>Serving scaler</strong><span>Multiply every amount in an ingredient list by a serving factor, with fractions kept readable.</span></a><a class="rel" href="../"><strong>Meal planning tools</strong><span>A serving scaler, a weekly dinner randomizer and a grocery list sorter. Free, in your browser.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get PlanMyPlate</h2><p>Plan the week&#x27;s dinners and get the grocery list written for you.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dmeal-planning-tools-grocery-list-sorter-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers.</p></div>
+  </div>
+</section>
+</main>
+<script>var X_SORT_TABLE={"produce":["apple","banana","orange","lemon","lime","grape","berry","strawberry","blueberry","raspberry","blackberry","cranberry","melon","watermelon","cantaloupe","pineapple","mango","peach","pear","plum","cherry","kiwi","avocado","grapefruit","clementine","tangerine","nectarine","apricot","pomegranate","fig","tomato","potato","sweet potato","onion","scallion","shallot","garlic","ginger","carrot","celery","cucumber","lettuce","romaine","spinach","kale","arugula","cabbage","broccoli","cauliflower","zucchini","squash","pumpkin","eggplant","pepper","bell pepper","jalapeno","poblano","mushroom","corn","green bean","pea","asparagus","brussels sprout","beet","radish","turnip","parsnip","leek","fennel","bok choy","herb","cilantro","parsley","basil","mint","dill","rosemary","thyme","chive","salad","salad mix","coleslaw mix","sprout","fruit","vegetable","veggie","greens","collard","chard","plantain","tomatillo","yam","okra","artichoke","tofu"],"bakery":["bread","loaf","bun","roll","bagel","baguette","croissant","muffin","tortilla","pita","naan","flatbread","donut","doughnut","cake","cupcake","pie","pastry","biscuit","cornbread","breadstick","sourdough","brioche","focaccia","ciabatta","pizza crust","pizza dough","danish","scone"],"meat":["chicken","beef","pork","turkey","lamb","veal","steak","bacon","ham","sausage","bratwurst","kielbasa","chorizo","hot dog","pepperoni","salami","prosciutto","deli meat","lunch meat","roast","rib","brisket","meatball","drumstick","thigh","breast","wing","tenderloin","chop","cutlet","fish","salmon","cod","tilapia","halibut","trout","shrimp","prawn","scallop","crab","lobster","clam","mussel","oyster","tuna steak","fillet","filet","seafood"],"dairy":["milk","cream","half and half","butter","cheese","cheddar","mozzarella","parmesan","feta","ricotta","swiss","provolone","gouda","brie","yogurt","yoghurt","egg","margarine","creamer","kefir","buttermilk","paneer","halloumi","hummus"],"pantry":["rice","pasta","spaghetti","penne","macaroni","noodle","lasagna","flour","sugar","salt","black pepper","white pepper","ground pepper","salt and pepper","peppercorn","cayenne","red pepper flake","oil","vinegar","sauce","paste","ketchup","mustard","mayonnaise","mayo","salsa","dressing","bean","lentil","chickpea","broth","stock","bouillon","soup","tuna","diced tomato","crushed tomato","cereal","oat","oatmeal","granola","peanut butter","almond butter","jam","jelly","honey","syrup","spice","seasoning","cinnamon","cumin","paprika","oregano","powder","baking soda","yeast","vanilla","extract","cornstarch","corn starch","cornmeal","breadcrumb","panko","quinoa","couscous","barley","coconut milk","evaporated milk","condensed milk","nut","almond","walnut","pecan","peanut","cashew","raisin","olive","pickle","caper","taco shell","mix","chocolate chip","cocoa","gelatin","worcestershire","relish","tahini","ramen","mac and cheese","stuffing","gravy","applesauce","lemon juice","lime juice","bay leaf","bay leaves","molasses"],"frozen":["ice cream","ice pop","pizza","french fry","fries","waffle","fish stick","ice","sorbet","gelato","pot pie","nugget"],"drinks":["water","seltzer","soda","cola","juice","coffee","tea","beer","wine","lemonade","kombucha","drink","chip","cracker","pretzel","popcorn","cookie","candy","chocolate","bar","snack","trail mix","jerky","gum","crisp"],"household":["paper towel","toilet paper","towel roll","paper roll","tissue","napkin","trash bag","garbage bag","foil","plastic wrap","parchment","sandwich bag","storage bag","freezer bag","soap","detergent","laundry","bleach","cleaner","sponge","wipe","shampoo","conditioner","toothpaste","toothbrush","floss","deodorant","lotion","razor","sunscreen","diaper","cat food","dog food","pet food","litter","battery","light bulb","candle","paper plate","body wash","mouthwash","softener"]},X_SORT_ORDER=[["produce","Fruits and vegetables"],["bakery","Bakery"],["meat","Meat and seafood"],["dairy","Dairy and eggs"],["pantry","Canned and dry goods"],["frozen","Frozen foods"],["drinks","Drinks and snacks"],["household","Household and personal care"]],X_SORT_OVER={"frozen":"frozen","canned":"pantry","dried":"pantry"};
+function xStem(w){
+if(w.length>3){if(/ies$/.test(w))w=w.slice(0,-3)+'y';else if(/oes$/.test(w))w=w.slice(0,-2);else if(/(ch|sh|ss|x|zz)es$/.test(w))w=w.slice(0,-2);else if(/s$/.test(w)&&!/(ss|us|is)$/.test(w))w=w.slice(0,-1);}
+if(w.length>2&&/ie$/.test(w))w=w.slice(0,-2)+'y';
+return w;}
+function xTokens(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]+/g,' ').trim().split(' ').filter(Boolean).map(xStem);}
+function xIndex(table){var idx=[];Object.keys(table).forEach(function(sec){table[sec].forEach(function(p){idx.push({t:xTokens(p),s:sec});});});return idx;}
+function xClassify(item,idx,over){var tk=xTokens(item),best=null,o;
+for(o in over)if(tk.indexOf(o)>=0)return over[o];
+idx.forEach(function(k){var n=k.t.length,i,j,ok;for(i=0;i+n<=tk.length;i++){ok=true;for(j=0;j<n;j++)if(tk[i+j]!==k.t[j]){ok=false;break;}
+if(ok&&(!best||i+n>best.end||(i+n===best.end&&n>best.len)))best={end:i+n,len:n,s:k.s};}});
+return best?best.s:'other';}
+function xItems(text){return text.split(/[\r\n,;]+/).map(function(p){return p.replace(/^\s*(?:[-*\u2022]|\[\s?\]|\d+[.)])\s*/,'').replace(/\s+/g,' ').trim();}).filter(Boolean);}
+function xSortList(text,idx,over,order){var groups={},out=[];
+xItems(text).forEach(function(it){var k=xClassify(it,idx,over);(groups[k]=groups[k]||[]).push(it);});
+order.concat([['other','Other']]).forEach(function(o){if(groups[o[0]])out.push({key:o[0],label:o[1],items:groups[o[0]]});});
+return out;}
+
+function xCopy(text,done){function ok(){done(true);}function bad(){done(false);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,bad);return;}
+try{var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';
+document.body.appendChild(t);t.select();var r=document.execCommand('copy');document.body.removeChild(t);done(r);}catch(err){done(false);}}
+
+(function(){
+var box=document.getElementById('x-sort');if(!box)return;
+var inp=document.getElementById('x-list'),res=document.getElementById('x-sorted'),st=document.getElementById('x-sstat'),idx=xIndex(X_SORT_TABLE),groups=[];
+box.hidden=false;res.hidden=false;var nj=document.getElementById('x-nojs');if(nj)nj.hidden=true;
+function run(){groups=xSortList(inp.value,idx,X_SORT_OVER,X_SORT_ORDER);res.textContent='';var n=0,other=0;
+  groups.forEach(function(g){var s=document.createElement('section'),h=document.createElement('h3'),ul=document.createElement('ul');
+    h.textContent=g.label;g.items.forEach(function(it){var li=document.createElement('li'),b=document.createElement('span');b.className='x-box';b.setAttribute('aria-hidden','true');
+      li.appendChild(b);li.appendChild(document.createTextNode(it));ul.appendChild(li);});
+    n+=g.items.length;if(g.key==='other')other=g.items.length;s.appendChild(h);s.appendChild(ul);res.appendChild(s);});
+  if(!n){var p=document.createElement('p');p.className='x-empty';p.textContent='Type or paste a list above and it is sorted here.';res.appendChild(p);st.textContent='';return;}
+  st.textContent=n+' item'+(n===1?'':'s')+' in '+groups.length+' section'+(groups.length===1?'':'s')+(other?'. '+other+' not recognized, listed under Other.':'.');}
+inp.addEventListener('input',run);
+document.getElementById('x-scopy').addEventListener('click',function(){if(!groups.length)return;
+  var t=groups.map(function(g){return g.label.toUpperCase()+'\n'+g.items.map(function(i){return'- '+i;}).join('\n');}).join('\n\n');
+  xCopy(t,function(ok){st.textContent=ok?'Sorted list copied.':'Copying did not work here. Select the list and copy it by hand.';});});
+document.getElementById('x-sprint').addEventListener('click',function(){window.print();});
+run();
+})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>PlanMyPlate</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../grocery-list-from-meal-plan/">Grocery list from plan</a></li><li><a href="../../grocery-list-sorted-by-aisle/">List sorted by aisle</a></li><li><a href="../../import-recipe-from-url/">Import recipes by link</a></li><li><a href="../../auto-weekly-meal-planner/">Auto-plan a week</a></li><li><a href="../../shared-meal-planner-for-couples/">Share with a partner</a></li><li><a href="../../ai-recipe-from-dish-name/">AI recipe from name</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../meal-planner-templates/">Meal planner templates</a></li><li><a href="../../dinner-ideas/">Dinner ideas</a></li><li><a href="../../meal-planning-tools/">Meal planning tools</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/plan-my-plate/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/plan-my-plate/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/plan-my-plate/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/stock-ta/">Stock-TA</a><span>Stock charts with 57 technical indicators, strategy backtests and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839", "android": "https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

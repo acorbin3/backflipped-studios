@@ -1,0 +1,976 @@
+# Timer Reminder
+
+> Repeating reminders for medication, water or anything else, at an interval you choose.
+
+Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free, with no ads, no purchases and no account. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.timer_reminder)
+
+## Features
+
+- [Timer Reminder overview](https://backflippedstudios.com/timer-reminder/): Set a reminder to repeat every few hours for medication, water or anything else. The alarm stays due until you answer it. Free, no ads, no account.
+- [A reminder that repeats every few hours](https://backflippedstudios.com/timer-reminder/reminder-every-few-hours/): Set a reminder to repeat every 30 minutes, every 2 hours, every 4 hours or any gap you type in. Free Android app with no ads and no account.
+- [A reminder that keeps reminding until you answer it](https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/): A due reminder fills the screen and waits for Taken, Snooze or Skip. Miss it and it is still waiting when you open the app. Free on Android.
+- [A medication reminder for the week after surgery](https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/): Keep several medicines on their own intervals after surgery. Timer Reminder alerts you on the schedule you set and logs each answer. Free on Android.
+- [Track which medicine you took when you are alternating](https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/): List two medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time and when. Free on Android, no account.
+- [A water reminder app with no ads and no account](https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/): A plain drink-water reminder at the interval you choose. No ads, no account, no subscription, and nothing leaves your phone. Free on Android.
+- [Repeating reminders with quiet hours](https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/): Set quiet hours so repeating reminders stay silent overnight. A reminder that comes due in that window alerts when it ends. Free on Android.
+
+## Guides
+
+- [How to set a reminder that repeats every few hours on Android](https://backflippedstudios.com/timer-reminder/guides/set-hourly-reminders-on-android/): Android's built-in apps repeat by day. Three ways to get a reminder every hour or every few hours instead.
+- [Interval reminders and clock-time alarms: how they differ](https://backflippedstudios.com/timer-reminder/guides/interval-reminders-vs-clock-alarms/): Clock alarms ring at set times. Interval reminders ring a set gap after the last one. When to use each.
+- [Why phone reminders get missed and how to make them harder to ignore](https://backflippedstudios.com/timer-reminder/guides/why-you-miss-phone-reminders/): Reminders fail when they are quiet, badly timed or gone after one swipe. Practical ways to fix each problem.
+- [Reminder notifications not going off on Android: what to check](https://backflippedstudios.com/timer-reminder/guides/android-reminder-notifications-not-working/): Late, silent or missing reminders on Android usually come down to four settings. Check them in this order.
+- [How to keep track of several medicines after surgery](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-medications-after-surgery/): One list from your discharge papers, one log of every dose and a reminder per medicine. How to set it up.
+- [How to keep track when you are alternating two medicines](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-alternating-medicines/): Record the name and time of every dose in one place, so the last line always shows which medicine came last.
+- [What to do when you can't remember if you took your medicine](https://backflippedstudios.com/timer-reminder/guides/cant-remember-if-i-took-my-medicine/): Do not guess. How to check, who to ask, and simple ways to leave a mark each time you take a dose.
+- [How to remember to drink water during the day](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-drink-water/): Keep water in sight, attach it to habits you already have, and add a timed nudge for the long gaps.
+- [How to keep a simple log of when you last did something](https://backflippedstudios.com/timer-reminder/guides/log-when-you-last-did-something/): Three low-effort ways to record when you last did a recurring task, and how to make the habit last.
+- [Quiet hours vs Do Not Disturb: keeping reminders silent at night](https://backflippedstudios.com/timer-reminder/guides/quiet-hours-vs-do-not-disturb/): Do Not Disturb silences the whole phone. Quiet hours hold one app's alerts. What each does to overnight reminders.
+- [How to remind yourself to stand up, stretch and take breaks](https://backflippedstudios.com/timer-reminder/guides/remind-yourself-to-take-breaks/): Pick a gap you will keep to, name the action, and choose a tool that repeats without being restarted.
+- [How to remember to give your pet its medicine](https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
+- [How to keep track of an eye drop schedule](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
+- [Things worth setting a repeating interval reminder for](https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+
+## Every N hours
+
+- [Every N hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/): Clock time charts and calculators for every 2, 3, 4, 6, 8 and 12 hours, and more.
+- [Every 2 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-2-hours/): 12 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 3 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-3-hours/): 8 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 4 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-4-hours/): 6 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 5 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-5-hours/): 4 or 5 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 6 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-6-hours/): 4 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 8 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-8-hours/): 3 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 10 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-10-hours/): 2 or 3 times a day, on clock times that move daily. Day by day chart and calculator.
+- [Every 12 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-12-hours/): 2 times in 24 hours. Clock times for common starts, what lands overnight, and a calculator.
+- [Every 24 hours: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-24-hours/): Once a day at a fixed clock time. How that differs from once a day, and a calculator.
+- [Every 36 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-36-hours/): A day and a half: morning one time, evening the next. Calendar, weekday pattern and calculator.
+- [Every 48 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-48-hours/): Every other day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every 72 hours: which days and times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-72-hours/): Every third day at the same clock time. Which weekdays it lands on, and a calculator.
+- [Every hour: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-hour/): 24 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 90 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-90-minutes/): 16 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 45 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-45-minutes/): 32 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 30 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-30-minutes/): 48 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 20 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-20-minutes/): 72 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+- [Every 15 minutes: what times is that?](https://backflippedstudios.com/timer-reminder/every-n-hours/every-15-minutes/): 96 times in 24 hours. The clock times from any start, counts for part of a day, and a calculator.
+
+## Time calculators
+
+- [Time calculators for hours, intervals and schedules](https://backflippedstudios.com/timer-reminder/time-calculators/): Calculators for adding hours, hours between times, times a day and repeating schedules.
+- [What time will it be in a number of hours?](https://backflippedstudios.com/timer-reminder/time-calculators/what-time-will-it-be/): Add hours and minutes to a start time and see the clock time and the day it lands on.
+- [Hours between two times](https://backflippedstudios.com/timer-reminder/time-calculators/hours-between-two-times/): Hours and minutes between two clock times, as decimal hours too. Works across midnight.
+- [How many times a day is every N hours?](https://backflippedstudios.com/timer-reminder/time-calculators/how-many-times-a-day/): Turn an interval into a count: times in 24 hours and times while you are awake.
+- [Next time calculator](https://backflippedstudios.com/timer-reminder/time-calculators/next-time-calculator/): Last time plus an interval gives the next time and the ones after. Arithmetic only.
+- [How many hours apart is N times a day?](https://backflippedstudios.com/timer-reminder/time-calculators/times-a-day-to-hours/): Turn times a day into hours apart, around the clock or across your waking hours.
+- [Repeating schedule builder](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-schedule-builder/): Start time, interval and an end: get a printable tick-off list of every time.
+- [Countdown to a time](https://backflippedstudios.com/timer-reminder/time-calculators/countdown-to-a-time/): A live countdown in hours, minutes and seconds to any clock time, today or tomorrow.
+- [Online repeating timer](https://backflippedstudios.com/timer-reminder/time-calculators/repeating-timer/): An interval timer in your browser that beeps every few minutes and restarts by itself.
+- [Add or subtract time](https://backflippedstudios.com/timer-reminder/time-calculators/add-or-subtract-time/): Add or subtract hours and minutes from a clock time, or total several lengths of time.
+- [Minutes to hours converter](https://backflippedstudios.com/timer-reminder/time-calculators/minutes-to-hours/): Minutes to hours and minutes, minutes to decimal hours, and back again, with a chart.
+- [Hours to days converter](https://backflippedstudios.com/timer-reminder/time-calculators/hours-to-days/): Convert hours to days and see what weekday and time a number of hours from a start lands on.
+- [24-hour time converter and chart](https://backflippedstudios.com/timer-reminder/time-calculators/24-hour-time-converter/): Convert 24-hour time to AM and PM and back, with a chart of all 24 hours.
+
+## Printable charts
+
+- [Printable charts and logs](https://backflippedstudios.com/timer-reminder/printable-charts/): Blank one-page charts and logs to print for medicines, water, habits and care routines.
+- [Printable medication log](https://backflippedstudios.com/timer-reminder/printable-charts/medication-log/): A one-page log with a line for each time a medicine is given: date, time, name, initials.
+- [Printable weekly medication chart](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-medication-chart/): One row per medicine and time, with a tick box for each day of the week.
+- [Printable log for alternating two medicines](https://backflippedstudios.com/timer-reminder/printable-charts/alternating-two-medicines-log/): Two side-by-side columns, one per medicine, to record which was given and when.
+- [Printable weekly pill organizer checklist](https://backflippedstudios.com/timer-reminder/printable-charts/weekly-pill-organizer-checklist/): A sheet laid out like a 7-day pill box, with Filled and Taken boxes for each compartment.
+- [Printable medication list](https://backflippedstudios.com/timer-reminder/printable-charts/medication-list/): A blank one-page list of your medicines, allergies and contacts to take to appointments.
+- [Printable eye drops schedule chart](https://backflippedstudios.com/timer-reminder/printable-charts/eye-drops-schedule-chart/): A weekly chart for up to three eye drop bottles, with a circle to tick for each time.
+- [Printable pet medication log](https://backflippedstudios.com/timer-reminder/printable-charts/pet-medication-log/): A two-week chart for a pet's medicine with time and initials for each time of day.
+- [Printable daily water tracker](https://backflippedstudios.com/timer-reminder/printable-charts/daily-water-tracker/): A week of cup outlines to tick off, one row per day, with no targets.
+- [Printable habit tracker by the hour](https://backflippedstudios.com/timer-reminder/printable-charts/habit-tracker-by-the-hour/): A weekly grid with a column for every hour, for habits repeated through the day.
+- [Printable baby feeding and diaper log](https://backflippedstudios.com/timer-reminder/printable-charts/baby-feeding-and-diaper-log/): A one-page daily log with a row per hour for feeds, diapers and sleep.
+- [Printable blood pressure log](https://backflippedstudios.com/timer-reminder/printable-charts/blood-pressure-log/): Fourteen days of morning and evening readings: time, systolic, diastolic, pulse, notes.
+- [Printable temperature log](https://backflippedstudios.com/timer-reminder/printable-charts/temperature-log/): Fourteen rows for readings and medicines given, plus a blank graph you scale yourself.
+- [Printable hourly rounding and turning log](https://backflippedstudios.com/timer-reminder/printable-charts/hourly-rounding-log/): A 24-hour sheet for carers: time checked, position, toilet, drink and initials each hour.
+
+## Common questions
+
+- Is Timer Reminder free? Yes. It is free, with no ads, no purchases, no subscription and no account.
+- Is Timer Reminder available for iPhone? The Android version is on Google Play now. The iPhone and iPad version is coming soon.
+- Where is my data stored? On your device only. The app makes no network requests and has no analytics, and uninstalling it removes your reminders and history.
+- What happens if I miss a reminder? It stays due. When you open the app the alarm appears and shows how long ago it was due, so you can answer it then.
+- Is Timer Reminder a medical app? No. It is a reminder tool that is not a medical device and gives no medical advice. It reminds you at the intervals you set, so follow the instructions of your doctor or pharmacist.
+- Why did an alert arrive late or not at all? Your phone can delay or silence notifications, for example in Do Not Disturb or battery saver. Keep notifications allowed for the app, and do not rely on it as your only safeguard for critical medication.
+
+---
+
+# A reminder that repeats every few hours
+
+URL: https://backflippedstudios.com/timer-reminder/reminder-every-few-hours/
+
+Timer Reminder is an app that repeats a reminder at whatever gap you type in: every 30 minutes, every 2 hours, every 4 hours, every 3 days. You set the interval once and it keeps going until you pause it or its end date passes. It is free on Android now, and the iPhone version is coming soon.
+
+## How interval reminders work
+
+Each reminder has a field called Remind me every. You type a number and choose minutes, hours or days. There are preset buttons for 30 minutes, 1 hour, 4 hours, 6 hours and 8 hours if you would sooner tap than type.
+The first alert comes one interval after you save the reminder. When it is due you answer Taken (Done on reminders that are not medication), Snooze or Skip. The dashboard shows a live countdown and the clock time of the next alert for every reminder you have.
+
+## The next alert is counted from your answer
+
+A fixed timetable drifts away from what you really did. Timer Reminder counts each interval from the moment you answered the last alarm. If a 4-hour reminder was due at 2:00 and you answered it at 2:25, the next one is set for 6:25.
+You can also tap Taken or Done on a reminder's card before it is due, which restarts the timer from now. If you only want to restart the countdown without logging anything, open the card's menu and choose Restart timer.
+
+## What you can set on each reminder
+
+- A name and an optional note. Both show on the alarm.
+- What happens if you do not respond: keep reminding, remind once, or remind once and then pause. See how the alarm waits for an answer.
+- Quiet hours, so nothing alerts overnight. See how quiet hours work.
+- An end date. The reminder stops after its last day.
+- Whether to keep a history of each answer.
+- An alarm sound file of your own, used by the alarm inside the app.
+
+## Pausing, editing and running several reminders
+
+Open the menu on a reminder's card to pause it. A paused reminder moves to a Paused list with a Resume button, and resuming starts a fresh interval instead of alerting straight away. To change the interval, choose Edit, type the new number and save.
+You can run several reminders side by side, each with its own interval. The dashboard puts anything that is due at the top and lists the rest in the order they will alert.
+
+## Step by step
+
+1. Tap New reminder Choose Medication, Water or Other and type a name.
+2. Enter the interval Type a number under Remind me every and pick minutes, hours or days.
+3. Choose what happens if you do not respond Keep reminding me alerts again every interval. Remind me once alerts one time and waits.
+4. Tap Create reminder The countdown starts and the first alert comes one interval later.
+
+## Common questions
+
+- What is the shortest interval I can set? One minute. Intervals are whole numbers of minutes, hours or days.
+- Can I set a reminder for every 90 minutes? Yes. Type 90 and choose minutes.
+- Can it repeat at a set clock time, like 8 AM every day? No. Timer Reminder repeats by interval, counted from your last answer. A 1-day interval alerts 24 hours after you last answered.
+- Does the reminder go off when the app is closed? Yes, as a notification with sound, as long as notifications are allowed for the app. With notifications off, reminders can only alert you while the app is open.
+- Does it cost anything? No. The app is free, with no ads, no purchases and no account.
+
+---
+
+# A reminder that keeps reminding until you answer it
+
+URL: https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/
+
+Timer Reminder treats a reminder as due until you answer it. While the app is open, the alarm fills the screen with sound and closes only when you tap Taken, Snooze or Skip. With the app closed you get a notification, and it can alert again every interval. It is free on Android now, with iPhone coming soon.
+
+## What happens when a reminder is due
+
+If the app is open, a full-screen alarm appears with a looping sound. The back button does not close it. It shows the reminder's name, your note, how long ago it was due and when you last marked it taken.
+If the app is closed, your phone shows a notification with the alarm sound and vibration. On Android the notification has three buttons: Taken, Snooze 10m and Skip. Snooze and Skip work straight from the notification, and Taken opens the app.
+
+## Three ways to answer
+
+- Taken (shown as Done on reminders that are not medication) records it and restarts the timer from now.
+- Snooze for 5, 10 or 15 minutes brings the alarm back after that time.
+- Skip this one records a skip and restarts the timer.
+If the reminder keeps a history, each answer is saved with its time, so you can see later whether you took, skipped or snoozed a given alarm.
+
+## What happens if you do not respond
+
+You choose this for each reminder. Keep reminding me alerts again every interval until you respond, and each new alert replaces the one before it so you see a single notification. The repeat uses the reminder's own interval: a 30-minute reminder alerts again after 30 minutes, a 4-hour reminder after 4 hours.
+Remind me once sends one alert and then waits for you. Remind me once, then pause does the same and, after you mark it done, stays off until you resume it. With every option the reminder's card stays marked Due now and shows how long it has been waiting.
+
+## A missed alarm is still there when you come back
+
+Whether a reminder is due is worked out from when you last answered it, so an alarm you missed does not expire. If your phone was off or silenced, open the app and the alarm appears straight away with a label such as Due 1 hr 20 min ago.
+If several reminders are due at once, the app shows their alarms one at a time, starting with the one that has waited longest.
+
+## Limits to know about
+
+Timer Reminder depends on your phone to deliver alerts. Do Not Disturb, battery saver or switched-off notifications can delay or silence them. When notifications are off, the app shows a banner saying so, and reminders can then only alert you while the app is open.
+Quiet hours you set in the app also hold alerts until they end. For critical medication, do not rely on this app as your only safeguard.
+
+## Common questions
+
+- Can I dismiss the alarm without answering it? The alarm screen in the app closes only when you tap Taken, a snooze time or Skip, or when you answer from the notification.
+- How often does it remind me again? With Keep reminding me, once every interval you set for that reminder. Snooze for 5, 10 or 15 minutes if you want it back sooner.
+- Does it alert me when the app is closed? Yes. You get a notification with sound and vibration, provided notifications are allowed for the app. The full-screen alarm with looping sound shows while the app is open.
+- Can I use my own alarm sound? Yes. Pick a sound file for a reminder and the alarm inside the app plays it. Notifications use the app's default alarm sound.
+
+---
+
+# A medication reminder for the week after surgery
+
+URL: https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/
+
+Timer Reminder was built for the week after a surgery, when you have several medicines on different intervals and not much sleep. You enter each one with the interval you were given, and the app reminds you on that schedule and records what you answer. It is a reminder tool, free on Android now, with iPhone coming soon.
+
+## Set up each medicine with its own interval
+
+Add one reminder per medicine, using the intervals on your discharge instructions or pharmacy label. You might end up with a pain medicine every 4 hours and an antibiotic every 8 hours. Common medicine names are suggested as you type, and you can add a note such as Take with food that shows on the alarm.
+The dashboard lists every reminder with a countdown, the clock time of the next alert and when you last marked it taken.
+
+## The next reminder is counted from when you answered
+
+When the alarm shows, you tap Mark as Taken and the next interval starts from that moment. If you answered 25 minutes after the alarm, the next reminder moves 25 minutes later with it.
+The alarm also shows how long ago the reminder was due and when you last marked it taken, which is the thing you cannot remember at 2 a.m. The app does not know what you should take or when. It follows the intervals you enter.
+
+## A history of every dose you recorded
+
+With Keep a history on, every answer is saved with its time: taken, skipped or snoozed. The History screen groups entries by day and shows how many were marked taken. Today's entries also appear at the bottom of the dashboard.
+If you marked a reminder taken from the dashboard by mistake, tap Undo right after. You can also press and hold an entry in History to delete it. The history lives on this phone only. It does not sync to another device.
+
+## Nights and the end of a course
+
+You can set quiet hours for one reminder or for the whole app. A reminder that comes due in quiet hours waits and alerts when they end. Leave them off for any medicine you were told to take through the night. Whether a dose can wait until morning is a question for your doctor or pharmacist.
+Set an end date as the last day of a course and the reminder stops after that day. You can also pause a reminder and resume it later.
+
+## Not a medical device
+
+Timer Reminder is a reminder tool. It is not a medical device and gives no medical advice, diagnosis or treatment. It reminds you at the intervals you set and records the answers you give. Follow the instructions of your doctor or pharmacist.
+Your phone can delay or silence notifications, for example in Do Not Disturb or battery saver. Do not rely on the app as your only safeguard for critical medication.
+
+## Step by step
+
+1. Add a Medication reminder for each medicine Type the name. Common medicine names are suggested as you type.
+2. Enter the interval from your instructions Type the number and choose hours, or tap a preset such as 4 hours or 8 hours.
+3. Set an end date if the course has one Pick the last day and the reminder stops after it.
+4. Answer each alarm Tap Mark as Taken, Snooze or Skip. Each answer is saved in the history.
+
+## Common questions
+
+- Can it remind me through the night? Yes. With quiet hours off, a reminder alerts at any time of day. If you turn quiet hours on, a reminder that comes due overnight waits until they end.
+- Can I track more than one medicine? Yes. Add a separate reminder for each medicine with its own interval. You can also list several medicines on one reminder and tap the one you took.
+- Can two people share the reminders on their own phones? No. There is no account or sync, so the reminders and history stay on the phone where you set them up.
+- Does the app tell me what dose to take? No. It does not know what you should take, how much or when. It reminds you at the intervals you set and records your answers.
+- Is my medication history private? It is stored only on your device. The app makes no network requests, and uninstalling it removes the history.
+
+---
+
+# Track which medicine you took when you are alternating
+
+URL: https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/
+
+When you alternate two medicines, it is easy to lose track of which one you took last. In Timer Reminder you list both on one reminder and tap the one you took each time. The next alarm shows what you recorded last time and when. It is a free Android app, with an iPhone version coming soon.
+
+## One reminder with a list of medicines to choose from
+
+A Medication reminder has an optional field called Medications to choose from. Type the names separated by commas, for example acetaminophen and ibuprofen. Common medicine names are suggested as you type. Set the reminder's interval to the gap between doses that your doctor or pharmacist gave you.
+When the alarm shows, it asks What are you taking? with a button for each medicine. Tap the one you are taking, then Mark as Taken. You can tap more than one if you took both.
+
+## The alarm shows what you took last time
+
+Under the question, the alarm prints a line such as Last time: Ibuprofen, along with the time you last marked the reminder taken. The reminder's card on the dashboard shows the same two details, so you can check without waiting for the alarm.
+The app only repeats back what you recorded. It does not pick the next medicine for you, check doses or enforce a minimum gap between them.
+
+## Look back through the day
+
+Each answer is saved in the history with the medicine name and the time, for example Taken · Ibuprofen at 3:01 PM. Entries are grouped by day, and today's are listed on the dashboard. Skipped and snoozed alarms are recorded too.
+If you marked the wrong medicine from the dashboard, tap Undo right after. You can also press and hold an entry in History to delete it.
+
+## If the two medicines have different intervals
+
+A reminder has one interval. If your instructions give each medicine its own interval, add two separate reminders, one per medicine. Each will count from the time you marked that one taken, and both sit side by side on the dashboard.
+Timer Reminder is a reminder tool. It is not a medical device. The schedule itself, including how far apart the medicines should be, has to come from your doctor, your pharmacist or the product label.
+
+## Common questions
+
+- Does the app tell me which medicine to take next? No. It shows what you recorded last time and when. Which medicine comes next is for you to decide from your doctor's or pharmacist's instructions.
+- Does it warn me if doses are too close together? No. It has no dose limits or safety checks. It reminds you at the interval you set and records your answers.
+- Can I mark a dose before the alarm goes off? Yes. Tap Taken on the reminder's card, choose the medicine, and the timer restarts from that moment.
+- Can I list more than two medicines? Yes. Type each name separated by a comma and each one gets its own button on the alarm.
+
+---
+
+# A water reminder app with no ads and no account
+
+URL: https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/
+
+Timer Reminder gives you a plain drink-water reminder at the interval you choose, such as every 30 minutes or every hour. There are no ads, no account and no subscription, and nothing you enter leaves your phone. It reminds you and that is all: it does not count glasses or set goals. Free on Android now, with iPhone coming soon.
+
+## What a water reminder does in this app
+
+Choose Water when you add a reminder, give it a name and set how often you want the nudge. When it is due you get an alarm in the app, or a notification if the app is closed. Tap Done and the countdown starts again from that moment. The dashboard shows the time left until the next one.
+That is the whole feature. There is no intake total, no daily goal and no calculation based on your weight.
+
+## Choose what happens if you ignore it
+
+Each reminder has a setting called If I don't respond.
+- Keep reminding me alerts again every interval until you respond.
+- Remind me once sends one alert and waits. The timer restarts when you respond.
+- Remind me once, then pause turns the reminder off after you tap Done, and it stays off until you resume it.
+You can also snooze an alarm for 5, 10 or 15 minutes, or skip it, and the reminder carries on from there.
+
+## No ads, no account, nothing collected
+
+The app is free and has no ads, no purchases and no subscription. There is no sign-in. It makes no network requests and has no analytics, so your reminders stay in a database on your phone and nowhere else.
+Water reminders start with history turned off. Nothing is logged when you tap Done unless you switch Keep a history on for that reminder, in which case the app saves the time of each answer.
+
+## Keep it quiet at night
+
+Turn on quiet hours for the water reminder, for example from 10:00 PM until 6:00 AM, and no alert arrives between those times. If the reminder comes due overnight, it alerts once when quiet hours end. You can also pause the reminder from its card and tap Resume when you want it back. Read more about how quiet hours work.
+
+## Common questions
+
+- Does it track how much water I drink? No. It reminds you at an interval, and it can log the time you tapped Done if you turn history on. It does not record amounts or goals.
+- Is it really free? Yes. There are no ads, no in-app purchases, no subscription and no account.
+- Will it remind me when the app is closed? Yes, with a notification and sound, as long as notifications are allowed for the app and your phone is not silencing them.
+- Can I use it for things other than water? Yes. The same app handles medication reminders and any other repeating reminder, each with its own interval.
+
+---
+
+# Repeating reminders with quiet hours
+
+URL: https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/
+
+Timer Reminder lets you set quiet hours so repeating reminders stay silent overnight or during any daily window you pick. You can set them for the whole app or for a single reminder. A reminder that comes due in quiet hours waits and alerts when they end. The app is free on Android now, with iPhone coming soon.
+
+## How quiet hours work
+
+Quiet hours are a daily window with a From time and an Until time. The window can cross midnight, so 10:00 PM until 6:00 AM works as one overnight stretch.
+No alarm starts inside the window. A reminder that comes due during it is held and alerts at the Until time. On the dashboard, the card for a held reminder reads Due · quiet hours and shows how long it has been waiting, so you can still answer it by hand if you are awake.
+
+## For the whole app or for one reminder
+
+Open Settings and switch on Quiet hours to set a window for every reminder. It starts at 10:00 PM to 6:00 AM, and changes save as soon as you make them.
+To give one reminder its own window, edit it and turn on Quiet hours for this reminder. A reminder with its own quiet hours uses those in place of the app-wide ones. A reminder without them follows the app-wide window when that is switched on, and otherwise alerts at any time of day.
+
+## What happens when quiet hours end
+
+Each held reminder alerts once. It does not replay every alert it would have sent overnight. After you answer, the interval starts from that moment, so an hourly reminder answered at 6:10 AM comes back at 7:10 AM.
+Reminders set to Keep reminding me normally alert again every interval until you respond. Those repeat alerts skip the quiet window too, so an unanswered evening reminder does not keep sounding through the night.
+
+## When to leave quiet hours off
+
+App-wide quiet hours cover every reminder that does not have its own window, and that includes medication reminders. If one reminder needs to alert through the night, the simplest setup is to leave the app-wide switch off and give the other reminders their own quiet hours.
+Quiet hours in the app are separate from your phone's Do Not Disturb settings, which can also silence the app's notifications.
+
+## Common questions
+
+- Do quiet hours cancel the reminders that come due overnight? No. A reminder that comes due in quiet hours is held and alerts once when they end.
+- Can quiet hours run past midnight? Yes. A window such as 10:00 PM until 6:00 AM spans midnight and is treated as one overnight stretch.
+- Can different reminders have different quiet hours? Yes. Each reminder can have its own From and Until times, and those replace the app-wide quiet hours for that reminder.
+- Can I set quiet hours for weekends only? No. Quiet hours are the same window every day.
+
+---
+
+# How to set a reminder that repeats every few hours on Android
+
+URL: https://backflippedstudios.com/timer-reminder/guides/set-hourly-reminders-on-android/
+
+Android has no single switch for a reminder every hour or every 4 hours, because the repeat options in Google Calendar and Google Tasks go by day, week, month or year. You have three workable choices: a row of separate clock alarms, a countdown timer you restart by hand, or an interval reminder app where you type in the gap.
+
+## Why the built-in apps make this awkward
+
+Google's own help page for repeating tasks lists the repeat units as day, week, month and year. Calendar events repeat the same way. The Clock app lets an alarm repeat on the days of the week you pick, but each alarm has one time of day.
+So none of them can say every 2 hours. Some phone makers ship their own reminder and clock apps with extra options. If yours offers an hourly repeat, use it. If it does not, pick one of the three options below.
+
+## Option 1: one clock alarm for each time
+
+Open the Clock app and add an alarm for each time you need, for example 8:00, 12:00, 4:00 and 8:00. Give each one a label so you know what it is for, and set it to repeat on the days you want.
+This works well when the times are the same every day and you want a loud alarm. It gets clumsy with short gaps, since an hourly reminder across a working day means eight or more alarms. The times are also fixed. If you do the task 40 minutes late, the next alarm still rings at its set time.
+
+## Option 2: a countdown timer you restart
+
+The Clock app's timer can count down 2 hours and ring. When it rings, you do the task and start the timer again. Many phones keep recent timers on screen, so restarting takes one tap.
+This suits a single afternoon, such as an ice pack routine or a study session. The weak point is the restart. The chain ends the first time you forget to start the timer again, and nothing tells you that it ended.
+
+## Option 3: an interval reminder app
+
+An interval reminder app repeats at a gap you type in and keeps going without a restart. Timer Reminder is one: it is an app for reminders every few hours that takes any number of minutes, hours or days.
+Before you choose an app, check three things. Does it count the gap from a fixed start time or from when you answered the last alert? What happens to an alert you miss? Can it stay silent at night? The guide to interval reminders and clock-time alarms explains why the first question matters.
+
+## Make sure the reminder can reach you
+
+Whichever option you use, test it once with a short gap before you rely on it. Set it for two minutes, lock the phone and wait for the sound.
+If nothing happens, the cause is usually a phone setting. Notifications may be switched off for the app, Do Not Disturb may be on, or a battery setting may be holding the app back. The checklist for reminder notifications that do not go off covers each one.
+
+## Step by step
+
+1. Decide between set times and a gap If the task belongs at fixed times of day, use clock alarms. If the gap between times is what matters, use a timer or an interval app.
+2. Set it up Add one labeled alarm per time, start a countdown timer, or type the gap into an interval reminder app.
+3. Test with a short gap Try a two-minute reminder with the phone locked to confirm you hear it.
+4. Plan for the night Leave out night-time alarms, or use an app with quiet hours, unless you need to be woken.
+
+## Common questions
+
+- Can Google Calendar repeat an event every 2 hours? Its repeat options are day, week, month and year. For a gap in hours you would create a separate event for each time of day and repeat each one daily.
+- What is the shortest gap I can use? It depends on the tool. The Clock timer counts in seconds, and Timer Reminder accepts any whole number of minutes from one minute up.
+- Will an hourly reminder drain my battery? A scheduled reminder uses very little power, because the phone only has to wake for a moment when the reminder is due.
+
+---
+
+# Interval reminders and clock-time alarms: how they differ
+
+URL: https://backflippedstudios.com/timer-reminder/guides/interval-reminders-vs-clock-alarms/
+
+A clock-time alarm goes off at set times of day, such as 8:00 and 2:00, whatever you did in between. An interval reminder goes off a set gap after the last one, such as 4 hours after you last answered it. Use clock times when the hour matters and an interval when the gap matters.
+
+## What a clock-time alarm does
+
+A clock-time alarm is tied to the time of day. You set 7:00 PM and it rings at 7:00 PM every day you chose, whether or not you dealt with yesterday's alarm and however late you were.
+That makes it predictable. You always know when the next one will ring, and it lines up with the rest of a day that also runs on the clock: meals, school runs, opening hours. The cost is that it knows nothing about what you did. If you act an hour late, the next alarm still arrives on time, which may be sooner than you wanted.
+
+## What an interval reminder does
+
+An interval reminder is tied to a gap. You set 4 hours and it rings 4 hours after its starting point. There are two kinds, and they behave differently when you are late.
+- Fixed grid. The gap is counted from the first start time. Alerts land at 2:00, 6:00 and 10:00 whatever you do.
+- Rolling. The gap is counted from when you answered. If the 2:00 alert is answered at 2:25, the next one is set for 6:25.
+With a rolling interval, the next alert never comes sooner than the full gap after your last answer.
+
+## When clock times fit better
+
+Choose clock times when the task belongs to a part of the day. Putting the bins out, a tablet your instructions say to take with breakfast and a weekly call all have a right time that does not move because you were late last time.
+Clock times are also easier to share. Everyone in a household can remember that something happens at 8:00 and 8:00. A rolling interval gives a different time each day, so only the phone knows when the next one is due.
+
+## When an interval fits better
+
+Choose an interval when the gap is the point. Water, screen breaks and an ice pack routine are all about how long it has been since last time. The same goes for instructions written as a gap, such as every so many hours.
+Intervals also suit days with no fixed shape. If you wake at a different time each day, or start a routine in the middle of the afternoon, there is no timetable to build. You start the reminder when you start the task. See things worth an interval reminder for more examples, and how to set hourly reminders on Android for the ways to set one up.
+
+## Drift and nights
+
+A rolling interval drifts later. Answer each alert ten minutes late and by evening the schedule has moved by half an hour or more. A 24-hour rolling interval is the clearest case, because it only matches a daily alarm if you answer at the same minute every day.
+Nights are the other difference. Clock alarms stop at night because you never set one for 3:00 AM. An interval reminder keeps counting, so it needs quiet hours or a pause if you do not want to be woken. For medicines, use the kind that matches how your instructions are written, and ask your pharmacist if you are unsure which is meant.
+
+## Which kind Timer Reminder is
+
+Timer Reminder is a rolling interval reminder app. Every reminder repeats at a gap of minutes, hours or days, counted from the moment you answered the last alarm. It cannot ring at a set clock time. A 1-day interval alerts 24 hours after your last answer. If you need 8:00 AM sharp every day, a normal clock alarm is the right tool, and you can run both side by side.
+
+## Common questions
+
+- Can I use both kinds at once? Yes. Many people keep a clock alarm for the things tied to a time of day and an interval reminder for water, breaks or anything else that goes by the gap.
+- Is a 24-hour interval the same as a daily alarm? Only on a fixed grid. With a rolling interval the next alert is 24 hours after you answered, so it moves later by however late you were.
+- Which is better for medication? The one that matches your instructions. If they give times of day, use clock alarms. If they give a gap in hours, an interval fits. Ask your doctor or pharmacist when the wording is unclear.
+
+---
+
+# Why phone reminders get missed and how to make them harder to ignore
+
+URL: https://backflippedstudios.com/timer-reminder/guides/why-you-miss-phone-reminders/
+
+Most missed reminders fail in one of three ways: the alert was too easy to overlook, it arrived when you could not act, or you dismissed it and it never came back. The fixes are to have fewer reminders, make the important ones stand out, and use a tool that keeps a reminder open until you answer it.
+
+## The alert looks like every other notification
+
+A reminder that arrives with the same short sound and the same banner as a chat message or a shop offer gets the same treatment. You glance, swipe and carry on. Most notifications need no action, so clearing them becomes automatic.
+Two changes help. Turn off notifications for apps whose alerts you never act on, so fewer things compete. Then give your reminders a sound that nothing else on the phone uses. On Android you can change the sound for an app's notification category in the phone's settings.
+
+## It arrives when you cannot act
+
+A reminder that goes off while you are driving, cooking or in a meeting is acknowledged and then lost. You mean to do it afterwards, and by then the alert is gone.
+Use snooze for this. A snooze of 5 or 10 minutes keeps the reminder alive through the thing that is blocking you. It also helps to move the reminder. If one always arrives during the school run, shift it to a time when you are standing still.
+
+## One swipe makes it disappear
+
+A standard notification fires once. After you swipe it away, nothing on the phone remembers that the task is still open. That is fine for news and a poor fit for something you have to do.
+Look for reminders that need an answer. A clock alarm rings until you stop it. Some reminder apps alert again until you mark the task done, and still show it as due if you missed every alert. A physical cue works too: leave the tablets by the kettle, or the bottle on the desk, until the job is done.
+
+## There are too many of them
+
+Each reminder you ignore makes the next one easier to ignore. If your phone nags you twenty times a day about things you rarely do, you stop hearing the two that matter.
+Go through your reminders and keep the ones you act on. For any you have ignored several days running, either change the time or the gap, or delete it. A short list that you obey beats a long one that you tune out.
+
+## The reminder does not say what to do
+
+A reminder that reads Meds or Stretch leaves you to work out the details at the moment you have the least attention to spare. Write the action in full: which medicine and how your instructions say to take it, or stand up and refill your glass.
+One reminder should ask for one action that takes a minute or two. If it stands for a ten-step job, the easy response is to dismiss it.
+
+## A reminder that waits for an answer
+
+Timer Reminder is built as a reminder that keeps reminding until it is done. While the app is open, a due reminder fills the screen with sound and closes only when you tap Taken or Done, a snooze time or Skip. An alarm you missed is still waiting when you open the app.
+Your phone can still silence any app. If alerts are not arriving at all, see the checklist for reminder notifications not going off on Android.
+
+## Common questions
+
+- Is a louder alarm the answer? It helps you notice the reminder, but it does not help when the timing is wrong. Pair a clear sound with a snooze you really use.
+- Should I use alarms instead of notifications? For a few important things, yes. A clock alarm rings until you stop it. Use it for too many things and you will start silencing alarms without thinking as well.
+- How many reminders should I keep? As few as you will act on. When you notice you are clearing reminders without doing the task, remove some.
+
+---
+
+# Reminder notifications not going off on Android: what to check
+
+URL: https://backflippedstudios.com/timer-reminder/guides/android-reminder-notifications-not-working/
+
+When a reminder does not go off on Android, the cause is usually one of four settings: notifications are off for the app, Do Not Disturb is filtering it, a battery setting is holding the app back, or the volume is turned down. Check them in that order. Menu names differ a little between phone makers and Android versions.
+
+## Check that the app may send notifications
+
+Open Settings, then Apps, choose the app and tap Notifications. The main switch has to be on. Since Android 13, an app must ask before it can send notifications, so if you tapped Don't allow when it first asked, they are off.
+On the same screen, most apps list notification categories, each with its own switch and its own sound setting. A reminder category can be set to silent while the app as a whole is allowed. Make sure the category that carries your reminders is on and set to make sound.
+
+## Check Do Not Disturb and other modes
+
+Do Not Disturb silences notifications from every app except the ones you allow. On recent Android versions it is under Settings, then Modes. On older phones, look under Sound or Notifications.
+Look at two things. First, whether a schedule turns it on without you, such as a bedtime mode. Second, its filters, which decide which apps may interrupt and whether alarms are allowed or blocked. If a reminder app has to reach you during Do Not Disturb, add it to the allowed apps. The guide to quiet hours and Do Not Disturb covers how to keep nights silent without losing reminders.
+
+## Check Battery Saver and per-app battery limits
+
+Battery Saver restricts what apps do in the background so the battery lasts longer, and that can delay alerts. Android's developer documentation says the exact restrictions are set by the phone's maker, so the effect differs between phones.
+There is also a battery setting for each app. Open Settings, then Apps, choose the app and tap Battery or App battery usage. Choose Unrestricted if alerts from that app must arrive on time. Samsung phones also keep lists of sleeping and deep sleeping apps under the battery settings. Take the reminder app off those lists.
+
+## Check the volume and the alarms permission
+
+Android has separate volume sliders for media, calls, notifications and alarms. Press a volume key, open the full panel and raise both the notification and the alarm slider, since a reminder app may use either one.
+On Android 12 and later there is also a special permission called Alarms & reminders. It lets an app schedule alerts for an exact time. You can find it under Settings, then Apps, then Special app access. If the reminder app is listed there and switched off, its alerts can arrive late.
+
+## Test with a two-minute reminder
+
+After each change, test it. Set a reminder for two minutes from now, lock the phone, put it down and wait. Then repeat the test with Battery Saver on, and once more after the phone has sat untouched for a while, since some limits only apply when the phone is idle.
+If the alert arrives in the test and still fails overnight, the likely cause is a schedule: Do Not Disturb, a bedtime mode, or the app's own quiet hours.
+
+## What Timer Reminder does when an alert is missed
+
+Timer Reminder works out whether a reminder is due from when you last answered it, so a silenced alert does not make it vanish. Open the app and the alarm appears, with a label showing how long ago it was due. That is the idea behind its reminders that stay due until you answer.
+If notifications are off for the app, its dashboard shows a banner saying so with a Turn on button. Even so, no app can override your phone's settings. Do not rely on it as your only safeguard for critical medication.
+
+## Common questions
+
+- Does Battery Saver block all notifications? No. It limits background activity, which can make some alerts late. What exactly it restricts depends on who made your phone.
+- Do alarms still ring in Do Not Disturb? That depends on your settings. Do Not Disturb has a filter for alarms that can be set to allow or block them, so check it on your phone.
+- Why do reminders only show up when I open the app? The usual cause is a battery restriction that stops the app working in the background. Set its battery use to Unrestricted and test again.
+- Does restarting the phone help? It is worth trying after a system update or when every app is affected at once. If one app is affected, the settings above are the more likely cause.
+
+---
+
+# How to keep track of several medicines after surgery
+
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-medications-after-surgery/
+
+Put every medicine on one written list copied from your discharge instructions, record each dose with the time at the moment you take it, and set a reminder for each medicine so nobody has to work it out from memory. Keep the list, the log and the medicines together in a place that everyone helping you knows about.
+
+## Start with one list from your discharge papers
+
+Copy each medicine onto a single page: its name, what it is for, how often it is taken as written on your instructions, any note such as with food, and the last day of the course if it has one. Copy the wording exactly.
+If two instructions seem to conflict, or you cannot tell how often something is meant to be taken, call the pharmacy or the surgical team before the first dose. When anything changes at a follow-up, update the page the same day and cross out the old line so nobody follows it.
+
+## Write down every dose when you take it
+
+A log has three columns: which medicine, what time, and who gave it. Fill it in at the moment the dose is taken. An entry written an hour later is a guess.
+The log is what answers the 3 a.m. question of when the last dose was. Paper on the fridge works well because everyone can see it. Many hospitals publish printable tracking charts for use after surgery, and you can ask your own team whether they have one. Take the log to follow-up appointments, where it shows what was taken and when.
+
+## Set a reminder for each medicine
+
+Give each medicine its own reminder with a clear name, set to the timing on your instructions. One shared alarm called Meds leaves you working out which medicine it means while half asleep.
+A reminder that records your answer can double as the log. Timer Reminder was made as a medication reminder for the week after surgery: each medicine runs on its own interval, and every Taken, Snooze or Skip is saved with its time. If you have been told to switch between two medicines, read how to keep track when alternating.
+
+## Make handovers between helpers simple
+
+Doubled doses often happen at a handover, when a partner comes home or the night shift changes. Agree on one log, and make it the rule that whoever gives a dose writes it down before doing anything else. The person taking over reads the log first.
+Keep the log next to the medicines so the two cannot be separated. If you use a phone app that does not sync between devices, the record lives on one phone. Decide whose phone that is, or keep the paper log as the shared record.
+
+## Plan for nights and for the end of each course
+
+Before you leave the hospital, or on a call to the pharmacy, ask whether any medicine needs to be taken through the night or whether it can wait until you wake. Set your night-time reminders to match the answer you were given.
+Write the last day of each course on the list. When a course ends, cross the medicine off and stop its reminder, so an old alarm does not prompt a dose you no longer need. Ask your pharmacist what to do with anything left over.
+
+## Step by step
+
+1. Make the list Copy each medicine, its timing and any notes from your discharge instructions onto one page.
+2. Start the log Put a chart with medicine, time and initials next to the medicines, with a pen.
+3. Set the reminders Add one clearly named reminder per medicine, using the timing on your instructions.
+4. Brief your helpers Show everyone the list and the log, and agree that each dose is written down as it is given.
+
+## Common questions
+
+- Is paper or an app better for tracking doses? Use whichever you will fill in at the moment of the dose. Paper is easy for a household to share, and an app adds the reminder. Some people use both.
+- What if I miss a dose or cannot remember taking one? Do not guess. Check your written instructions, and call your pharmacist or surgical team if they do not cover it.
+- How long should I keep the log? At least until your follow-up appointment, so you can show what you took. After that, keep it for as long as you are still taking any of the medicines.
+
+---
+
+# How to keep track when you are alternating two medicines
+
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-alternating-medicines/
+
+Record each dose the moment you take it, with the medicine's name and the time, in one place. The bottom line of that log then always tells you which one came last, and you never have to work it out from memory. The schedule itself has to come from your doctor or pharmacist.
+
+## Get the plan in writing first
+
+Before you organize anything, make sure you have the plan itself on paper. Ask your doctor or pharmacist to write down which medicines you are alternating, the gap they want for each one, any limit they have set for a day, and how many days it should go on.
+Keep that page with the medicines. This guide is about keeping track of a plan you have been given. It does not contain a schedule, and nothing in it should be read as one.
+
+## Why alternating is so easy to lose track of
+
+One medicine on a regular timing needs you to remember a single fact, which is when you last took it. Alternating two means holding two names and two times, and matching them up correctly. People usually have to do this while unwell, short of sleep, or caring for a child who is.
+Memory also blurs doses that look alike. The tablet from this morning and the one from last night merge into one. With a second carer in the house, each of you holds only part of the picture.
+
+## Keep one log with the name and the time
+
+Use one sheet for each person being treated, with a line for every dose: the time, which medicine, and who gave it. Write the line as the dose is taken. A phone note works as well as paper, as long as everyone who gives doses can see it and add to it.
+The value of the log is the last line. Anyone who picks it up can see which medicine was most recent and when, without asking and without relying on recall. For a wider setup with several medicines, see how to keep track of medications after surgery.
+
+## Make the two medicines hard to mix up
+
+Keep both medicines in their original packs, so the name and the label stay with the contents. Store the two packs apart from each other, in the same spots every time.
+A color for each one helps. Put a colored sticker or rubber band on each pack and use the same color of pen for that medicine in the log. A glance at the last line then tells you the color of the most recent dose. If two liquids come with similar measuring syringes or spoons, mark those with the same colors.
+
+## Use a reminder that asks which one you took
+
+A reminder can do part of the logging for you. Timer Reminder works as an alternating medication tracker: you list both medicines on one reminder, and when the alarm shows it asks What are you taking? with a button for each. Under the question it prints what you recorded last time, and the reminder's card shows the same with the time.
+The app repeats back what you told it. It does not choose the next medicine, check doses or enforce a gap, so the written plan stays in charge.
+
+## If you lose track anyway
+
+Do not guess, and do not settle it by picking the more likely answer. Call your pharmacist or doctor, tell them what you know for certain, such as the last dose that is written down, and let them decide what happens next.
+Then fix the gap in the system that let it happen. It is usually a dose given in a hurry and written down later, or not at all. The guide on what to do when you cannot remember taking a dose has more ways to leave a mark each time.
+
+## Common questions
+
+- Can one reminder cover both medicines? Only if your written plan gives one gap between doses that applies to both. If each medicine has its own timing, give each one its own reminder.
+- Should two carers keep separate logs? No. Keep one log that both of you write in and read before giving anything. Two logs can each look complete while missing the other person's doses.
+- Does a tracking app know which medicine comes next? Timer Reminder does not. It shows what you recorded last and when. Which medicine comes next is decided by the plan from your doctor or pharmacist.
+
+---
+
+# What to do when you can't remember if you took your medicine
+
+URL: https://backflippedstudios.com/timer-reminder/guides/cant-remember-if-i-took-my-medicine/
+
+If you cannot remember whether you took a dose, do not guess. Look for evidence first, then check the leaflet or ask your pharmacist what to do. To stop it happening again, leave a mark every time you take a dose: an empty compartment in a pill organizer, a tick on a chart, or a tap in an app that records the time.
+
+## What to do right now
+
+Look for evidence before you decide anything. Check a pill organizer if you use one. Look at the blister pack, since some are printed with the days of the week. Ask anyone who was with you.
+If you are still unsure, do not settle it by guessing. Whether a late or repeated dose matters depends on the medicine. The leaflet that comes in the pack often has a section on what to do if you forget a dose. Your pharmacist can answer the question for your medicine in a short phone call.
+
+## Why routine doses are hard to remember
+
+Taking a tablet you take every day is automatic. You do it while thinking about something else, in the same place, with the same glass. That is good for getting it done and bad for remembering it. Today's dose leaves no clear memory of its own, and yesterday's looks just like it.
+Trying harder to remember does not solve this. The fix is a record outside your head, made at the moment of the dose. The methods below are all ways of leaving that mark.
+
+## Use a pill organizer or the pack itself
+
+A weekly organizer has a compartment for each day, and some have several per day. If today's compartment is empty, you took it. Fill the organizer once a week at a calm moment, with the labels in front of you.
+Ask your pharmacist before moving a medicine into an organizer, because some should stay in their original packaging. If your tablets come in a blister pack marked with days, the pack can do the same job.
+
+## Tick a chart or turn the bottle
+
+A paper calendar kept beside the medicine, with a pen tied to it, is hard to beat. Tick the day as you swallow the dose. For more than one dose a day, write the time in place of the tick.
+Some people turn the bottle upside down after the morning dose and stand it upright again at bedtime. That works if you reset it every night. It fails the first time you forget to, so a tick that stays on the page is the safer habit.
+
+## Let the reminder keep the record
+
+A reminder that makes you answer it can log the dose in the same tap. In Timer Reminder, marking a medication reminder Taken saves the time, and the reminder's card shows when you last took it. The History screen lists each day's entries. The medication reminder page shows how that looks during a recovery week.
+One limit to know about: Timer Reminder repeats by interval and cannot ring at a set clock time. A once-a-day reminder alerts 24 hours after your last answer. See interval reminders and clock-time alarms for what that means in practice.
+
+## Pick one method and keep it with the dose
+
+Any of these works if the mark is made in the same moment as the dose. Keep the chart, the organizer or the phone where the medicine is, so marking it takes no extra steps.
+Use one method only. Two half-kept records are worse than one, because when they disagree you are back to guessing. If someone else sometimes gives you your medicine, show them the method and ask them to use it too.
+
+## Common questions
+
+- Is it safe to take another dose if I am not sure? That depends on the medicine, so it is not something to settle by guessing. Check the leaflet or ask your pharmacist.
+- Do pill organizers work for every medicine? No. Some medicines need to stay in their original packaging. Your pharmacist can tell you which of yours can go in an organizer.
+- What if I tap Taken by mistake in Timer Reminder? Tap Undo right after marking it from the dashboard. You can also press and hold the entry in History to delete it.
+
+---
+
+# How to remember to drink water during the day
+
+URL: https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-drink-water/
+
+Keep water where you can see it, tie drinking to things you already do, and add a timed nudge for the long stretches when neither of those works. Forgetting usually happens when you are absorbed in something else, so the prompt has to come from outside your head.
+
+## Keep water in sight
+
+A bottle in your bag does nothing for you. A glass or bottle on the desk, next to your keyboard or by the sofa, prompts you every time your eyes pass over it. Fill it first thing in the morning, before you sit down to anything.
+Refill it as soon as it is empty. An empty bottle on the desk is the point where most people stop drinking for the afternoon. If the tap is far away, keep a larger jug within reach and pour from that.
+
+## Attach it to things you already do
+
+Habits you already have make good triggers, because they happen without a reminder. Pick a few and add a glass of water to each one:
+- when you get up
+- with each meal
+- while the kettle boils or the coffee brews
+- each time you come back from the bathroom
+- when you finish a meeting or a class
+You do not need all of them. Two or three that fit your day are enough to spread drinks from morning to evening.
+
+## Set a timed nudge for the gaps
+
+Routines leave holes, such as a long afternoon at a screen with no meals and no meetings. A repeating reminder covers those. Any tool that repeats will do: a phone alarm, a kitchen timer, a smartwatch, or a reminder app.
+Choose a gap you will really respond to. An hour is a common starting point, and a nudge that comes too often gets ignored. If you want one with nothing else attached, Timer Reminder is a water reminder app with no ads and no account. It reminds you at the interval you set and does not count glasses.
+
+## Make the nudge easy to act on
+
+A reminder only helps if the water is within reach when it goes off. If responding means a trip to the kitchen, you will dismiss it and mean to go later. Pair the reminder with the bottle on the desk.
+When a nudge lands in the middle of a call, snooze it for a few minutes. Swiping it away usually means the drink never happens. If you find you are ignoring most of them, make the gap longer. The guide on why phone reminders get missed has more on this.
+
+## Whether to count what you drink
+
+Some people like a daily total and a goal to hit. Others find the logging becomes a chore and give up on the whole thing. If you only need to be reminded, a plain nudge with no counting is enough.
+This guide does not give an amount to aim for. How much a person needs varies with body size, activity, weather and health. If you have a medical condition or take medicine that affects how much you should drink, ask your doctor what is right for you.
+
+## Keep reminders out of your night
+
+A water reminder that runs around the clock will wake you. Turn it off in the evening, or use a tool that has quiet hours so it stops by itself. The guide to quiet hours and Do Not Disturb explains the two ways to silence a phone at night and what happens to a reminder that comes due while you sleep.
+You may also want the reminder to stop a while before bedtime, so the last nudge of the day does not come as you are getting into bed.
+
+## Common questions
+
+- How often should a water reminder go off? There is no single right gap. Start with one you will respond to, such as an hour, and make it longer or shorter after a few days.
+- Do I need a special app to remind me to drink water? No. Any repeating alarm or timer works. A dedicated water app adds counting and goals, which some people want and others do not.
+- Why do I forget to drink until the evening? Usually because nothing in a busy day prompts it. A visible bottle and a timed nudge give you the prompt that is missing.
+
+---
+
+# How to keep a simple log of when you last did something
+
+URL: https://backflippedstudios.com/timer-reminder/guides/log-when-you-last-did-something/
+
+Record the date and time at the moment you do the thing, in one fixed place, with as little effort as you can manage. A wall calendar, a notes file or a reminder app that logs each completion all work. What matters most is that the entry is made the second the task is done.
+
+## What a last-done log needs
+
+A log like this needs very little: what was done, when, and in a shared home, who did it. Leave out everything else. Each extra field you ask of yourself makes it less likely you will fill the log in next time.
+Decide whether the date is enough or you need the time as well. For something that happens weekly, the date will do. For anything that can happen more than once a day, such as feeding a pet, record the time too.
+
+## Paper, kept where the task happens
+
+A calendar or a sheet of paper fixed at the spot where the task happens is the lowest-effort log there is. Put a sheet inside the cupboard door where the pet food is kept, next to the boiler, or beside the plants, with a pen on a string.
+Paper is also shared by default. Anyone in the house can read it and add to it without an app or a login. Its weak point is looking back. Finding out how often you did something last spring means turning pages and counting.
+
+## A phone note or a spreadsheet
+
+A single note per task works well on a phone. Add a new line at the top each time, with the date and time typed in, so the latest entry is always the first thing you see. Pin the note so it is one tap away.
+A spreadsheet is worth it only if you want to sort or count the entries later. For most household tasks it is more than you need, and opening it takes just enough effort that entries get skipped.
+
+## A reminder that logs when you tap Done
+
+If the task repeats at a regular gap, a reminder can prompt you and keep the log in one step. Timer Reminder is an interval reminder app that works this way. With Keep a history on, tapping Done or Taken saves the time. The reminder's card shows when you last did it, and the History screen lists entries by day.
+Know its limits before you rely on it. The history stays on one phone and cannot be exported. Deleting a reminder deletes its history too, so pause a reminder if you want to keep the record.
+
+## Which tasks are worth logging
+
+Log the things you do on autopilot, share with someone else, or do at long gaps. Those are the ones where memory fails. Common examples:
+- watering plants
+- feeding a pet or giving its medicine
+- changing a water filter or a furnace filter
+- a child's medicine when two adults share the care
+- cleaning something that needs it every few weeks
+Skip anything where the result is obvious by looking. Nobody needs a log to see that the dishwasher has been emptied. For more ideas, see things worth a repeating reminder.
+
+## Common questions
+
+- Should I log the time or only the date? Log the time for anything that can happen more than once a day. For weekly or monthly tasks the date is enough.
+- Can several people share one log? Yes, with paper in a shared spot or a shared note. Timer Reminder does not sync between phones, so its history is a record for one person's phone.
+- Can I fix a wrong entry in Timer Reminder? Yes. Tap Undo right after marking a reminder from the dashboard, or press and hold an entry in History to delete it.
+
+---
+
+# Quiet hours vs Do Not Disturb: keeping reminders silent at night
+
+URL: https://backflippedstudios.com/timer-reminder/guides/quiet-hours-vs-do-not-disturb/
+
+Do Not Disturb is a phone-wide setting that silences calls and notifications from every app, apart from the exceptions you allow. Quiet hours are a setting inside a single app that stops that app alerting during a daily window. Use Do Not Disturb to protect your sleep from everything, and quiet hours when you want one app's reminders held until morning.
+
+## What Do Not Disturb does
+
+Do Not Disturb belongs to the phone. When it is on, notifications arrive without sound or vibration unless they come from a person or an app you have allowed. It has its own setting for alarms, which you can allow or block. You can switch it on by hand or have it follow a schedule. On recent Android versions it sits under Settings, then Modes.
+The notifications are not deleted. Depending on your settings they are either listed quietly or hidden until Do Not Disturb turns off. Nothing rings again in the morning to tell you what came in.
+
+## What quiet hours in an app do
+
+Quiet hours belong to one app. You give it a start and an end time, and the app does not alert between them. Everything else on the phone carries on as normal, so calls and messages still come through.
+Apps differ in what they do with a reminder that falls inside the window. Some drop it. Some hold it and alert when the window ends. Check which your app does before you trust it with anything that matters, because the name of the setting is the same either way.
+
+## What happens to a reminder that comes due overnight
+
+Under Do Not Disturb, the reminder's notification arrives silently at 3:00 AM and sits in the list with everything else from the night. In the morning it is one line among many, and it made no sound. A reminder that repeats may have gone off several times by then.
+Under quiet hours that hold alerts, nothing happens at 3:00 AM. When the window ends, the reminder alerts as a fresh alarm with sound. For a reminder you want to act on after waking, that second behavior is usually the one you are after.
+
+## Which one to use
+
+Most people end up using both. Do Not Disturb keeps the whole phone silent at night, and quiet hours make sure a reminder app delivers its held alerts in the morning.
+A reminder that has to wake you is the exception. If your doctor has told you to take something during the night, leave quiet hours off for that reminder, and allow the app through Do Not Disturb or use a clock alarm with alarms allowed. Then test it on a night when nothing depends on it. If alerts are missing in the daytime too, work through the Android notification checklist.
+
+## Choosing a window that works
+
+Start the window a little before you go to bed and end it at the time you are reliably up. If it ends earlier than that, the held reminders will be your wake-up call. A window may cross midnight, so 10:00 PM to 6:00 AM is one stretch.
+Think about days that differ. A window set for workdays may end too early at the weekend. Some apps let you set different hours for different days, and others use one window every day.
+
+## Quiet hours in Timer Reminder
+
+Timer Reminder is a reminder app with quiet hours of the holding kind. Switch on Quiet hours in Settings to cover every reminder, starting from 10:00 PM to 6:00 AM, or give a single reminder its own window. A reminder that comes due inside the window alerts once at the Until time, and it does not replay every alert it would have sent overnight. The window is the same every day of the week.
+
+## Common questions
+
+- Does Do Not Disturb delete notifications? No. It stops them making sound, and depending on your settings it can also hide them until it turns off.
+- Can Do Not Disturb silence just one app? It works the other way round: it silences everything except what you allow. To silence one app, mute that app's notifications in its notification settings, or use its quiet hours if it has them.
+- Will my morning alarm still ring in Do Not Disturb? That depends on your settings. Do Not Disturb has a filter for alarms that can allow or block them, so check it before you rely on it.
+
+---
+
+# How to remind yourself to stand up, stretch and take breaks
+
+URL: https://backflippedstudios.com/timer-reminder/guides/remind-yourself-to-take-breaks/
+
+Set a repeating reminder at a gap you can keep to, decide in advance what you will do when it goes off, and attach the rest of your breaks to things that already interrupt your day. A timed prompt helps because long stretches of focus hide how much time has passed.
+
+## Pick a gap you will keep to
+
+There is no single correct gap for everyone. People commonly choose 30, 45 or 60 minutes for standing up. A reminder you obey every hour does more for you than one you dismiss every 20 minutes, so start long and shorten it once the habit holds.
+For screen breaks there is a well-known rule of thumb called 20-20-20, which eye care organizations pass on as a way to ease eye strain: every 20 minutes, look at something about 20 feet away for 20 seconds. If you want to try it, a 20-minute reminder is all the equipment you need.
+
+## Decide what the break is
+
+A reminder that says Take a break is easy to wave away, because it asks you to make a decision in the middle of your work. Name the action in the reminder itself: stand up and refill your water, walk to the window, roll your shoulders, check how you are sitting.
+Keep the action short. A minute or two is enough for a reminder you will meet many times a day. If each break turns into a ten-minute detour, you will start skipping them on busy days, which are often the days you sit the longest.
+
+## Use the interruptions you already have
+
+Some breaks need no timer. Take phone calls standing up. Stand when a meeting ends, before the next thing starts. Walk to refill your glass when it is empty, which also takes care of drinking. The guide on remembering to drink water pairs well with this one.
+These cover the busy parts of a day. The timed reminder is for the quiet parts, when nothing interrupts you for two hours and you only notice when you stand up stiff.
+
+## Choose a tool that repeats by itself
+
+A kitchen timer or the phone's countdown timer works, but you have to restart it every time, and the chain ends the first time you forget. Many smartwatches have a prompt to stand. Break software on a computer can dim or lock the screen, which is hard to ignore and no use away from the desk.
+A phone reminder that repeats at a set gap goes where you go and needs no restart. Timer Reminder is an app for reminders at any interval, from every few minutes to every few hours, and each gap is counted from when you answered the last one.
+
+## Keep the reminder inside working hours
+
+A break reminder that follows you into the evening gets switched off for good. Limit it to the hours you spend at the desk. The simple way is to pause it when you finish and resume it the next morning.
+If the tool has quiet hours, you can set a silent window that runs from the end of your working day to the start of the next one. Check whether the window applies every day. If it does, you will still want to pause the reminder at weekends.
+
+## When you keep ignoring it
+
+If you are dismissing most of your break reminders, change something. Make the gap longer, or make the action smaller. Use a short snooze when a reminder lands in the middle of a sentence, so that it comes back in five minutes.
+It also helps to move the phone out of reach of your mouse hand, so that answering the reminder means moving. For more on why reminders stop working, see why phone reminders get missed.
+
+## Common questions
+
+- How often should I take a break from sitting? This guide does not set a number. Pick a gap you will keep to, and ask a doctor or physiotherapist if you have pain or a condition that sitting affects.
+- Can a break reminder run only during work hours? Yes, if the tool has quiet hours or you pause it. In Timer Reminder the quiet window is the same every day, so pause the reminder at weekends.
+- What if a reminder goes off during a meeting? Snooze it for a few minutes. If your phone is in Do Not Disturb for the meeting, the alert may arrive silently, so check the app afterwards.
+
+---
+
+# How to remember to give your pet its medicine
+
+URL: https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/
+
+Write the vet's instructions on a chart next to where the medicine is kept, have whoever gives a dose mark it straight away, and set a reminder on the phone of the person responsible. In a shared home the common failure is two people each assuming the other gave the dose, or both giving it.
+
+## Get the instructions in writing
+
+Before you leave the vet, make sure you have the details written down: the name of the medicine, how often to give it, whether it goes with food, how many days the course lasts, and what to do if a dose is missed or spat out.
+The label on the pack often has the first few. Ask about the rest. A pet cannot tell you it has already had its tablet, so the written plan and your own record are all there is to go on. If anything is unclear later, call the practice before guessing.
+
+## Put a chart where the medicine lives
+
+Draw a grid with a row for each day and a column for each dose. Stick it to the cupboard door or the fridge, wherever the medicine is kept, and tie a pen to it. Whoever gives a dose writes the time and their initials in the box before doing anything else.
+The chart is the household's shared record. Before anyone gives the animal anything, they look at the chart. An empty box means the dose has not been given. A filled box means it has, however hungry the dog is acting.
+
+## Agree who is responsible
+
+Give each dose an owner. It could be one person for the whole course, or one for mornings and another for evenings. What matters is that for any given dose, everyone knows whose job it is, and that person knows it too.
+If the owner of a dose is going to be out, they hand it over by name to someone else. When a pet sitter or a relative steps in, show them the chart and the written instructions, and ask them to fill in the boxes the same way.
+
+## Set a reminder that waits for an answer
+
+A chart records doses. It does not prompt them. Add a reminder on the phone of the person responsible, named after the animal and the medicine, using the timing the vet gave you.
+Choose one that keeps the task open until you deal with it. Timer Reminder is a reminder that waits until you answer. It repeats at an interval, the alarm stays due until you tap Taken, Snooze or Skip, and each answer is saved with its time. It lives on one phone and does not sync, so the paper chart remains the record the household shares.
+
+## Treatments that come round every few weeks
+
+Long gaps are the easiest to forget, because no routine carries them. For a treatment that is due on a date, a repeating calendar event is the natural tool. Add an alert a few days ahead so you have time to buy the next pack.
+If the vet gave you a gap in days, an interval reminder suits it, as long as it accepts a number of days and counts from when you last marked the treatment done. Either way, write the date on the chart or on the pack as well.
+
+## Keep a record you can show the vet
+
+At a check-up the vet may ask whether the full course was given and whether any doses were missed. A filled-in chart answers that in a few seconds. Keep it until the course is over and the follow-up is done. If you gave a dose late or the animal spat one out, note that in the box too.
+The same kind of record works for feeding and other jobs a household shares. See how to keep a simple log of when you last did something.
+
+## Common questions
+
+- What if I am not sure my pet got its dose? Do not guess. Call your vet, because the right thing to do depends on the medicine.
+- Can two people get the same reminder? Not from Timer Reminder, which has no account or sync. Each person can set their own reminder, but then the paper chart is what stops a dose being given twice.
+- Is Timer Reminder made for pets? No. It is a general interval reminder, and you name each reminder yourself. It gives no veterinary advice.
+
+---
+
+# How to keep track of an eye drop schedule
+
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/
+
+Write the schedule from your eye clinic on one chart, tick each drop as you put it in, and set a separate reminder for each bottle. Eye drop plans are easy to lose track of because there can be several bottles, each with its own timing, and the timing can change from one week to the next.
+
+## Get the whole schedule on one page
+
+For each bottle, write down its name, which eye it is for, how often it is used, and the day it stops. Copy this from the instructions your clinic or pharmacist gave you. Many clinics hand out a printed chart, so ask whether yours has one.
+If the plan changes over the weeks, write out each week's version and put the dates on it. Then you are never working out today's timing from a paragraph of text. If any part of the instructions is unclear, ask the clinic before you start.
+
+## Make the bottles easy to tell apart
+
+Eye drop bottles are small and look alike, and the print is hard to read when your sight is blurred. If the caps are different colors, write the cap color next to each bottle's name on the chart. If they are not, number the bottles with a marker or a sticker and use the same numbers on the chart.
+Keep them together in one place, stored the way the label says. Keep the boxes too if the full instructions are printed on them.
+
+## Tick each drop as you go
+
+Lay the chart out with a row for each bottle and a box for each time it is used in a day. Tick the box as soon as the drop is in. If someone else puts your drops in for you, they tick the box.
+The chart settles the usual doubt, which is whether you did the second bottle or only the first. A drop leaves no trace you can check afterwards, so the tick is the only evidence. The same idea is covered in what to do when you cannot remember taking a dose.
+
+## Set a reminder for each bottle
+
+Give each bottle its own reminder and name it the way you named it on the chart, such as left eye, white cap. A single alarm for all your drops leaves you working out which bottle it means.
+Match the tool to how the instructions are written. If they give a gap in hours, an interval reminder fits. Timer Reminder, a medication reminder for after surgery, handles that with one reminder per bottle. If they say a number of times a day, ask the clinic how they want those spaced, or set clock alarms at times that suit your waking hours. Timer Reminder repeats by interval only and cannot ring at set clock times.
+
+## When the plan changes or you miss a drop
+
+On the day the timing changes, update the chart and every reminder before the next drop is due. An old reminder still running on last week's timing is worse than no reminder.
+If you miss a drop, or cannot tell whether you put one in, follow the written advice from your clinic. If it does not cover the situation, phone and ask. Do not make up for a missed drop by guessing. This guide covers organization only and is not medical advice.
+
+## Common questions
+
+- Can I use one reminder for all my eye drops? Only if every bottle follows the same timing in your instructions. Otherwise give each bottle its own reminder so the alert tells you which one is due.
+- Is an app enough, or do I need a paper chart too? A chart is easier for a helper to read and fill in, and it shows the whole day at a glance. A reminder app adds the prompt. Using both is common.
+- Does Timer Reminder know my eye drop schedule? No. It reminds you at the intervals you enter and records your answers. It is not a medical device, and the schedule comes from your clinic.
+
+---
+
+# Things worth setting a repeating interval reminder for
+
+URL: https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/
+
+An interval reminder suits anything where the gap since last time matters more than the time on the clock: drinking water, breaks from the screen, an ice pack routine, a course of medicine, watering plants. If a task belongs to a fixed time of day, a normal alarm or calendar event is the better tool.
+
+## Through the working day
+
+- Drinking water. A nudge every hour or so covers the long stretches when nothing else prompts you. See how to remember to drink water.
+- Standing up and stretching. Name the action in the reminder so there is nothing to decide. See how to remind yourself to take breaks.
+- Resting your eyes. A short gap, with a look out of the window each time.
+- Checking how you are sitting. One line of text is enough to make you sit back.
+These all share one trait. The time on the clock is irrelevant, and what counts is how long it has been since the last one.
+
+## During a recovery or an illness
+
+- Medicines whose instructions give a gap in hours. Set one reminder per medicine.
+- An ice pack or heat pack routine, at the timing you were told.
+- Eye drops from several bottles. See how to keep track of an eye drop schedule.
+- Exercises a physiotherapist asked you to repeat through the day.
+For anything medical, the timing comes from your doctor, pharmacist or therapist, and the reminder only carries it. A reminder is also not a safeguard on its own, since a phone can silence any app.
+
+## Looking after someone else
+
+- A newborn's feeds. Tired parents lose track of when the last feed was. A reminder that restarts when you tap Done, and keeps a log, answers that question at night. Use the timing your midwife or paediatrician gave you.
+- A child's medicine when two adults share the care, so the time of the last dose is written down instead of held in someone's head.
+- A pet's medicine. See how to remember to give your pet its medicine.
+When several people share the job, remember that a reminder on one phone is seen by one person. Pair it with a paper chart everyone can read.
+
+## Around the house
+
+- Watering plants every few days.
+- Feeding a sourdough starter at the gap your recipe gives.
+- Changing a filter or cleaning something on a gap counted in days.
+- Moving the laundry on. A reminder that alerts once and then switches off suits one-off jobs like this.
+Gaps counted in days work well when the count should start from when you last did the job. Water the plants two days late and the next reminder moves two days later with it.
+
+## Tasks that do not suit an interval
+
+Some things belong to the clock or the calendar. Putting the bins out, paying a bill, a tablet your instructions tie to breakfast and a weekly class all have a right moment that does not move because you were late last time. Use a clock alarm or a repeating calendar event for those.
+An interval counted from your last answer drifts a little later each time you respond late. That suits a water reminder and does not suit a train. The guide to interval reminders and clock-time alarms goes through the difference.
+
+## Setting them up so they last
+
+Start with two or three reminders. Give each one a name that says exactly what to do, and choose a gap you will respond to. Keep them silent at night unless you need to be woken, and remove any reminder you have ignored for several days.
+Timer Reminder is an app for reminders every few hours, minutes or days. It runs several reminders side by side, each with its own interval, and its dashboard lists them in the order they will alert.
+
+## Common questions
+
+- How many repeating reminders is too many? You have too many when you start clearing them without doing the task. Cut back to the ones you act on.
+- Can I pause a reminder I only need sometimes? In Timer Reminder, yes. Choose Pause from the reminder's menu and it moves to a Paused list. Resume starts a fresh interval, which suits something like an ice pack routine.
+- Can a reminder repeat every few days? Yes. Timer Reminder takes any whole number of minutes, hours or days.

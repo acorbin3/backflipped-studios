@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAGR calculator: compound annual growth rate</title>
+<meta name="description" content="Enter a starting value, an ending value and the number of years to get the compound annual growth rate. Formula, worked example and what CAGR hides.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Stock-TA">
+<meta property="og:title" content="CAGR calculator: compound annual growth rate">
+<meta property="og:description" content="Enter a starting value, an ending value and the number of years to get the compound annual growth rate. Formula, worked example and what CAGR hides.">
+<meta property="og:url" content="https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/">
+<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/", "url": "https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/", "name": "CAGR calculator", "description": "Enter a starting value, an ending value and the number of years to get the compound annual growth rate. Formula, worked example and what CAGR hides.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stock-TA", "item": "https://backflippedstudios.com/stock-ta/"}, {"@type": "ListItem", "position": 2, "name": "Stock calculators", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/"}, {"@type": "ListItem", "position": 3, "name": "CAGR calculator", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does CAGR stand for?", "acceptedAnswer": {"@type": "Answer", "text": "Compound annual growth rate. It is the constant yearly rate that links a starting value to an ending value over a number of years."}}, {"@type": "Question", "name": "Is CAGR the same as average annual return?", "acceptedAnswer": {"@type": "Answer", "text": "No. A simple average of yearly returns ignores compounding and is usually higher. CAGR is the rate that actually reproduces the ending value when compounded."}}, {"@type": "Question", "name": "Can CAGR be negative?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If the ending value is below the starting value, the CAGR is negative. $10,000 falling to $8,000 over two years is about minus 10.56 percent a year."}}, {"@type": "Question", "name": "Can I use months instead of years?", "acceptedAnswer": {"@type": "Answer", "text": "Convert them to years first. Eighteen months is 1.5 years and 30 months is 2.5 years."}}]}</script>
+<style>
+.x-fig{margin:0;display:grid;gap:8px}
+.x-cs,.x-cp{width:100%;height:auto;display:block}
+.x-bg{fill:var(--surface);stroke:var(--line)}
+.x-band{fill:var(--tint)}
+.x-grid{stroke:var(--line);stroke-width:1}
+.x-ax{fill:var(--muted);font:500 12px var(--body)}
+.x-lab{fill:var(--ink);font:700 12.5px var(--body)}
+.x-up{fill:var(--surface);stroke:#3ddc97;stroke-width:2}
+.x-dn{fill:#ff6b6b;stroke:#ff6b6b;stroke-width:2}
+.x-wu{stroke:#3ddc97;stroke-width:2}
+.x-wd{stroke:#ff6b6b;stroke-width:2}
+.x-in .x-up{fill:var(--tint)}
+.x-lead{opacity:.62}
+.x-key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.x-key svg{width:.8em;height:1.3em;display:inline-block}
+.x-keys{display:grid;gap:4px}
+@media(max-width:480px){.x-idx{font-size:.84rem}.x-idx td,.x-idx th{padding:8px 6px}}
+.x-price{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.x-dot{fill:var(--ink)}
+.x-pl{stroke:var(--link);stroke-width:2;stroke-dasharray:6 4;fill:none}
+.x-pt{fill:var(--link);font:700 12px var(--body)}
+.x-facts li{font-size:.96rem}
+.x-formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);overflow-x:auto;line-height:1.7}
+.x-formula span{display:block;padding-left:1.6em;text-indent:-1.6em}
+.x-idx td:first-child a{font-weight:700}
+.x-hint{color:var(--muted);font-size:.9rem;margin:0}
+.x-fig figcaption{margin-top:0}
+
+.x-calc .row label{flex:1 1 9.5rem;min-width:0}
+.x-calc input,.x-calc select,.x-calc textarea{width:100%}
+.x-calc textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--strong);background:var(--surface);
+color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
+.x-sub{color:var(--soft);font-size:.98rem;margin:0}
+.x-lot{border:1.5px solid var(--strong);border-radius:12px;padding:6px 12px 12px;margin:0;min-width:0}
+.x-lot legend{font-weight:700;color:var(--ink);padding:0 6px;font-size:.92rem}
+.x-rows{display:grid;gap:12px}
+.x-num td,.x-num th{text-align:right;font-variant-numeric:tabular-nums}
+.x-num th:first-child,.x-num td:first-child{text-align:left}
+.x-tight{font-size:.84rem}
+.x-tight td,.x-tight th{padding:8px 6px}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Stock-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock-TA</a> <span aria-hidden="true">/</span> <a href="../">Stock calculators</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Stock calculators</p>
+    <h1>CAGR calculator</h1>
+    <p class="lede">CAGR, the compound annual growth rate, is the steady yearly rate that would take an investment from its starting value to its ending value. Divide the end by the start, raise the result to the power of one over the number of years, and subtract one. $10,000 growing to $16,105.10 in five years is a CAGR of 10 percent.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody">
+<h2>CAGR calculator</h2>
+<div class="tool x-calc">
+  <div class="row"><label for="cg-start">Starting value ($) <input id="cg-start" type="text" inputmode="decimal" autocomplete="off" value="10000"></label><label for="cg-end">Ending value ($) <input id="cg-end" type="text" inputmode="decimal" autocomplete="off" value="16105.10"></label><label for="cg-years">Years <input id="cg-years" type="text" inputmode="decimal" autocomplete="off" value="5"></label></div>
+  <div aria-live="polite"><p class="out" id="cg-out">CAGR: 10.00% per year</p><p class="x-sub" id="cg-sub">Total change: 61.05% over 5 years. The ending value is 1.61 times the starting value.</p></div>
+  <p class="x-hint">Years can be a decimal. Eighteen months is 1.5.</p>
+</div>
+<h2>The formula</h2>
+<p class="x-formula"><span>CAGR = (ending value &divide; starting value)<sup>1 &divide; years</sup> &minus; 1</span></p>
+<p>CAGR stands for compound annual growth rate. It is the single yearly rate that would turn the starting value into the ending value if the growth were perfectly even and each year's gain were reinvested.</p>
+<h2>Worked example</h2>
+<p>$10,000 grows to $16,105.10 in 5 years.</p>
+<ol><li>Divide: 16,105.10 &divide; 10,000 = 1.61051.</li><li>Take the fifth root, which is the same as raising to the power 1 &divide; 5: 1.61051<sup>0.2</sup> = 1.10.</li><li>Subtract 1: 0.10, so the CAGR is 10 percent a year.</li></ol>
+<p>The total gain was 61.05 percent. Dividing that by 5 gives 12.21 percent, which overstates the yearly rate because it ignores compounding. Check it forward: 10,000 &times; 1.10 &times; 1.10 &times; 1.10 &times; 1.10 &times; 1.10 = 16,105.10.</p>
+<h3>Total gain to yearly rate</h3>
+<div class="scroll"><table class="data x-num"><thead><tr><th scope="col">Total gain</th><th scope="col">Over 3 years</th><th scope="col">Over 5 years</th><th scope="col">Over 10 years</th><th scope="col">Over 20 years</th></tr></thead><tbody><tr><th scope="row">+25%</th><td>7.72%</td><td>4.56%</td><td>2.26%</td><td>1.12%</td></tr><tr><th scope="row">+50%</th><td>14.47%</td><td>8.45%</td><td>4.14%</td><td>2.05%</td></tr><tr><th scope="row">+100%</th><td>25.99%</td><td>14.87%</td><td>7.18%</td><td>3.53%</td></tr><tr><th scope="row">+200%</th><td>44.22%</td><td>24.57%</td><td>11.61%</td><td>5.65%</td></tr><tr><th scope="row">+400%</th><td>71.00%</td><td>37.97%</td><td>17.46%</td><td>8.38%</td></tr></tbody></table></div>
+<h2>What CAGR hides</h2>
+<ul>
+<li><strong>The path.</strong> A stock that climbed steadily and one that halved and then tripled can share the same CAGR. The figure uses only the first and last values.</li>
+<li><strong>The dates.</strong> Moving the start or end by a few months can change the answer a lot, especially over short spans or around a sharp move.</li>
+<li><strong>Money added or taken out.</strong> If you made deposits or withdrawals along the way, the simple formula no longer describes your return.</li>
+<li><strong>The future.</strong> CAGR describes a period that has ended. It is not a forecast, and past results do not predict future ones.</li>
+</ul>
+<p>The same caution applies to strategy tests. A backtest reports what a rule returned over the candles it was run on, and you can convert that total into a yearly rate here if you know the time span. The guide on <a href="../../guides/what-is-backtesting/">what backtesting means</a> explains why that figure describes the past only. For a single buy and sell, the <a href="../percentage-gain-loss-calculator/">percentage gain and loss calculator</a> gives the total change, and the <a href="../dividend-yield-calculator/">dividend yield calculator</a> covers the income side.</p>
+</article>
+  <aside class="side late"><div class="sidebox"><p><strong>Past returns in Stock-TA</strong></p><p>Stock-TA&#x27;s Backtest button runs six preset rules on the candles loaded on your chart and lists each one&#x27;s past return beside buy and hold. The results describe the past and do not predict future results.</p><p><a href="../../backtest-trading-strategy-stocks/">Backtest a trading strategy on a stock&#x27;s past prices</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-cagr-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>What does CAGR stand for?</h3><p>Compound annual growth rate. It is the constant yearly rate that links a starting value to an ending value over a number of years.</p></div><div class="qa"><h3>Is CAGR the same as average annual return?</h3><p>No. A simple average of yearly returns ignores compounding and is usually higher. CAGR is the rate that actually reproduces the ending value when compounded.</p></div><div class="qa"><h3>Can CAGR be negative?</h3><p>Yes. If the ending value is below the starting value, the CAGR is negative. $10,000 falling to $8,000 over two years is about minus 10.56 percent a year.</p></div><div class="qa"><h3>Can I use months instead of years?</h3><p>Convert them to years first. Eighteen months is 1.5 years and 30 months is 2.5 years.</p></div></div></section>
+<section class="wrap noprint"><h2>More stock calculators</h2><div class="rels"><a class="rel" href="../../stock-calculators/percentage-gain-loss-calculator/"><strong>Percentage gain or loss</strong><span>Percent and dollar change between a buy price and a sell or current price.</span></a><a class="rel" href="../../stock-calculators/dividend-yield-calculator/"><strong>Dividend yield</strong><span>Dividend yield and yearly income from a dividend, its frequency and a share price.</span></a><a class="rel" href="../../stock-calculators/break-even-calculator/"><strong>Break-even after a loss</strong><span>The percentage gain needed to get back to even after a loss, with a full table.</span></a><a class="rel" href="../../stock-calculators/pivot-point-calculator/"><strong>Pivot points</strong><span>Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.</span></a><a class="rel" href="../../stock-calculators/moving-average-calculator/"><strong>SMA and EMA</strong><span>Simple and exponential moving averages from a pasted list of closing prices.</span></a><a class="rel" href="../../stock-calculators/risk-reward-calculator/"><strong>Risk-reward ratio</strong><span>Risk-reward ratio and break-even win rate from an entry, a stop and a target price.</span></a><a class="rel" href="../"><strong>Stock calculators</strong><span>Nine stock calculators, each with its formula and a worked example.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Stock-TA</h2><p>Stock charts with 57 technical indicators, strategy backtests and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-cagr-calculator-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div>
+  </div>
+</section>
+</main>
+<script>
+function num(s){s=String(s==null?"":s).replace(/[\s,$%]/g,"");return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN;}
+function fmt(v,d){if(!isFinite(v))return"n/a";if(d==null)d=2;var s=Math.abs(v).toFixed(d),p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,",");return(v<0&&parseFloat(s)!==0?"-":"")+p.join(".");}
+function money(v){return(v<0&&Math.abs(v)>=0.005?"-":"")+"$"+fmt(Math.abs(v),2);}
+function pct(v,d){return fmt(v,d==null?2:d)+"%";}
+function count(v){return fmt(v,v%1?2:0);}
+function pctChange(a,b){return(b-a)/a*100;}
+function avgCost(lots){var sh=0,cost=0,i;for(i=0;i<lots.length;i++){sh+=lots[i][0];cost+=lots[i][0]*lots[i][1];}return sh>0?{shares:sh,cost:cost,avg:cost/sh}:null;}
+function cagr(start,end,years){return Math.pow(end/start,1/years)-1;}
+function pivots(h,l,c,o){var r=h-l,p=(h+l+c)/3,w=(h+l+2*(o==null?c:o))/4,m=r*1.1;return{
+classic:{P:p,R1:2*p-l,S1:2*p-h,R2:p+r,S2:p-r,R3:h+2*(p-l),S3:l-2*(h-p)},
+fibonacci:{P:p,R1:p+0.382*r,S1:p-0.382*r,R2:p+0.618*r,S2:p-0.618*r,R3:p+r,S3:p-r},
+woodie:{P:w,R1:2*w-l,S1:2*w-h,R2:w+r,S2:w-r},
+camarilla:{P:p,R1:c+m/12,S1:c-m/12,R2:c+m/6,S2:c-m/6,R3:c+m/4,S3:c-m/4,R4:c+m/2,S4:c-m/2}};}
+function sma(v,n){var out=[],s=0,i;for(i=0;i<v.length;i++){s+=v[i];if(i>=n)s-=v[i-n];out.push(i>=n-1?s/n:null);}return out;}
+function ema(v,n){var out=[],k=2/(n+1),s=0,prev=null,i;for(i=0;i<v.length;i++){if(i<n-1){s+=v[i];out.push(null);}else if(i===n-1){s+=v[i];prev=s/n;out.push(prev);}else{prev=v[i]*k+prev*(1-k);out.push(prev);}}return out;}
+function parseList(t){var raw=String(t).replace(/\$/g,"").split(/[^0-9.\-]+/),v=[],bad=0,i,x;for(i=0;i<raw.length;i++){if(raw[i]==="")continue;x=num(raw[i]);if(isNaN(x)||x<0)bad++;else v.push(x);}return{values:v,bad:bad};}
+function breakEven(loss){return loss/(100-loss)*100;}
+function riskReward(entry,stop,target){var risk=Math.abs(entry-stop),reward=Math.abs(target-entry);if(!(risk>0)||!(reward>0)||(stop<entry)!==(target>entry))return null;return{side:stop<entry?"long":"short",risk:risk,reward:reward,ratio:reward/risk,breakeven:risk/(risk+reward)*100};}
+function divYield(perPayment,perYear,price){var annual=perPayment*perYear;return{annual:annual,yield:annual/price*100};}
+function fibLevels(low,high){var r=high-low;return[0.236,0.382,0.5,0.618,0.786].map(function(q){return{ratio:q,afterRise:high-r*q,afterFall:low+r*q};});}
+
+function el(id){return document.getElementById(id);}
+function val(id){return num(el(id).value);}
+function show(id,text){el(id).textContent=text;}
+function wire(ids,fn){ids.forEach(function(id){el(id).addEventListener("input",fn);el(id).addEventListener("change",fn);});fn();}
+
+wire(["cg-start","cg-end","cg-years"],function(){var a=val("cg-start"),b=val("cg-end"),y=val("cg-years");
+if(!(a>0)||isNaN(b)||b<0||!(y>0)){show("cg-out","Enter a starting value above zero, an ending value and a number of years above zero.");show("cg-sub","");return;}
+show("cg-out","CAGR: "+pct(cagr(a,b,y)*100)+" per year");
+show("cg-sub","Total change: "+pct(pctChange(a,b))+" over "+count(y)+(y===1?" year":" years")+". The ending value is "+fmt(b/a,2)+" times the starting value.");});
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Stock-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../stock-chart-technical-indicators/">Technical indicators</a></li><li><a href="../../backtest-trading-strategy-stocks/">Strategy backtests</a></li><li><a href="../../stock-price-alert-app/">Price alerts</a></li><li><a href="../../most-active-stocks-app/">Market overview</a></li><li><a href="../../stock-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../stock-app-no-account/">No account needed</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../candlestick-patterns/">Candlestick patterns</a></li><li><a href="../../chart-patterns/">Chart patterns</a></li><li><a href="../../stock-calculators/">Stock calculators</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/stock-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/stock-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/stock-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

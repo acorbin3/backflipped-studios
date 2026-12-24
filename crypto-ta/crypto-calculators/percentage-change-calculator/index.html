@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Change Calculator for Crypto Prices</title>
+<meta name="description" content="Work out the percentage change between two prices, and the gain needed to recover from a loss. Includes the formula and a table from 5% to 95% losses.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Crypto-TA">
+<meta property="og:title" content="Percentage Change Calculator for Crypto Prices">
+<meta property="og:description" content="Work out the percentage change between two prices, and the gain needed to recover from a loss. Includes the formula and a table from 5% to 95% losses.">
+<meta property="og:url" content="https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/">
+<meta property="og:image" content="https://backflippedstudios.com/crypto-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/", "url": "https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/", "name": "Percentage change calculator for crypto prices", "description": "Work out the percentage change between two prices, and the gain needed to recover from a loss. Includes the formula and a table from 5% to 95% losses.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/crypto-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Crypto-TA", "item": "https://backflippedstudios.com/crypto-ta/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://backflippedstudios.com/crypto-ta/crypto-calculators/"}, {"@type": "ListItem", "position": 3, "name": "Percentage change calculator for crypto prices", "item": "https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate percentage change?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the old value from the new value, divide by the old value and multiply by 100. A positive result is an increase and a negative one is a decrease."}}, {"@type": "Question", "name": "Why does a 50% loss need a 100% gain to recover?", "acceptedAnswer": {"@type": "Answer", "text": "After a 50% loss you have half of what you started with. Getting from half back to the whole means doubling, and doubling is a 100% gain."}}, {"@type": "Question", "name": "Is a 10% drop followed by a 10% rise back to even?", "acceptedAnswer": {"@type": "Answer", "text": "No. 100 falls to 90, and 10% of 90 is 9, so you end at 99. The rise is taken from the smaller number."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage change calculator", "description": "Percentage change between two prices, and the gain needed to recover from a given loss.", "url": "https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>.x-f{flex:1 1 150px;min-width:0}.x-f input,.x-f select{width:100%}.x-out td{text-align:right;font-weight:700;color:var(--ink)}.x-out th{font-weight:600}.x-out .x-big td,.x-out .x-big th{font-size:1.12rem;color:var(--ink)}.x-msg{margin:0;color:var(--muted);font-size:0.92rem;min-height:1.4em}.x-hint{font-weight:400;color:var(--muted);font-size:0.88rem}.x-buys{display:grid;gap:12px}.x-buys .x-f{flex:1 1 120px}.x-n{flex:1 1 100%;font-weight:700;color:var(--muted);font-size:0.9rem}.tool [hidden]{display:none !important}@media (min-width:640px){.x-n{flex:0 0 4em;padding-bottom:11px}}</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Crypto-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto-TA</a> <span aria-hidden="true">/</span> <a href="../">Calculators</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Calculators</p>
+    <h1>Percentage change calculator for crypto prices</h1>
+    <p class="lede">Type an old price and a new price to get the percentage change between them: the difference divided by the old price, times 100. A second box shows the gain needed to get back to where you started after a loss, which is always larger than the loss itself. A 50% fall needs a 100% rise to recover.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody"><h2>Work out a percentage change</h2><div class="tool"><div class="row"><label class="x-f"><span>Old price</span><input id="x-from" type="text" inputmode="decimal" autocomplete="off" value="40000"></label><label class="x-f"><span>New price</span><input id="x-to" type="text" inputmode="decimal" autocomplete="off" value="46000"></label></div><div class="x-out" aria-live="polite"><table class="data"><tbody><tr><th scope="row">Difference</th><td id="x-o-diff">6,000</td></tr><tr class="x-big"><th scope="row">Percentage change</th><td id="x-o-pct">+15%</td></tr><tr><th scope="row">Change needed to return to the old price</th><td id="x-o-back">-13.04%</td></tr></tbody></table><p class="x-msg" id="x-msg"></p></div></div><h3>Gain needed to recover a loss</h3><div class="tool"><div class="row"><label class="x-f"><span>Loss (%)</span><input id="x-loss" type="text" inputmode="decimal" autocomplete="off" value="50"></label></div><div class="x-out" aria-live="polite"><table class="data"><tbody><tr class="x-big"><th scope="row">Gain needed to break even</th><td id="x-o-rec">+100%</td></tr></tbody></table><p class="x-msg" id="x-msg2"></p></div></div><h2>The formula</h2><ul><li><strong>Percentage change</strong> = (new price − old price) / old price × 100</li><li><strong>Gain needed to recover a loss</strong> = loss / (100 − loss) × 100, with the loss as a percentage</li></ul><p>The second formula follows from the first. After a loss of L percent you hold (100 − L) percent of the starting amount, and the climb back is measured from that smaller base.</p><h2>Worked example</h2><p>A coin goes from 40,000 to 46,000.</p><ul><li>Change = (46,000 − 40,000) / 40,000 × 100 = +15%</li><li>Going back from 46,000 to 40,000 is (40,000 − 46,000) / 46,000 × 100 = −13.04%</li></ul><p>The same 6,000 is 15% of the lower price and about 13% of the higher one, so a rise and a fall of equal size never share a percentage.</p><div class="scroll"><table class="data"><caption>Recovery needed after a loss</caption><thead><tr><th scope="col">Loss</th><th scope="col">Gain needed to get back to the start</th></tr></thead><tbody><tr><td>5%</td><td>5.26%</td></tr><tr><td>10%</td><td>11.11%</td></tr><tr><td>20%</td><td>25%</td></tr><tr><td>25%</td><td>33.33%</td></tr><tr><td>30%</td><td>42.86%</td></tr><tr><td>40%</td><td>66.67%</td></tr><tr><td>50%</td><td>100%</td></tr><tr><td>60%</td><td>150%</td></tr><tr><td>75%</td><td>300%</td></tr><tr><td>80%</td><td>400%</td></tr><tr><td>90%</td><td>900%</td></tr><tr><td>95%</td><td>1,900%</td></tr></tbody></table></div><h2>What the result leaves out</h2><p>Percentages hide the base. A 200% gain on a coin that had already fallen 90% leaves it at 30% of its starting price. When two changes happen one after the other, multiply the factors (0.1 × 3 = 0.3) and do not add the percentages.</p><p>A percentage change between two dates also says nothing about the path in between, including how far price fell along the way. That is what <a href="../../crypto-terms/drawdown/">drawdown</a> measures.</p><p>The calculator does arithmetic on the numbers you type. It has no live prices and it is not financial or tax advice.</p><h2>Related pages</h2><ul class="chips"><li><a href="../../indicators/rate-of-change/">Rate of Change indicator</a></li><li><a href="../crypto-profit-calculator/">Profit and loss calculator</a></li><li><a href="../../crypto-terms/drawdown/">Drawdown</a></li><li><a href="../../crypto-terms/volatility/">Volatility</a></li><li><a href="../../crypto-terms/all-time-high/">All-time high</a></li><li><a href="../">All calculators</a></li></ul></article>
+  <aside class="side late"><div class="sidebox"><p><strong>Crypto-TA</strong></p><p>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dcrypto-calculators-percentage-change-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no in-app purchases and no account.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do you calculate percentage change?</h3><p>Subtract the old value from the new value, divide by the old value and multiply by 100. A positive result is an increase and a negative one is a decrease.</p></div><div class="qa"><h3>Why does a 50% loss need a 100% gain to recover?</h3><p>After a 50% loss you have half of what you started with. Getting from half back to the whole means doubling, and doubling is a 100% gain.</p></div><div class="qa"><h3>Is a 10% drop followed by a 10% rise back to even?</h3><p>No. 100 falls to 90, and 10% of 90 is 9, so you end at 99. The rise is taken from the smaller number.</p></div></div></section>
+<section class="wrap noprint"><h2>More calculators</h2><div class="rels"><a class="rel" href="../../crypto-calculators/crypto-profit-calculator/"><strong>Profit and loss calculator</strong><span>Profit or loss on a trade from buy price, sell price, amount and the fee on each side.</span></a><a class="rel" href="../../crypto-calculators/break-even-price-calculator/"><strong>Break-even price calculator</strong><span>The sell price at which a trade covers its buy fee and sell fee and ends at exactly zero.</span></a><a class="rel" href="../../crypto-calculators/crypto-price-target-calculator/"><strong>Value at a price target</strong><span>What a holding would be worth at a price you choose, with the gain and the multiple of your cost.</span></a><a class="rel" href="../../crypto-calculators/satoshi-to-bitcoin-converter/"><strong>Satoshi to bitcoin converter</strong><span>Convert between satoshis and bitcoin in either direction. 1 BTC is 100,000,000 satoshis.</span></a><a class="rel" href="../../crypto-calculators/fibonacci-retracement-calculator/"><strong>Fibonacci retracement calculator</strong><span>Retracement levels at 23.6%, 38.2%, 50%, 61.8% and 78.6% between a swing high and a swing low.</span></a><a class="rel" href="../../crypto-calculators/market-cap-calculator/"><strong>Market cap calculator</strong><span>Market cap from price and circulating supply, plus fully diluted valuation and the price at another market cap.</span></a><a class="rel" href="../"><strong>Calculators</strong><span>Calculators for profit and loss, average cost, break-even, market cap, satoshis and chart levels.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Crypto-TA</h2><p>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dcrypto-calculators-percentage-change-calculator-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no in-app purchases and no account.</p></div>
+  </div>
+</section>
+</main>
+<script>
+function parseNum(s){
+  s=String(s==null?'':s).replace(/[\s,$%]/g,'').toLowerCase();
+  var m=/^(-?(?:\d+\.?\d*|\.\d+))([kmbt]?)$/.exec(s);
+  if(!m)return NaN;
+  return parseFloat(m[1])*{'':1,k:1e3,m:1e6,b:1e9,t:1e12}[m[2]];
+}
+function groupInt(s){return s.replace(/\B(?=(\d{3})+(?!\d))/g,',');}
+function trimZeros(s){return s.indexOf('.')<0?s:s.replace(/0+$/,'').replace(/\.$/,'');}
+function fmtFixed(x,d){
+  var s=Math.abs(x).toFixed(d),p=s.split('.');
+  return ((x<0&&Number(s)!==0)?'-':'')+groupInt(p[0])+(p.length>1?'.'+p[1]:'');
+}
+function fmtNum(x,d){if(!isFinite(x))return 'n/a';return trimZeros(fmtFixed(x,d==null?8:d));}
+function fmtMoney(x){
+  if(!isFinite(x))return 'n/a';
+  var a=Math.abs(x),body;
+  if(a>=1||a===0){body=fmtFixed(a,2);}
+  else{body=trimZeros(fmtFixed(a,8));var dot=body.indexOf('.');if(dot<0)body+='.00';else if(body.length-dot-1<2)body+='0';}
+  return ((x<0&&Number(body.replace(/,/g,''))!==0)?'-':'')+'$'+body;
+}
+function fmtPct(x,signed){
+  if(!isFinite(x))return 'n/a';
+  var s=fmtNum(x,2);
+  if(signed&&x>0&&s!=='0')s='+'+s;
+  return s+'%';
+}
+function fmtShort(x){
+  if(!isFinite(x))return 'n/a';
+  var a=Math.abs(x),u=[[1e12,'T'],[1e9,'B'],[1e6,'M'],[1e3,'K']];
+  for(var i=0;i<u.length;i++){if(a>=u[i][0])return (x<0?'-':'')+'$'+trimZeros(fmtFixed(a/u[i][0],2))+u[i][1];}
+  return fmtMoney(x);
+}
+function coinsForSpend(spent,buy,feeBuyPct){return spent/(buy*(1+feeBuyPct/100));}
+function profitLoss(buy,sell,qty,feeBuyPct,feeSellPct){
+  var cost=buy*qty,buyFee=cost*feeBuyPct/100,proceeds=sell*qty,sellFee=proceeds*feeSellPct/100;
+  var totalCost=cost+buyFee,net=proceeds-sellFee,profit=net-totalCost;
+  return {cost:cost,buyFee:buyFee,totalCost:totalCost,proceeds:proceeds,sellFee:sellFee,net:net,
+          fees:buyFee+sellFee,profit:profit,roi:profit/totalCost*100};
+}
+function averageCost(buys){
+  var qty=0,cost=0,n=0;
+  for(var i=0;i<buys.length;i++){qty+=buys[i].qty;cost+=buys[i].price*buys[i].qty;n++;}
+  return {count:n,qty:qty,cost:cost,avg:cost/qty};
+}
+function pctChange(from,to){return (to-from)/from*100;}
+function gainToRecover(lossPct){return lossPct/(100-lossPct)*100;}
+function breakEven(buy,feeBuyPct,feeSellPct){return buy*(1+feeBuyPct/100)/(1-feeSellPct/100);}
+function btcToSats(str){
+  var s=String(str).replace(/[\s,]/g,'');
+  if(!/^(\d+\.?\d*|\.\d+)$/.test(s))return null;
+  var p=s.split('.'),whole=p[0]||'0',frac=p[1]||'';
+  if(frac.length>8){if(/[1-9]/.test(frac.slice(8)))return null;frac=frac.slice(0,8);}
+  while(frac.length<8)frac+='0';
+  return (whole+frac).replace(/^0+(?=\d)/,'');
+}
+function satsToBtc(str){
+  var s=String(str).replace(/[\s,]/g,'');
+  if(!/^\d+$/.test(s))return null;
+  s=s.replace(/^0+(?=\d)/,'');
+  while(s.length<9)s='0'+s;
+  var frac=s.slice(-8).replace(/0+$/,'');
+  return s.slice(0,s.length-8)+(frac?'.'+frac:'');
+}
+function overSupply(sats){return sats.length>16||(sats.length===16&&sats>'2100000000000000');}
+var FIB_RATIOS=[0,0.236,0.382,0.5,0.618,0.786,1];
+function fibLevels(high,low,up){
+  return FIB_RATIOS.map(function(r){return {ratio:r,price:up?high-(high-low)*r:low+(high-low)*r};});
+}
+function positionValue(qty,buy,target){
+  var cost=qty*buy,value=qty*target;
+  return {cost:cost,value:value,gain:value-cost,pct:(target-buy)/buy*100,multiple:target/buy};
+}
+function marketCap(price,supply){return price*supply;}
+function priceAtCap(cap,supply){return cap/supply;}
+function pivotLevels(h,l,c,o){
+  var p=(h+l+c)/3,r=h-l;
+  var out={classic:{R3:h+2*(p-l),R2:p+r,R1:2*p-l,P:p,S1:2*p-h,S2:p-r,S3:l-2*(h-p)},
+           fib:{R3:p+r,R2:p+0.618*r,R1:p+0.382*r,P:p,S1:p-0.382*r,S2:p-0.618*r,S3:p-r},demark:null};
+  if(isFinite(o)){var x=c<o?h+2*l+c:c>o?2*h+l+c:h+l+2*c;out.demark={R1:x/2-l,P:x/4,S1:x/2-h};}
+  return out;
+}
+
+function $(id){return document.getElementById(id);}
+function val(id){return parseNum($(id).value);}
+function valOr0(id){return $(id).value.replace(/\s/g,'')===''?0:parseNum($(id).value);}
+function put(id,t){$(id).textContent=t;}
+function watch(ids,fn){ids.forEach(function(id){$(id).addEventListener('input',fn);$(id).addEventListener('change',fn);});fn();}
+
+(function(){
+  function run(){
+    var a=val('x-from'),b=val('x-to');
+    if(!(a>0)||!(b>=0)){['x-o-diff','x-o-pct','x-o-back'].forEach(function(i){put(i,'n/a');});put('x-msg','Enter two prices. The old price must be above zero.');return;}
+    put('x-o-diff',fmtNum(b-a,8));put('x-o-pct',fmtPct(pctChange(a,b),true));
+    put('x-o-back',b>0?fmtPct(pctChange(b,a),true):'n/a');put('x-msg','');
+  }
+  function run2(){
+    var l=val('x-loss');
+    if(!(l>=0)||!(l<100)){put('x-o-rec','n/a');put('x-msg2',l>=100?'A 100% loss leaves nothing to recover from.':'Enter a loss between 0 and 100.');return;}
+    put('x-o-rec',fmtPct(gainToRecover(l),true));put('x-msg2','');
+  }
+  watch(['x-from','x-to'],run);watch(['x-loss'],run2);
+})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Crypto-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../crypto-chart-rsi-macd/">Indicators</a></li><li><a href="../../backtest-crypto-strategy-app/">Backtests</a></li><li><a href="../../crypto-price-alert-no-account/">Price alerts</a></li><li><a href="../../crypto-market-cap-list-app/">Markets list</a></li><li><a href="../../crypto-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../crypto-pivot-points-app/">Pivot points</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../indicators/">Indicator reference</a></li><li><a href="../../crypto-calculators/">Calculators</a></li><li><a href="../../crypto-terms/">Crypto terms</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/crypto-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/crypto-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/crypto-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/stock-ta/">Stock-TA</a><span>Stock charts with 57 technical indicators, strategy backtests and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

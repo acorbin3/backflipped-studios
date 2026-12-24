@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe Serving Scaler: Multiply Ingredient Amounts</title>
+<meta name="description" content="Paste a list of ingredients, enter the servings you have and the servings you want, and every amount is multiplied for you, with fractions kept as fractions.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="PlanMyPlate">
+<meta property="og:title" content="Recipe Serving Scaler: Multiply Ingredient Amounts">
+<meta property="og:description" content="Paste a list of ingredients, enter the servings you have and the servings you want, and every amount is multiplied for you, with fractions kept as fractions.">
+<meta property="og:url" content="https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/">
+<meta property="og:image" content="https://backflippedstudios.com/plan-my-plate/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/", "url": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/", "name": "Recipe serving scaler", "description": "Paste a list of ingredients, enter the servings you have and the servings you want, and every amount is multiplied for you, with fractions kept as fractions.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/plan-my-plate/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PlanMyPlate", "item": "https://backflippedstudios.com/plan-my-plate/"}, {"@type": "ListItem", "position": 2, "name": "Meal planning tools", "item": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/"}, {"@type": "ListItem", "position": 3, "name": "Recipe serving scaler", "item": "https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I scale a recipe from 4 servings to 6?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the servings you want by the servings the recipe makes. 6 divided by 4 is 1.5, so every amount is multiplied by 1.5. Two cups become 3 cups and 3/4 cup becomes 1 1/8 cups."}}, {"@type": "Question", "name": "What is half of 3/4 cup?", "acceptedAnswer": {"@type": "Answer", "text": "Half of 3/4 cup is 3/8 cup. In US measures that is 6 tablespoons, because a cup holds 16 tablespoons."}}, {"@type": "Question", "name": "Does the scaler convert units?", "acceptedAnswer": {"@type": "Answer", "text": "No. It multiplies the number and leaves the unit as you typed it. If 3 teaspoons would read better as 1 tablespoon, that change is yours to make."}}, {"@type": "Question", "name": "Can I double any recipe?", "acceptedAnswer": {"@type": "Answer", "text": "The arithmetic always works, but the cooking does not always follow. Baking recipes, pan sizes and cooking times can need adjusting when the quantity changes, so check a doubled recipe as it cooks."}}]}</script>
+<style>
+.tool textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--strong);background:var(--surface);color:var(--ink);width:100%;min-height:10.5rem;resize:vertical;line-height:1.45}
+.tool textarea:focus-visible,.tool input:focus-visible,.tool select:focus-visible{outline:3px solid var(--link);outline-offset:1px}
+.x-ghost{background:transparent;border-color:var(--strong);color:var(--ink)}
+.x-res{background:var(--surface);border:1.5px solid var(--strong);border-radius:12px;padding:14px 18px}
+.x-res ul{list-style:none;padding:0 !important;gap:0 !important}
+.x-res li{padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.x-res li:last-child{border-bottom:0}
+.x-res li.x-same{color:var(--muted)}
+.x-status{font-size:.92rem;color:var(--soft);font-weight:400;min-height:1.4em}
+.x-quick{display:flex;flex-wrap:wrap;gap:8px}
+.tool input[type=number]{width:6.5em}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>PlanMyPlate</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">PlanMyPlate</a> <span aria-hidden="true">/</span> <a href="../">Meal planning tools</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Meal planning tools</p>
+    <h1>Recipe serving scaler</h1>
+    <p class="lede">Paste or type a list of ingredients, say how many servings the recipe makes and how many you want, and this scaler multiplies every amount. Fractions stay as kitchen fractions, so 3/4 doubled reads 1 1/2. Units are left exactly as you typed them.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody"><h2>Scale a recipe</h2><p id="x-nojs">The scaler needs JavaScript. The table of common amounts further down works without it.</p><div class="tool" id="x-scale" hidden><div class="row"><label for="x-from">Recipe makes (servings)<input id="x-from" type="number" min="0" step="any" value="4" inputmode="decimal"></label><label for="x-to">I want to make<input id="x-to" type="number" min="0" step="any" value="6" inputmode="decimal"></label><div class="x-quick" role="group" aria-label="Quick choices"><button type="button" class="btn small x-ghost" data-f="0.5">Half</button><button type="button" class="btn small x-ghost" data-f="2">Double</button><button type="button" class="btn small x-ghost" data-f="3">Triple</button></div></div><label for="x-in">Ingredients, one per line<textarea id="x-in" rows="9" spellcheck="false">2 cups flour
+1 1/2 tsp baking powder
+3/4 cup milk
+½ cup sugar
+2 eggs
+1-2 cloves garlic
+0.5 kg potatoes
+1 (14 oz) can tomatoes
+salt to taste</textarea></label><p class="out" id="x-factor" aria-live="polite"></p><div class="x-res"><ul id="x-out" aria-live="polite" aria-label="Scaled ingredients"></ul></div><div class="row"><button class="btn primary small" type="button" id="x-copy">Copy the scaled list</button><span class="x-status" id="x-copied" role="status"></span></div></div><h2>How it reads what you type</h2><ul><li><strong>The amount is the first number on the line.</strong> Whole numbers, decimals, fractions such as 3/4, mixed numbers such as 1 1/2 and single-character fractions such as ½ are all understood.</li><li><strong>Ranges are scaled at both ends.</strong> 1-2 cloves at double becomes 2-4 cloves.</li><li><strong>Everything after the amount is left as typed.</strong> The unit is not converted or made plural, so 1 cup tripled reads 3 cup. In 1 (14 oz) can, only the 1 changes.</li><li><strong>Lines with no amount are passed through.</strong> Salt to taste stays as it is, shown in gray.</li></ul><h2>How the results are written</h2><p>Amounts typed as fractions or whole numbers come back as kitchen fractions: halves, thirds, quarters, sixths, eighths and sixteenths. When the exact answer is not one of those, the scaler gives the nearest half, third, quarter or eighth with the word about, followed by the exact decimal in brackets. Amounts typed as decimals come back as decimals, rounded to two places, and amounts of 20 or more are rounded to one decimal place.</p><h2>Common amounts at common multiples</h2><div class="scroll"><table class="data"><caption>The same arithmetic as the scaler, as exact fractions</caption><thead><tr><th scope="col">Amount</th><th scope="col">Half</th><th scope="col">One and a half times</th><th scope="col">Double</th><th scope="col">Triple</th></tr></thead><tbody><tr><th scope="row">1/8</th><td>1/16</td><td>3/16</td><td>1/4</td><td>3/8</td></tr><tr><th scope="row">1/4</th><td>1/8</td><td>3/8</td><td>1/2</td><td>3/4</td></tr><tr><th scope="row">1/3</th><td>1/6</td><td>1/2</td><td>2/3</td><td>1</td></tr><tr><th scope="row">1/2</th><td>1/4</td><td>3/4</td><td>1</td><td>1 1/2</td></tr><tr><th scope="row">2/3</th><td>1/3</td><td>1</td><td>1 1/3</td><td>2</td></tr><tr><th scope="row">3/4</th><td>3/8</td><td>1 1/8</td><td>1 1/2</td><td>2 1/4</td></tr><tr><th scope="row">1</th><td>1/2</td><td>1 1/2</td><td>2</td><td>3</td></tr><tr><th scope="row">1 1/2</th><td>3/4</td><td>2 1/4</td><td>3</td><td>4 1/2</td></tr><tr><th scope="row">2</th><td>1</td><td>3</td><td>4</td><td>6</td></tr></tbody></table></div><h2>What scaling does not do</h2><p>The scaler only multiplies the amounts you type. Pan sizes, cooking times and seasoning do not scale in a straight line, so treat a scaled recipe as a starting point and adjust as you cook. Results such as 1 1/2 eggs are left for you to round.</p><p>Scaling down is what most recipes need when you are cooking for two, and the <a href="../../dinner-ideas/dinner-ideas-for-two/">dinner ideas for two</a> page lists dishes that suit small amounts. For a bigger table, see <a href="../../dinner-ideas/dinner-ideas-for-family-of-six/">dinner ideas for a family of six</a> and the <a href="../../meal-planner-templates/party-meal-planner/">party and holiday meal planner</a>. If you keep recipes in PlanMyPlate, you can <a href="../../import-recipe-from-url/">import a recipe from a link</a> and edit the amounts there.</p></article>
+  <aside class="side late"><div class="sidebox"><p><strong>Bring recipes in by link</strong></p><p>Paste a link from a recipe site and PlanMyPlate brings in the ingredients and steps for you to review. The free version includes 3 imports.</p><p><a href="../../import-recipe-from-url/">Import a recipe from a link into your meal plan</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dmeal-planning-tools-recipe-serving-scaler" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do I scale a recipe from 4 servings to 6?</h3><p>Divide the servings you want by the servings the recipe makes. 6 divided by 4 is 1.5, so every amount is multiplied by 1.5. Two cups become 3 cups and 3/4 cup becomes 1 1/8 cups.</p></div><div class="qa"><h3>What is half of 3/4 cup?</h3><p>Half of 3/4 cup is 3/8 cup. In US measures that is 6 tablespoons, because a cup holds 16 tablespoons.</p></div><div class="qa"><h3>Does the scaler convert units?</h3><p>No. It multiplies the number and leaves the unit as you typed it. If 3 teaspoons would read better as 1 tablespoon, that change is yours to make.</p></div><div class="qa"><h3>Can I double any recipe?</h3><p>The arithmetic always works, but the cooking does not always follow. Baking recipes, pan sizes and cooking times can need adjusting when the quantity changes, so check a doubled recipe as it cooks.</p></div></div></section>
+<section class="wrap noprint"><h2>More meal planning tools</h2><div class="rels"><a class="rel" href="../../meal-planning-tools/weekly-dinner-randomizer/"><strong>Weekly dinner randomizer</strong><span>Paste your own dinners and get a random week of seven. Keep, reshuffle or swap any day.</span></a><a class="rel" href="../../meal-planning-tools/grocery-list-sorter/"><strong>Grocery list sorter</strong><span>Paste a list and get it grouped by store section. A best guess from a table of grocery words.</span></a><a class="rel" href="../"><strong>Meal planning tools</strong><span>A serving scaler, a weekly dinner randomizer and a grocery list sorter. Free, in your browser.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get PlanMyPlate</h2><p>Plan the week&#x27;s dinners and get the grocery list written for you.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dmeal-planning-tools-recipe-serving-scaler-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers.</p></div>
+  </div>
+</section>
+</main>
+<script>
+var X_UNI={'\u00bd':[1,2],'\u2153':[1,3],'\u2154':[2,3],'\u00bc':[1,4],'\u00be':[3,4],'\u2155':[1,5],'\u2156':[2,5],'\u2157':[3,5],'\u2158':[4,5],'\u2159':[1,6],'\u215a':[5,6],'\u215b':[1,8],'\u215c':[3,8],'\u215d':[5,8],'\u215e':[7,8]};
+function xQty(s){var m,u;
+if((m=/^(\d+)\s*([\u00bc-\u00be\u2150-\u215e])/.exec(s))&&(u=X_UNI[m[2]]))return{v:+m[1]+u[0]/u[1],len:m[0].length,dec:false};
+if((m=/^(\d+)(?:\s+|-)(\d+)\s*\/\s*(\d+)/.exec(s))&&+m[3]>0&&+m[2]<+m[3])return{v:+m[1]+m[2]/m[3],len:m[0].length,dec:false};
+if((m=/^(\d+)\s*\/\s*(\d+)/.exec(s))&&+m[2]>0)return{v:m[1]/m[2],len:m[0].length,dec:false};
+if((m=/^[\u00bc-\u00be\u2150-\u215e]/.exec(s))&&(u=X_UNI[m[0]]))return{v:u[0]/u[1],len:1,dec:false};
+if((m=/^(\d+\.\d+|\.\d+)/.exec(s)))return{v:parseFloat(m[0]),len:m[0].length,dec:true};
+if((m=/^\d{1,3}(?:,\d{3})+(?!\d)/.exec(s)))return{v:+m[0].replace(/,/g,''),len:m[0].length,dec:false};
+if((m=/^\d+/.exec(s)))return{v:+m[0],len:m[0].length,dec:false};
+return null;}
+function xGcd(a,b){while(b){var t=a%b;a=b;b=t;}return a;}
+function xTrim(x,p){return String(parseFloat(x.toFixed(p)));}
+function xMixed(n,d){var g=xGcd(n,d);n/=g;d/=g;var w=Math.floor(n/d),r=n%d;return r?(w?w+' ':'')+r+'/'+d:String(w);}
+function xFmt(x,dec){
+if(!(x>0))return'0';
+if(dec)return x<0.1?xTrim(x,3):xTrim(x,2);
+if(x>=20){var r=Math.round(x);return Math.abs(x-r)<1e-9?String(r):xTrim(x,1);}
+var ds=[1,2,3,4,6,8,16],i,n;
+for(i=0;i<ds.length;i++){n=Math.round(x*ds[i]);if(n>0&&Math.abs(x-n/ds[i])<1e-9)return xMixed(n,ds[i]);}
+if(x<1/16)return xTrim(x,3);
+var near=[2,3,4,8],best=null,err=9,e2;
+for(i=0;i<near.length;i++){n=Math.round(x*near[i]);e2=Math.abs(x-n/near[i]);if(n>0&&e2<err-1e-12){err=e2;best=xMixed(n,near[i]);}}
+return'about '+best+' ('+xTrim(x,2)+')';}
+function xScaleLine(line,f){
+var m=/^(\s*(?:[-*\u2022]\s+|\d+[.)]\s+)?)([\s\S]*)$/.exec(line),pre=m[1],rest=m[2],a=xQty(rest);
+if(!a)return{text:line,changed:false};
+var after=rest.slice(a.len),r=/^(\s*(?:-|\u2013|\u2014|to\b)\s*)/.exec(after),b=null,sep='';
+if(r){b=xQty(after.slice(r[1].length));if(b){sep=r[1];after=after.slice(r[1].length+b.len);}}
+return{text:pre+xFmt(a.v*f,a.dec)+(b?sep+xFmt(b.v*f,b.dec):'')+after,changed:true};}
+function xScaleText(text,f){return text.split(/\r?\n/).filter(function(l){return l.trim()!=='';}).map(function(l){return xScaleLine(l,f);});}
+
+function xCopy(text,done){function ok(){done(true);}function bad(){done(false);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,bad);return;}
+try{var t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';
+document.body.appendChild(t);t.select();var r=document.execCommand('copy');document.body.removeChild(t);done(r);}catch(err){done(false);}}
+
+(function(){
+var box=document.getElementById('x-scale');if(!box)return;
+var from=document.getElementById('x-from'),to=document.getElementById('x-to'),inp=document.getElementById('x-in');
+var out=document.getElementById('x-out'),fac=document.getElementById('x-factor'),st=document.getElementById('x-copied'),lines=[];
+box.hidden=false;var nj=document.getElementById('x-nojs');if(nj)nj.hidden=true;
+function run(){var a=parseFloat(from.value),b=parseFloat(to.value);out.textContent='';st.textContent='';
+  if(!(a>0)||!(b>0)){fac.textContent='Enter two numbers above zero for the servings.';lines=[];return;}
+  var f=b/a;fac.textContent='Every amount is multiplied by '+xTrim(f,3)+'.';
+  lines=xScaleText(inp.value,f);
+  lines.forEach(function(l){var li=document.createElement('li');li.textContent=l.text;if(!l.changed){li.className='x-same';li.title='No amount found at the start of this line, so it is unchanged.';}out.appendChild(li);});
+  if(!lines.length){var li=document.createElement('li');li.className='x-same';li.textContent='Type or paste ingredients above.';out.appendChild(li);}}
+[from,to,inp].forEach(function(el){el.addEventListener('input',run);});
+[].forEach.call(box.querySelectorAll('[data-f]'),function(btn){btn.addEventListener('click',function(){
+  var a=parseFloat(from.value);if(!(a>0)){a=4;from.value='4';}to.value=xTrim(a*parseFloat(btn.getAttribute('data-f')),3);run();});});
+document.getElementById('x-copy').addEventListener('click',function(){if(!lines.length)return;
+  xCopy(lines.map(function(l){return l.text;}).join('\n'),function(ok){st.textContent=ok?'Copied.':'Copying did not work here. Select the list and copy it by hand.';});});
+run();
+})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>PlanMyPlate</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../grocery-list-from-meal-plan/">Grocery list from plan</a></li><li><a href="../../grocery-list-sorted-by-aisle/">List sorted by aisle</a></li><li><a href="../../import-recipe-from-url/">Import recipes by link</a></li><li><a href="../../auto-weekly-meal-planner/">Auto-plan a week</a></li><li><a href="../../shared-meal-planner-for-couples/">Share with a partner</a></li><li><a href="../../ai-recipe-from-dish-name/">AI recipe from name</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../meal-planner-templates/">Meal planner templates</a></li><li><a href="../../dinner-ideas/">Dinner ideas</a></li><li><a href="../../meal-planning-tools/">Meal planning tools</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/plan-my-plate/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/plan-my-plate/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/plan-my-plate/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/stock-ta/">Stock-TA</a><span>Stock charts with 57 technical indicators, strategy backtests and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839", "android": "https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

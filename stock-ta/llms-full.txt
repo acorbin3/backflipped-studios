@@ -1,0 +1,1028 @@
+# Stock-TA
+
+> Stock charts with 57 technical indicators, strategy backtests and price alerts.
+
+Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no account and no in-app purchases. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045)
+- [Google Play](https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta)
+
+## Features
+
+- [Stock-TA overview](https://backflippedstudios.com/stock-ta/): Stock-TA draws candlestick charts for US stocks with 57 indicators, six preset backtests and price alerts. Free on iPhone and Android, no account.
+- [A stock chart app with 57 technical indicators](https://backflippedstudios.com/stock-ta/stock-chart-technical-indicators/): Put RSI, MACD, Bollinger Bands and 54 other indicators on any US stock chart, each with its own settings and colors. Free app, no account needed.
+- [Backtest a trading strategy on a stock's past prices](https://backflippedstudios.com/stock-ta/backtest-trading-strategy-stocks/): Test six common strategies, from RSI 30/70 to a MACD cross, on any US stock's past prices and compare them with buy and hold. Free phone app.
+- [A stock price alert app with no sign-up](https://backflippedstudios.com/stock-ta/stock-price-alert-app/): Get a notification when a US stock goes above or below your price. Set it in two taps, no account. Alerts can arrive a few minutes after the move.
+- [An app that lists the most active US stocks](https://backflippedstudios.com/stock-ta/most-active-stocks-app/): See up to 100 of the most active US stocks with price, today's change and a 5-day trend line. Star favorites, open a chart in one tap. Free app.
+- [A candlestick chart app for US stocks](https://backflippedstudios.com/stock-ta/stock-candlestick-chart-app/): Candlestick charts for US stocks, funds and indexes in nine time periods from 1 minute to 1 month. Pan, zoom, crosshair. Free, no account.
+- [A stock chart app without an account](https://backflippedstudios.com/stock-ta/stock-app-no-account/): Stock-TA shows stock charts, indicators and price alerts with no sign-up and no ads. Your favorites and alerts stay on your phone.
+
+## Guides
+
+- [How to read a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-a-stock-chart/): What the axes, candles, volume bars and time periods on a stock chart mean, and the order to read them in.
+- [How to read candlestick patterns](https://backflippedstudios.com/stock-ta/guides/how-to-read-candlestick-patterns/): How a candle is built, five common patterns such as the doji and hammer, and why context matters more than shape.
+- [What RSI tells you on a stock chart](https://backflippedstudios.com/stock-ta/guides/what-is-rsi-in-stocks/): What the Relative Strength Index measures, how the 14-period formula works, and why overbought and oversold are weaker words than they sound.
+- [How to read MACD on a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-macd/): What the MACD line, signal line and histogram show, how the 12, 26 and 9 settings work, and where MACD misleads.
+- [Bollinger Bands explained](https://backflippedstudios.com/stock-ta/guides/bollinger-bands-explained/): How the three Bollinger Bands lines are calculated, what squeezes and band touches mean, and how earnings gaps distort them.
+- [The 50-day and 200-day moving averages explained](https://backflippedstudios.com/stock-ta/guides/50-day-200-day-moving-average/): What the 50-day and 200-day moving averages are, how they are calculated, why they lag and their weekly-chart equivalents.
+- [Golden cross vs death cross](https://backflippedstudios.com/stock-ta/guides/golden-cross-vs-death-cross/): What golden and death crosses are, why they arrive late, how faster crossovers compare and how to check one against past prices.
+- [How to read volume on a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-stock-volume/): What volume bars count, how to judge high volume, and how OBV, Money Flow Index and Chaikin Money Flow are built.
+- [What ATR (average true range) means on a stock chart](https://backflippedstudios.com/stock-ta/guides/what-is-average-true-range/): What average true range measures, the true range formula that counts gaps, how to read an ATR value and where it misleads.
+- [What backtesting a trading strategy means](https://backflippedstudios.com/stock-ta/guides/what-is-backtesting/): How a backtest works, the numbers it reports, why results can look better than reality and why they do not carry forward.
+- [Daily vs weekly stock charts](https://backflippedstudios.com/stock-ta/guides/daily-vs-weekly-stock-charts/): What daily, weekly and intraday candles cover, what each chart hides, and how indicators change with the time frame.
+- [Why stocks gap up or down at the open](https://backflippedstudios.com/stock-ta/guides/why-stocks-gap-at-the-open/): Why a stock can open far from its last close, how charts show it, whether gaps fill and what they do to indicators.
+- [Why stock quotes are delayed](https://backflippedstudios.com/stock-ta/guides/why-stock-quotes-are-delayed/): Why free stock prices are often 15 minutes old, how to tell if a quote is delayed and when the delay matters.
+- [How stock price alerts work](https://backflippedstudios.com/stock-ta/guides/how-stock-price-alerts-work/): What a stock price alert is made of, where the checking happens, why alerts arrive late and how they differ from orders.
+- [What most active stocks are](https://backflippedstudios.com/stock-ta/guides/what-are-most-active-stocks/): How most active lists are ranked, why stocks land on them, how they differ from gainers and losers and what they leave out.
+
+## Candlestick patterns
+
+- [Candlestick patterns, drawn and defined](https://backflippedstudios.com/stock-ta/candlestick-patterns/): Thirty candlestick patterns drawn from numbers, with exact definitions and their limits.
+- [Doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/doji/): Open and close almost equal, so the body is a line. Read as a session that ended in a tie.
+- [Dragonfly doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/dragonfly-doji/): Open, close and high nearly equal with a long lower wick: a T shape. Read as sellers losing the session late.
+- [Gravestone doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/gravestone-doji/): Open, close and low nearly equal with a long upper wick: an upside-down T. Read as a failed push higher.
+- [Long-legged doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/long-legged-doji/): A doji with long wicks above and below. A wide-ranging session that closed where it opened.
+- [Spinning top candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/spinning-top/): Small body in the middle with a longer wick on each side. Read as a pause with no clear winner.
+- [Marubozu candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/marubozu/): A long body with no wicks. One side controlled the session from open to close.
+- [Hammer candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/hammer/): Small body on top, long lower wick, after a decline. Read as buyers stepping in late in the session.
+- [Inverted hammer candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/inverted-hammer/): Small body at the bottom, long upper wick, after a decline. Read as a first push by buyers.
+- [Hanging man candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/hanging-man/): A hammer shape after an advance. Read as a warning that sellers appeared during the session.
+- [Shooting star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/shooting-star/): Small body at the bottom, long upper wick, after an advance. Read as a rally that was sold.
+- [Bullish engulfing candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bullish-engulfing/): A down candle, then a larger up candle whose body covers it. Read as buyers taking over after a decline.
+- [Bearish engulfing candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bearish-engulfing/): An up candle, then a larger down candle whose body covers it. Read as sellers taking over after an advance.
+- [Piercing line candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/piercing-line/): A long down candle, then an up candle that opens lower and closes past the first body's midpoint.
+- [Dark cloud cover candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/dark-cloud-cover/): A long up candle, then a down candle that opens higher and closes below the first body's midpoint.
+- [Bullish harami candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bullish-harami/): A long down candle, then a small candle inside its body. Read as selling pressure fading.
+- [Bearish harami candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bearish-harami/): A long up candle, then a small candle inside its body. Read as buying pressure fading.
+- [Harami cross candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/harami-cross/): A long candle followed by a doji inside its body. Read as momentum stopping abruptly.
+- [Tweezer top candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/tweezer-top/): Two candles in a row with matching highs after an advance. Read as a ceiling tested twice.
+- [Tweezer bottom candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/tweezer-bottom/): Two candles in a row with matching lows after a decline. Read as a floor tested twice.
+- [Morning star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/morning-star/): Long down candle, small candle below it, long up candle. Read as a decline pausing and turning.
+- [Evening star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/evening-star/): Long up candle, small candle above it, long down candle. Read as an advance stalling and turning.
+- [Three white soldiers candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-white-soldiers/): Three long up candles in a row, each opening inside the last body and closing near its high.
+- [Three black crows candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-black-crows/): Three long down candles in a row, each opening inside the last body and closing near its low.
+- [Three inside up candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-inside-up/): A bullish harami followed by a third up candle that closes higher. Read as a confirmed stall and turn.
+- [Three inside down candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-inside-down/): A bearish harami followed by a third down candle that closes lower. Read as a stall that gave way.
+- [Three outside up candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-outside-up/): A bullish engulfing pair, then a third up candle with a higher close.
+- [Three outside down candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-outside-down/): A bearish engulfing pair, then a third down candle with a lower close.
+- [Rising three methods candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/rising-three-methods/): Long up candle, three small candles inside its range, long up candle to a new high close.
+- [Falling three methods candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/falling-three-methods/): Long down candle, three small candles inside its range, long down candle to a new low close.
+- [Abandoned baby candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/abandoned-baby/): A doji left alone by a gap on each side, wicks included. A strict and rare three-candle pattern.
+
+## Chart patterns
+
+- [Chart patterns, drawn and defined](https://backflippedstudios.com/stock-ta/chart-patterns/): Fourteen classic chart patterns drawn from plotted points, with their rules and limits.
+- [Head and shoulders chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/head-and-shoulders/): Three peaks with the middle one highest, and a neckline under the troughs. Read as an advance losing its footing.
+- [Inverse head and shoulders chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/inverse-head-and-shoulders/): Three lows with the middle one deepest, and a neckline over the peaks. Read as a decline running out.
+- [Double top chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/double-top/): Two peaks at about the same price with a trough between: an M shape. Read as a ceiling that held twice.
+- [Double bottom chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/): Two lows at about the same price with a peak between: a W shape. Read as a floor that held twice.
+- [Triple top chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/triple-top/): Three peaks at about the same price. Read as resistance that held three times before support gave way.
+- [Triple bottom chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/triple-bottom/): Three lows at about the same price. Read as support that held three times before resistance gave way.
+- [Ascending triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/ascending-triangle/): A flat line across the highs and a rising line under the lows. Read as buyers pressing against a fixed ceiling.
+- [Descending triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/descending-triangle/): A flat line under the lows and a falling line across the highs. Read as sellers pressing on a fixed floor.
+- [Symmetrical triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/symmetrical-triangle/): Lower highs and higher lows squeezing toward a point. Read as balance, with no built-in direction.
+- [Bull flag chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/bull-flag/): A sharp rise, then a small downward-sloping channel. Read as a brief rest in a strong advance.
+- [Bear flag chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/bear-flag/): A sharp drop, then a small upward-sloping channel. Read as a weak bounce inside a decline.
+- [Cup and handle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/cup-and-handle/): A rounded U back to an old high, then a small dip near the rim. Read as sellers at a prior high being absorbed.
+- [Rising wedge chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/rising-wedge/): Two rising lines that converge, the lower one steeper. Read as an advance making less headway each time.
+- [Falling wedge chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/falling-wedge/): Two falling lines that converge, the upper one steeper. Read as a decline making less headway each time.
+
+## Stock calculators
+
+- [Stock calculators with the formulas shown](https://backflippedstudios.com/stock-ta/stock-calculators/): Nine stock calculators, each with its formula and a worked example.
+- [Stock percentage gain and loss calculator](https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/): Percent and dollar change between a buy price and a sell or current price.
+- [Stock average price calculator](https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/): Average cost per share across several purchases, with total shares and total cost.
+- [CAGR calculator](https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/): Compound annual growth rate from a starting value, an ending value and a number of years.
+- [Pivot point calculator](https://backflippedstudios.com/stock-ta/stock-calculators/pivot-point-calculator/): Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.
+- [Moving average calculator (SMA and EMA)](https://backflippedstudios.com/stock-ta/stock-calculators/moving-average-calculator/): Simple and exponential moving averages from a pasted list of closing prices.
+- [Break-even calculator: the gain needed to recover a loss](https://backflippedstudios.com/stock-ta/stock-calculators/break-even-calculator/): The percentage gain needed to get back to even after a loss, with a full table.
+- [Risk-reward ratio calculator](https://backflippedstudios.com/stock-ta/stock-calculators/risk-reward-calculator/): Risk-reward ratio and break-even win rate from an entry, a stop and a target price.
+- [Dividend yield calculator](https://backflippedstudios.com/stock-ta/stock-calculators/dividend-yield-calculator/): Dividend yield and yearly income from a dividend, its frequency and a share price.
+- [Fibonacci retracement calculator](https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/): The 23.6 to 78.6 percent retracement levels between a swing low and a swing high.
+
+## Common questions
+
+- Is Stock-TA free? Yes. It is free to download, shows no ads and has no in-app purchases or subscription.
+- Are the stock prices real time? Don't count on it. The app refreshes the price about every 15 seconds while a chart is open, but the data comes from a third-party provider and may be delayed, often by 15 minutes or more.
+- Which stocks can I chart? US stocks, funds and indexes, priced in US dollars. Search by company name or ticker, for example AAPL or MSFT.
+- Can I buy or sell stocks in Stock-TA? No. Stock-TA is a charting and information tool. It does not connect to a brokerage, place orders or give financial advice.
+- Do I need to create an account? No. The app has no sign-in. Your settings, favorites and alerts are saved on your device.
+- Does it work on tablets? Yes, on iPad and Android tablets, in portrait or landscape. On a wide screen the market list sits beside the chart.
+
+---
+
+# A stock chart app with 57 technical indicators
+
+URL: https://backflippedstudios.com/stock-ta/stock-chart-technical-indicators/
+
+Stock-TA is a free app for iPhone, iPad and Android that puts technical indicators on candlestick charts of US stocks. It has 57 built in, including RSI, MACD, Bollinger Bands, moving averages and Ichimoku Cloud. You switch on the ones you want, set their periods and colors, and read their values straight off the chart.
+
+## Which indicators are included
+
+The 57 indicators are sorted into five groups in the app:
+- Trend (19): simple, exponential, Hull, Kaufman adaptive and zero lag moving averages, EMA ribbon, VWAP, Ichimoku Cloud, Parabolic SAR, SuperTrend, ZigZag, ADX, Aroon, RAVI, Random Walk Index, linear regression, trailing stop loss.
+- Momentum (14): RSI, Stochastic RSI, MACD, Stochastic Oscillator, CCI, Williams %R, Awesome Oscillator, Rate of Change, Chande Momentum, Coppock Curve, Fisher Transform, PPO, DPO, Periodical Growth Rate.
+- Volatility (13): Bollinger Bands, band width and %B, Keltner Channel, Donchian Channel, Average True Range, Chandelier Exit, standard deviation, Ulcer Index, Mass Index.
+- Volume (7): volume bars, On Balance Volume, Money Flow Index, Chaikin Money Flow, Accumulation/Distribution.
+- Levels (4): pivot points, DeMark pivots, Fibonacci reversal support and resistance.
+
+## How to add an indicator to a stock chart
+
+Tap Indicators under the chart to open the tray. You can type a name into the search box or filter the list by group. Flip the switch next to an indicator and it shows up on the chart right away.
+The Active filter lists only the indicators you have switched on, which is the quick way to turn a few off again. The button under the chart shows how many are on, so you can tell at a glance when a chart is getting crowded. Your choices are saved on your device and are still there the next time you open the app.
+
+## Changing periods, settings and colors
+
+Every indicator with a setting has a settings button in the tray. RSI starts at 14 periods and accepts anything from 2 to 50. MACD starts at 12 and 26 with a 9-period signal line. Bollinger Bands start at 20 periods. Each field shows the range it accepts under it.
+You can also pick the color of each line. That helps when you stack two moving averages, say a 20 and a 50, and need to tell them apart. A Default button puts a line back to its original color.
+
+## Where each indicator is drawn
+
+22 of the indicators are drawn on top of the candles. These are the ones that share the price scale: moving averages, Bollinger Bands, Ichimoku Cloud, SuperTrend, pivot levels and so on.
+The other 35 get their own pane under the price chart, because their scale is different. RSI, MACD, volume and the other oscillators live there. All panes share one time axis, so they pan and zoom together. Long-press anywhere and a crosshair runs through every pane, and the legend above each one shows the indicator's value on that candle.
+
+## What the indicators are for
+
+An indicator is a calculation on a stock's past prices and volume. Stock-TA draws it so you can read the chart your own way. The app does not rate stocks, send buy or sell signals or give financial advice.
+If you want to see how a simple indicator rule played out on a chart's past candles, the backtest page explains the six preset tests. For the chart itself, see candlestick charts and time periods.
+
+## Common questions
+
+- Are all the indicators free? Yes. All 57 are included in the free app. There is no subscription and nothing to buy inside the app.
+- Can I change the RSI period? Yes. RSI starts at 14 and you can set it anywhere from 2 to 50 in the indicator's settings.
+- Do the indicators work on intraday charts? Yes. You can use them on every time period the app offers, from 1 minute to 1 month.
+- Can I draw trend lines on the chart? No. Stock-TA has calculated indicators but no manual drawing tools.
+- Which stocks do the indicators work with? Any US stock, fund or index you can find in the app's search. The indicators are calculated on your device from that chart's candles.
+
+---
+
+# Backtest a trading strategy on a stock's past prices
+
+URL: https://backflippedstudios.com/stock-ta/backtest-trading-strategy-stocks/
+
+Stock-TA is a free iPhone and Android app that backtests six common trading strategies on any US stock chart. Open a chart, tap Backtest, and it shows how each strategy would have done on those past candles, next to simply buying and holding. The results describe the past. They do not predict what a stock will do next.
+
+## The six strategies it tests
+
+- RSI 30/70: buy when RSI(14) drops below 30, sell when it rises above 70.
+- SMA 9/26 crossover: buy when the 9-period simple moving average crosses above the 26-period one, sell on the cross back down.
+- EMA 12/26 crossover: the same idea with exponential moving averages.
+- MACD signal cross: buy when MACD(12,26) crosses above its 9-period signal line, sell when it crosses below.
+- Bollinger bounce: buy when the price crosses below the lower band, sell at the middle band.
+- SMA cross + 5% stop loss: the SMA 9/26 crossover, which also sells after a 5% loss.
+All six run at once and are listed with the highest past return first.
+
+## How the simulation works
+
+Each strategy holds one position at a time and puts the whole balance into it. There is no short selling. A rule is checked on a candle's close, and the order fills at the next candle's open, which is the first price you could actually have traded at.
+You can add a fee to every buy and sell: none, 0.05%, 0.1%, 0.25%, 0.5% or 1%. The test starts with no fee. A trade that is still open at the end is valued at the last close.
+The test uses the candles loaded on the chart, so the time period you pick matters. A daily chart of AAPL and a 5-minute chart of AAPL are two different tests.
+
+## Reading the results
+
+The first row shows what buy and hold returned on the same candles. Under it, each strategy shows its number of trades and its return. Tap a strategy for more:
+- strategy profit next to buy and hold
+- maximum drawdown, the largest drop from a peak along the way
+- the share of closed trades that made money
+- a plain label: "Beat buy & hold" or "Did not beat buy & hold"
+Tap Show trades on chart and the buy and sell points are marked on the candles. That is the most useful part, because you can see exactly where a rule bought late or sold early.
+
+## What a backtest can and cannot tell you
+
+A backtest answers one question: what would this rule have done on these past prices? It says nothing certain about the future. A rule that did well on one stock over two years can do badly on another stock, or on the same stock next year.
+The simulation is also simple on purpose. It assumes every order fills in full at the next open, and it leaves out slippage and taxes. The six strategies have fixed settings, so you can't tune them. Treat the numbers as a way to learn how a rule behaves. They are not advice, and Stock-TA never places trades.
+
+## Step by step
+
+1. Open a stock chart Tap the ticker at the top of the Chart tab and search for a company name or symbol, such as MSFT.
+2. Pick the time period Choose daily candles for a longer view or an intraday period for a shorter one. Scroll left to load older candles if you want more history in the test.
+3. Tap Backtest All six strategies run on your phone and appear in a list, ranked by past return, with buy and hold at the top.
+4. Set a fee if you pay one Change "Fee per buy or sell" and the list recalculates right away.
+5. Open a strategy and show its trades Tap a row for drawdown and win rate, then tap Show trades on chart to see every buy and sell on the candles.
+
+## Common questions
+
+- Can I backtest my own strategy? No. Stock-TA runs six preset strategies with fixed settings. You can change the stock, the time period and the fee.
+- How far back does the backtest go? It covers the candles loaded on the chart. A daily chart opens with about two years of candles and loads older ones as you scroll left. The test needs at least 30 candles.
+- Does the backtest include trading fees? Only if you add one. The fee setting charges a percentage on every buy and every sell, from 0.05% to 1%.
+- If a strategy beat buy and hold, will it keep working? Nobody can know that from a backtest. It shows what happened on past prices and does not predict future results.
+- Is the backtest free? Yes. It is part of the free app, with no limit on how many charts you test.
+
+---
+
+# A stock price alert app with no sign-up
+
+URL: https://backflippedstudios.com/stock-ta/stock-price-alert-app/
+
+Stock-TA is a free app for iPhone and Android that sends a notification when a US stock crosses a price you choose. Tap the bell next to a stock, type the price, and pick Above or Below. Alerts are checked on your phone, need no account, and can arrive a few minutes after the price moves.
+
+## What a price alert does
+
+An alert is one stock, one price and one direction. Say AAPL trades at $358 and you want to know if it reaches $370. You set an alert for AAPL above $370. When the app sees a price at or above $370, your phone shows a notification that reads "AAPL is above $370.00" with the current price under it.
+Each alert fires once and is then removed from your list. If you want to hear about the same level again, set it again. You can keep alerts on several stocks at the same time, and one stock can have both an above and a below alert.
+
+## How quickly alerts arrive
+
+Stock-TA checks prices from your phone. There is no server watching the market for you, so timing depends on your phone:
+- While the app is open, alerts are checked about once a minute.
+- On Android, background checks run about every 15 minutes.
+- On iPhone and iPad, iOS decides when background checks run, so the wait varies.
+The price data itself may be delayed, often by 15 minutes or more. Put together, an alert tells you a level was crossed some minutes ago. That suits a level you are watching over days or weeks. It is not a tool for reacting within seconds, and you should not rely on it as your only source of alerts.
+
+## Alerts that stay on your phone
+
+You don't create an account to set an alert. The alert is saved on your device, the price check runs on your device, and the notification is created there too. No push-notification service is involved, and the app's maker never sees which stocks you are watching.
+The first time you set an alert, the app asks for permission to show notifications. If notifications are turned off, the app tells you the alert was saved but cannot notify you. Uninstalling the app removes your alerts. More about this on the no-account page.
+
+## Seeing and deleting your alerts
+
+The bell at the top of the chart opens your list of price alerts. Each line reads like "MSFT below $480" and has a delete button. The same list has a button to add a new alert for the stock on the chart.
+On the Markets tab, a bar above the list shows how many alerts are waiting, with a Manage link. Every row there has its own bell too, so you can set an alert for a stock without opening its chart first.
+
+## Step by step
+
+1. Find the stock Open its chart, or find it in the Markets tab.
+2. Tap the bell In the Markets tab the bell opens the alert box right away. On a chart, tap the bell and then New alert. The price field starts at the current price.
+3. Type your price and choose Above or Below Above fires when the price is at or over your number. Below fires when it is at or under it.
+4. Allow notifications The app asks the first time. After that you can close it and wait for the alert.
+
+## Common questions
+
+- Will I get the alert if the app is closed? Yes, in most cases. The app checks prices in the background, as long as notifications are allowed and your phone lets the app run background tasks. An alert can still arrive late or, rarely, not at all.
+- Can I set an alert for a percent change or an indicator such as RSI? No. Alerts are for a price level only, either above or below a dollar amount you type.
+- Does an alert repeat? No. It sends one notification and is removed. Set it again if you want another.
+- Are the price alerts free? Yes. Alerts are part of the free app and need no account or subscription.
+- Which stocks can I set alerts for? Any US stock, fund or index you can open in the app. Prices are in US dollars.
+
+---
+
+# An app that lists the most active US stocks
+
+URL: https://backflippedstudios.com/stock-ta/most-active-stocks-app/
+
+Stock-TA is a free app for iPhone and Android with a Markets tab that lists up to 100 of the most active US stocks. Each row shows the price, today's change and a 5-day trend line. Star the ones you follow to keep them at the top, and tap any row to open its chart.
+
+## What the Markets tab shows
+
+The list is built from the US stocks with the most trading activity, up to 100 of them, sorted so the largest companies by market cap come first. Large, heavily traded companies such as AAPL, MSFT and NVDA tend to sit near the top, with smaller busy stocks further down.
+Each row has the company name, the ticker and market cap, a small 5-day trend line, the latest price and today's percent change in green or red. Because the list follows trading activity, it changes from day to day. It is a snapshot of what the market is busy with, and it is not a list of recommendations.
+
+## Keeping favorites at the top
+
+Tap the star on any row to mark a stock as a favorite. Favorites move to the top of the list and stay there, even on days when the stock drops out of the most active group. Tap the star again to remove it.
+Favorites are saved on your device. There is no account, so they don't sync to another phone, and uninstalling the app clears them. If you mainly want to be told when a favorite reaches a certain level, a price alert does that without you opening the app.
+
+## From the list to a chart or an alert
+
+Tap a row and the app opens that stock's candlestick chart, where you can add indicators or run a backtest. Tap the bell on a row to set a price alert for that stock straight from the list.
+Long-press a row for a short summary: price, today's and 5-day change, market cap, volume and shares outstanding, with buttons to set an alert or open the chart. Stocks that are not in the list are still available. Use the search on the Chart tab to find any US stock, fund or index by name or ticker.
+
+## How fresh the numbers are
+
+Pull down on the list to refresh it. The data comes from a third-party market data provider and may be delayed, often by 15 minutes or more, so read the prices as recent ones. Outside US market hours the list shows the last prices from the most recent session.
+The app keeps a saved copy of the list on your device, so it has something to show while new data loads. On a tablet-width screen, the Markets list sits beside the chart, and tapping a row changes the chart next to it.
+
+## Common questions
+
+- How many stocks are in the list? Up to 100 of the most active US stocks, plus any favorites you have starred.
+- How is the list sorted? Your favorites come first. The rest are sorted by market cap, largest first.
+- Can I chart a stock that is not in the list? Yes. Search on the Chart tab finds US stocks, funds and indexes by company name or ticker.
+- Is the market data real time? No. Prices may be delayed, often by 15 minutes or more.
+
+---
+
+# A candlestick chart app for US stocks
+
+URL: https://backflippedstudios.com/stock-ta/stock-candlestick-chart-app/
+
+Stock-TA is a free app for iPhone, iPad and Android that draws candlestick charts for US stocks, funds and indexes. Search by company name or ticker, pick one of nine time periods from 1 minute to 1 month, then pan, zoom and read exact values with a crosshair. It opens straight to a chart, with no account to create.
+
+## Nine time periods, from 1 minute to 1 month
+
+Each candle can cover 1, 2, 5, 15 or 30 minutes, 1 hour, 1 day, 1 week or 1 month. The five you are likely to use most (5m, 1h, 1D, 1W and 1M) sit in a row above the chart, and the rest are under More.
+A daily chart opens with about two years of candles, and a weekly chart with about ten years. When you scroll back to the left edge, the app loads older candles. Intraday periods reach back a shorter time, because that is all the data provider serves for small candles.
+
+## Pan, zoom and crosshair
+
+Drag the chart sideways to move through time. Pinch to zoom in on a few sessions or out to several years. Double-tap to jump back to the default view.
+Long-press the chart and a crosshair appears under your finger. Keep your finger down and slide it across the candles. The legend updates as you move, showing the values on that candle for every indicator you have on, so you can read an exact RSI or moving average figure for a given day. The chart also works with the phone turned sideways.
+
+## A chart that follows stock market hours
+
+Stocks don't trade around the clock, so the chart leaves out nights and weekends. On a 5-minute chart, one session's last candle is followed directly by the next session's first one, without a long flat gap between them.
+While a chart is open, the app refreshes the price about every 15 seconds, and a small label next to it reads "Market closed" when the market is shut. The data may be delayed, often by 15 minutes or more. Without a connection, the app can show the last copy of a chart it saved, labeled "Saved data".
+
+## Stocks, funds and indexes you can chart
+
+Tap the ticker at the top of the chart to open the search. Type a company name or a symbol. Typing "micro" brings up MSFT, MU, AMD and other matches. The search covers stocks, funds and indexes listed on US exchanges, and prices are shown in US dollars.
+If you don't have a ticker in mind, the Markets tab lists the day's most active US stocks. The app remembers the stock and time period you looked at last and opens on them next time.
+
+## What you can add to the chart
+
+The candles are the starting point. On top of them you can switch on any of 57 technical indicators, such as moving averages, Bollinger Bands or RSI. The share button at the top saves the chart as an image and hands it to the app you choose, for example messages or email.
+Stock-TA shows charts and calculations. It does not give financial advice, and you can't place trades in it.
+
+## Common questions
+
+- Does it have 1-minute candlestick charts? Yes. The intraday periods are 1, 2, 5, 15 and 30 minutes and 1 hour.
+- Can I see funds and indexes as well as single stocks? Yes. Search finds US stocks, funds and indexes by name or ticker.
+- Are the charts real time? The price refreshes about every 15 seconds while a chart is open, but the data may be delayed, often by 15 minutes or more.
+- Can I use it in landscape or on a tablet? Yes. It works in portrait and landscape on phones, iPad and Android tablets.
+- Can I share a chart? Yes. The share button turns the current chart into an image you can send from any app on your phone.
+
+---
+
+# A stock chart app without an account
+
+URL: https://backflippedstudios.com/stock-ta/stock-app-no-account/
+
+Stock-TA is a free stock chart app for iPhone, iPad and Android that never asks you to sign up. There is no account to create, and the app shows no ads. Charts, indicators, backtests and price alerts all work from the first launch, and your favorites, alerts and settings are saved on your device only.
+
+## Everything works without signing in
+
+The app has no sign-in screen at all, so nothing is held back for registered users. From the first launch you can:
+- open candlestick charts for US stocks, funds and indexes
+- switch on any of the 57 indicators
+- run the six preset backtests on past prices
+- set price alerts
+- star favorites in the Markets tab
+The first screen you see is a chart. The app only asks for one permission, to show notifications, and only when you set your first price alert.
+
+## What is saved on your device
+
+Stock-TA keeps a few things on your phone or tablet so it can pick up where you left off:
+- the stock and time period you last viewed
+- your indicator choices, their settings and line colors
+- your favorite stocks and price alerts
+- cached price and market data, so charts load faster
+None of this is sent to the app's maker. The trade-off is that nothing syncs. A second device starts fresh, and uninstalling the app or clearing its data removes your favorites and alerts for good.
+
+## What leaves your device
+
+To draw a chart, the app has to ask for prices. Those requests go from your phone directly to a third-party market data provider and contain the stock symbols and time period you asked for. As with any internet request, that provider can see your device's IP address and handles it under its own privacy policy.
+The app itself has no analytics, no crash reporting and no advertising identifier. Price alerts are checked on your device and need no push service. If you tap Send feedback, your own email app opens and you decide what to send. The full privacy policy names the data provider and is short enough to read in a minute.
+
+## What it costs
+
+Stock-TA is free to download. It shows no ads, and there is no subscription or in-app purchase, so no feature sits behind a paywall or a registration form.
+It is a charting and information tool. It does not connect to a brokerage account, hold money or place trades, which is also why it has no reason to ask who you are. If you need live quotes or order entry, you will still need your broker's own app for that. The prices in Stock-TA may be delayed.
+
+## Common questions
+
+- Do I need an email address to use Stock-TA? No. The app has no sign-up, no login and no email field.
+- Does the app have ads? No. There are no ads and no advertising identifier is used.
+- Does Stock-TA collect data about me? No. It has no analytics or crash reporting. Your settings, favorites and alerts stay on your device.
+- Will my favorites sync to my other phone? No. With no account there is nothing to sync, so each device keeps its own favorites, alerts and settings.
+- Who can see which stocks I look up? The market data provider receives the symbols your phone requests, along with your IP address. The app's maker does not receive them.
+
+---
+
+# How to read a stock chart
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-to-read-a-stock-chart/
+
+A stock chart plots price up the side and time along the bottom. Each candle shows where the price opened, how high and low it went and where it closed during one period, and the bars underneath show how many shares changed hands. Read the overall direction first, then the latest candles, then the volume.
+
+## What the axes and the ticker tell you
+
+Start with the label. The ticker is the short code a stock trades under, such as AAPL or MSFT. Next to it you will find the time period, which is how much time one candle covers.
+Price runs up the vertical axis, usually on the right. Time runs along the bottom, with the oldest candles on the left. US stocks trade in a regular session from 9:30 a.m. to 4:00 p.m. Eastern time on weekdays, so a daily chart has one candle per session and nothing for weekends or market holidays. Most charts close up those empty hours, which is why Friday's candle sits right next to Monday's.
+
+## How to read a single candle
+
+A candle packs four prices into one shape. The thick part, called the body, runs from the opening price to the closing price. The thin lines above and below it, called wicks, reach to the highest and lowest prices of the period.
+Color tells you the direction. On most charts a green candle closed above its open and a red one closed below it. A long body means the price traveled a long way between the open and the close. Long wicks mean it went somewhere and came back. The guide to reading candlestick patterns covers the common shapes and what people read into them.
+
+## Why the time period changes the picture
+
+The same stock can look calm on one chart and wild on another. On a daily chart each candle is a full session. On a 5-minute chart one session is 78 candles, so a phone screen holds a day or two. A weekly chart turns five sessions into one candle and can show years at once.
+Check the period before you draw any conclusion. A steep drop on a 5-minute chart may be a small dent on the daily one. If you are unsure where to begin, the daily chart is the one most market commentary refers to. There is more on this in daily vs weekly charts.
+
+## What the volume bars add
+
+The bars along the bottom count the shares traded during each candle. A tall bar means a busy period. Volume tends to jump on earnings days and on days with big company or market news.
+Volume gives a price move some context. A large move on heavy volume had many shares behind it. The same move on thin volume involved far fewer trades. Neither one tells you what happens next, but together they show which days the market cared about most.
+
+## How to spot trend, support and resistance
+
+Zoom out until you can see several months. If the peaks and the dips are both getting higher, the stock has been in an uptrend. If both are getting lower, it has been in a downtrend. If they stay inside a band, it has been moving sideways.
+Support is a price area where falls have stopped before. Resistance is an area where rises have stalled. They are zones that people watch, and prices break through them all the time. Indicators such as moving averages put numbers on the same ideas. A candlestick chart app for stocks lets you practice this on any ticker.
+
+## What a chart cannot tell you
+
+A chart records what buyers and sellers have already done. It holds no information about a company's sales, profits or debts, and it knows nothing about news that has not happened yet. An earnings report can move a stock overnight in a way no shape on the chart showed beforehand.
+Treat a chart as a clear record of the past and a way to describe the present. Two people can read the same chart, reach opposite views and both turn out wrong, because nothing on it is a forecast.
+
+## Step by step
+
+1. Check the ticker and the time period Make sure you are looking at the stock you meant, and know how much time one candle covers.
+2. Zoom out and read the direction Look at several months of daily candles and decide whether the price has been rising, falling or moving sideways.
+3. Read the most recent candles Note where each one opened and closed and how long its wicks are.
+4. Look at the volume under the big moves See whether the largest candles came with tall volume bars.
+5. Add one indicator at a time Start with a single moving average, and add another tool only once you know what the first one shows.
+
+## Common questions
+
+- What is the difference between a line chart and a candlestick chart? A line chart joins up closing prices, so it shows one number per period. A candlestick chart shows the open, high, low and close for each period.
+- Which time period should a beginner start with? The daily chart is a common starting point, because one candle is one trading session and most market commentary refers to it. There is no single best period.
+- Do stock charts show weekends? No. US stock exchanges are closed on weekends and market holidays, so charts skip those days.
+- Can a stock chart predict the price? No. A chart shows past prices and volume. People use it to describe what has happened, and it does not tell you what will happen.
+
+---
+
+# How to read candlestick patterns
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-to-read-candlestick-patterns/
+
+A candlestick pattern is a shape made by one or a few candles that people use to describe a shift between buyers and sellers. To read one, look at the size of the body, the length of the wicks and where the candle sits in the recent trend. A pattern describes what happened in those candles and does not promise what comes next.
+
+## The four prices inside every candle
+
+A candle on a daily stock chart is built from one session's open, high, low and close. The body spans the open and the close. The upper wick reaches the day's high and the lower wick reaches the day's low. On most charts the candle is green when the close is above the open and red when it is below.
+The proportions carry the meaning. A big body with short wicks says one side was in charge from start to finish. A small body with long wicks says the price moved a lot and ended close to where it began. If the parts of a chart are new to you, start with how to read a stock chart.
+
+## Single-candle shapes worth knowing
+
+- Doji: the open and close are almost equal, so the body is a thin line. It is read as indecision.
+- Hammer: a small body at the top of the candle with a lower wick about twice the body's length or more, seen after a decline. Sellers pushed the price down and buyers brought it back by the close.
+- Shooting star: the hammer turned upside down, seen after a rise. The price ran up and fell back.
+- Marubozu: a long body with almost no wicks. The price opened at one end of the range and closed at the other.
+Sources differ on the exact measurements, so treat these as descriptions with loose edges.
+
+## Two-candle patterns: engulfing candles
+
+A bullish engulfing pattern is a red candle followed by a green one whose body covers the whole body of the red candle. The second candle opens below the first candle's close and closes above its open. A bearish engulfing pattern is the mirror image: a green candle followed by a larger red one.
+On daily stock charts these usually involve an opening gap, because the second day has to open at or beyond the first day's close. The pattern is read as one side taking over from the other within two sessions. Many chart readers wait to see the next candle before giving it any weight.
+
+## Why context matters more than the shape
+
+The same hammer means different things in different places. After a long fall it gets attention. In the middle of a sideways range it is one more candle. The time period matters too. A pattern on a daily chart sums up a whole session, while on a 1-minute chart similar shapes form and vanish all day.
+Stocks add their own quirks. An earnings-day candle is often far larger than its neighbors and reflects a single piece of news. A thinly traded stock can print odd candles simply because few trades took place. Volume helps here, and any candlestick chart app for stocks will show it under the candles.
+
+## Where candlestick patterns mislead
+
+Patterns turn up constantly, and many are followed by nothing in particular. They are also far easier to spot afterwards, when you already know how the next week went.
+A candle is not finished until its period ends. A hammer at 2:00 p.m. can be an ordinary red candle by the 4:00 p.m. close. And a green candle is less cheerful than it looks when the stock has gapped down at the open, because green only compares the close with that day's open. The guide on why stocks gap at the open explains that case. No pattern has a guaranteed outcome.
+
+## Common questions
+
+- How many candlestick patterns are there? There are dozens of named patterns, and sources do not agree on a count or on the exact rules for each. Most are variations on a few ideas: small bodies, long wicks and one candle covering another.
+- Is a green candle always a good sign? No. Green only means the close was above the open for that period. A stock can open far below the previous close and still print a green candle.
+- Does a doji mean the trend will reverse? No. A doji shows that the open and close were nearly equal. Sometimes a reversal follows, and often the trend carries on.
+- Can I read candlestick patterns on a weekly chart? Yes. On a weekly chart each candle is a week of trading, so patterns form more slowly and there are fewer of them.
+
+---
+
+# What RSI tells you on a stock chart
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-rsi-in-stocks/
+
+RSI, the Relative Strength Index, is a number from 0 to 100 that compares a stock's recent gains with its recent losses, usually over 14 periods. High readings mean recent closes were mostly up, and low readings mean they were mostly down. By convention a reading above 70 is called overbought and one below 30 oversold, but neither is a signal on its own.
+
+## What RSI measures
+
+RSI is a momentum indicator. It looks only at closing prices and asks how large the up closes have been compared with the down closes. It ignores the price level, so a $20 stock and a $400 stock can be read on the same scale.
+The standard setting is 14 periods. On a daily chart that is 14 trading sessions, a little under three weeks. J. Welles Wilder introduced RSI in his 1978 book New Concepts in Technical Trading Systems, and his 14-period setting is still the default on most charts. RSI is drawn in its own pane under the price, with the 70 and 30 levels often marked.
+
+## How RSI is calculated
+
+- For each period, take the change in the closing price. A rise counts as a gain and a fall as a loss.
+- Average the gains and average the losses over 14 periods. After the first 14, each new average is 13 parts the previous average and 1 part the newest value. This is known as Wilder's smoothing.
+- Divide the average gain by the average loss. The result is called RS.
+- RSI = 100 - 100 / (1 + RS).
+If the average gain is $1.00 and the average loss is $0.50, RS is 2 and RSI is 66.7. Equal gains and losses give 50. If there have been no losses at all, RSI reads 100.
+
+## What overbought and oversold really mean
+
+Above 70, gains have heavily outweighed losses over the window. That is all overbought means. It does not say the stock is too expensive or that a fall is due. In a strong uptrend RSI can sit above 70 for weeks while the price keeps climbing, and in a long decline it can stay under 30 just as stubbornly.
+Some people use 80 and 20 to get fewer readings at the extremes. The 50 line is worth knowing as well: above it, average gains are larger than average losses, and below it the reverse is true.
+
+## RSI on stocks: earnings gaps and time periods
+
+Because RSI uses closing prices, an overnight gap lands in a single candle. A stock that jumps on an earnings report can see its daily RSI move by ten points or more in one session. The reading then describes one news event more than a steady run of buying.
+RSI also counts candles, so the time period changes it. On a weekly chart, 14 periods are 14 weeks. A stock can read 75 on the daily chart and 55 on the weekly one at the same moment, and both are correct for their window. For the indicator that works in dollars instead, see how to read MACD.
+
+## Where RSI misleads
+
+In a sideways market RSI touches 30 and 70 often and the price goes nowhere much. In a trend it pins at one end and stays there. Divergence, where the price makes a new high and RSI does not, is widely discussed and regularly appears without any reversal following.
+Changing the period changes every reading. A shorter RSI reaches the extremes more often and a longer one rarely does. If you are curious how a fixed rule such as buying below 30 and selling above 70 played out on a stock's history, that is a job for a backtest, with the caveats in what backtesting is. A stock chart app with technical indicators will draw RSI for any ticker.
+
+## Common questions
+
+- What is a good RSI for a stock? There is no good or bad RSI. The number describes recent price momentum and says nothing about whether a stock is worth owning.
+- Is RSI the same as relative strength against the market? No. RSI compares a stock's own recent gains and losses. Relative strength rankings, which compare a stock with an index or with other stocks, are a different tool.
+- What RSI period should I use? 14 is the standard and what most charts start with. A shorter period reacts faster and hits the extremes more often, and a longer one is smoother.
+- Can I use RSI on funds and indexes? Yes. RSI is calculated from closing prices, so it can be drawn for anything with a price chart, including funds and indexes.
+
+---
+
+# How to read MACD on a stock chart
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-to-read-macd/
+
+MACD shows the distance between a 12-period and a 26-period exponential moving average of the closing price. You read three things: whether the MACD line is above or below zero, whether it is above or below its 9-period signal line, and whether the histogram bars are growing or shrinking. It follows the price with a delay and does not forecast it.
+
+## The three parts of MACD
+
+- MACD line: the 12-period exponential moving average (EMA) of the close minus the 26-period EMA.
+- Signal line: a 9-period EMA of the MACD line.
+- Histogram: the MACD line minus the signal line, drawn as bars.
+The name stands for moving average convergence divergence, which describes the two averages moving together and apart. On a daily chart of a stock such as MSFT, the 12 and 26 are trading days: about two and a half weeks and a little over five weeks. The 12, 26 and 9 settings are the standard ones and most charts start with them.
+
+## What the zero line tells you
+
+When the MACD line is above zero, the 12-period average is above the 26-period average. Recent closes have been higher, on average, than closes over the longer window. Below zero it is the other way round.
+The moment MACD crosses zero is the moment the two averages cross each other on the price chart. How far the line sits from zero shows how far apart the averages are. A line that is high but falling says the faster average is still above the slower one and the gap is closing.
+
+## How to read signal line crossovers and the histogram
+
+The signal line is a smoothed copy of the MACD line, so it trails behind it. When MACD crosses above the signal line the histogram flips from negative to positive, and chart readers describe momentum as turning up. A cross below is described as momentum turning down.
+The histogram shows the same thing earlier. Bars that are positive but getting shorter mean the MACD line is closing in on its signal line. The rise is slowing, which is different from the rise being over. In a sideways market these crossovers come often and reverse quickly.
+
+## Why MACD values differ from stock to stock
+
+MACD is measured in dollars, because it is one average price minus another. A reading of 2 on a $400 stock is half a percent of the price. The same 2 on a $20 stock is ten percent. You cannot compare MACD values between two tickers, or across years on one stock whose price has changed a lot.
+The Percentage Price Oscillator (PPO) fixes this by dividing the gap by the 26-period average. RSI avoids the problem too, since it runs from 0 to 100. Also expect a slow echo after an earnings gap: the averages take days to absorb a jump, so MACD keeps drifting after the price has settled.
+
+## Where MACD misleads
+
+MACD is built from averages of past closes, so it turns after the price has turned. By the time a crossover appears, part of the move is already behind you. In choppy stretches it crosses back and forth without the price going anywhere.
+The 12, 26 and 9 settings are a convention and were not tuned to any one stock. Past crossovers also look tidier in hindsight than they felt at the time. You can see how a plain signal-cross rule did on a stock's history with a backtest, keeping in mind what a backtest can and cannot show. A stock chart app with technical indicators will draw MACD under any chart.
+
+## Common questions
+
+- What are the standard MACD settings? 12, 26 and 9: a 12-period and a 26-period EMA for the MACD line, and a 9-period EMA of that line for the signal.
+- Is MACD a leading or lagging indicator? Lagging. It is calculated from moving averages of past closing prices, so it reacts after the price has moved.
+- Can MACD be used on weekly charts? Yes. On a weekly chart the 12 and 26 are weeks, so it describes a much longer stretch and changes more slowly.
+- What is the difference between MACD and RSI? MACD compares two moving averages and has no upper or lower limit. RSI compares recent gains with recent losses and always stays between 0 and 100.
+
+---
+
+# Bollinger Bands explained
+
+URL: https://backflippedstudios.com/stock-ta/guides/bollinger-bands-explained/
+
+Bollinger Bands are three lines drawn on the price chart: a 20-period simple moving average, with one band two standard deviations above it and one two standard deviations below. The bands widen when a stock's price has been swinging and tighten when it has been quiet. They show how far the price is from its recent average, relative to how much it has been moving.
+
+## How the three lines are calculated
+
+The middle line is the average of the last 20 closing prices. On a daily chart that is 20 sessions, roughly a month of trading.
+Next comes the standard deviation of those same 20 closes. It is a measure of how spread out they are around their average. The upper band is the middle line plus two standard deviations, and the lower band is the middle line minus two. Every new candle moves the window forward by one, so all three lines are recalculated. A single close far from the average widens both bands at once, even though the price only moved in one direction.
+
+## What wide and narrow bands mean
+
+Band width follows volatility. After a run of large daily moves the bands sit far apart. After a quiet stretch they close in around the price. A squeeze is the name for bands that are unusually narrow compared with their own recent history.
+Quiet periods do end, which is why people watch squeezes. The squeeze itself says nothing about when the quiet ends or which way the price goes. To compare widths over time or between stocks, use Band Width: the upper band minus the lower band, divided by the middle line. It turns the gap into a percentage of the price.
+
+## What it means when the price touches a band
+
+A close at the upper band means the price is high compared with its last 20 closes. That is a description, and it is often misread as a signal to sell. In a steady uptrend a stock can close along the upper band for weeks, which is sometimes called walking the band. The same holds for the lower band in a decline.
+The %B indicator puts a number on the position. It is the close minus the lower band, divided by the distance between the bands. A value of 1 is at the upper band, 0.5 is at the middle line and 0 is at the lower band. Above 1 or below 0 means the close was outside the bands.
+
+## Bollinger Bands on stocks around earnings
+
+An earnings gap puts one close far from the average. The standard deviation jumps and the bands balloon. They then stay wide for as long as that close remains in the 20-period window. Twenty sessions later it drops out, and the bands can narrow sharply on a day when nothing happened.
+So after earnings, wide bands mostly record one event. Broad index funds usually show tighter bands relative to their price than single stocks do, because their closes are less spread out. For a volatility measure that counts gaps directly, see average true range.
+
+## Where Bollinger Bands mislead
+
+The bands carry no information about direction. The common idea that the price returns to the middle line fits sideways markets better than trends, where a falling stock can touch the lower band again and again on its way down.
+The 20 and 2 settings are conventions. Different settings give different bands and none is the correct one. If you want to see how a band-based rule behaved on a stock's past prices, a backtest shows it, and what backtesting is explains why those results do not predict future ones. To draw the bands yourself you need a stock chart app with technical indicators.
+
+## Common questions
+
+- What are the standard Bollinger Bands settings? A 20-period simple moving average with bands 2 standard deviations above and below it.
+- Does the price always come back inside the bands? Closes outside the bands are uncommon but normal, and a stock can close outside them several days in a row during a strong move.
+- Are Bollinger Bands and Keltner Channels the same? No. Bollinger Bands use the standard deviation of closing prices around a simple moving average. Keltner Channels use average true range around an exponential moving average, so they tend to be smoother.
+- Can I use Bollinger Bands on intraday charts? Yes. The calculation is the same on any time period. On a 5-minute chart the 20 periods cover 100 minutes of trading.
+
+---
+
+# The 50-day and 200-day moving averages explained
+
+URL: https://backflippedstudios.com/stock-ta/guides/50-day-200-day-moving-average/
+
+The 50-day moving average is the average of a stock's last 50 daily closing prices, and the 200-day is the average of the last 200. The 50-day follows roughly the last ten weeks of trading and the 200-day roughly the last forty. People use them to describe the medium-term and long-term trend, though both trail the price and neither predicts it.
+
+## How a moving average is calculated
+
+Add up the last 50 closing prices and divide by 50. Tomorrow the newest close joins the sum and the oldest one drops out. The window slides forward one day at a time, which is where the word moving comes from. Each close counts for one fiftieth of the result, so single days barely show and the line comes out smooth.
+This is a simple moving average, or SMA. An exponential moving average (EMA) gives more weight to recent closes and reacts sooner. When a headline mentions the 50-day or the 200-day without saying more, it usually means the simple average of daily closes.
+
+## What the 50-day and the 200-day each show
+
+Fifty sessions are about ten weeks, a bit more than two months. Two hundred sessions are about forty weeks, or a little over nine months. So the 50-day describes the last couple of months and the 200-day most of the past year.
+Two readings are common. One is whether the price is above or below the line. The other is whether the line itself is rising or falling. A price above a rising 200-day average means the stock has been in a long uptrend. That is a statement about the past forty weeks. The distance between the price and the line shows how far the stock has moved away from its own average.
+
+## Why moving averages lag
+
+A long average needs many closes to change direction. After a sharp fall, a 200-day line can keep rising for weeks, because the closes dropping out of the window from 200 sessions ago are still lower than the ones coming in.
+In a sideways market the price crosses a moving average back and forth and each crossing means little. People also describe these lines as support or resistance. Sometimes a stock does pause there, and often it passes straight through. When the two averages cross each other it has its own name, covered in golden cross vs death cross.
+
+## The same averages on a weekly chart
+
+A weekly chart counts in weeks, so the nearest matches are a 10-week average for the 50-day and a 40-week average for the 200-day. They are not identical to the daily versions, because a weekly average uses only each week's final close. The lines track each other closely all the same.
+The weekly view is useful when you want many years on one screen. More on choosing between the two in daily vs weekly charts. Either way you need a stock chart app with technical indicators or a charting site to draw them.
+
+## Quirks to know on stocks
+
+An earnings gap barely moves a long average on the day, since one close is a fiftieth or a two-hundredth of the total. The price can suddenly sit far from a line that has hardly changed.
+A newly listed stock has no true 200-day average until it has traded for 200 sessions. Some charts draw an average of whatever history exists, which is a shorter average under the same label. And when commentators say the market is above its 200-day, they mean an index such as the S&P 500, whose average is calculated the same way from the index's daily closes.
+
+## Common questions
+
+- Is the 200-day moving average simple or exponential? It usually means the simple moving average of the last 200 daily closes. Some charts use an exponential version, so check the label.
+- How many months is a 200-day moving average? About nine and a half months, because there are roughly 21 trading days in a month. The 200 days are trading sessions, so weekends and holidays do not count.
+- Why does the 50-day average differ between websites? Small differences come from simple versus exponential averages, from whether prices are adjusted for dividends and splits, and from delayed or unfinished daily data.
+- Is a stock above its 200-day average a good sign? It tells you the price is higher than its average over about forty weeks. That describes the past trend and says nothing certain about what comes next.
+
+---
+
+# Golden cross vs death cross
+
+URL: https://backflippedstudios.com/stock-ta/guides/golden-cross-vs-death-cross/
+
+A golden cross is when a stock's 50-day moving average rises above its 200-day moving average, and a death cross is the opposite, with the 50-day falling below the 200-day. Each one confirms that the average price of the last ten weeks has moved past the average of the last forty. They arrive late by design and are not forecasts.
+
+## What has to happen for the lines to cross
+
+The 50-day line averages the last 50 daily closes and the 200-day line averages the last 200. For the shorter average to climb above the longer one, recent closes have to stay above the long-term average for a good while.
+That means a golden cross appears after a stock has already come a long way up from its low. A death cross appears after it has already fallen a long way from its high. Both confirm a change that has been under way for weeks. If the two averages are new to you, the 50-day and 200-day moving averages explains how each is built.
+
+## How late the cross arrives
+
+Each new close is one fiftieth of the short average and one two-hundredth of the long one. After a sharp turn in the price it can take weeks or months for the two lines to meet.
+The delay shows most in fast reversals. When a stock drops hard and recovers quickly, the death cross can print after the low is already in, and the golden cross can follow after much of the rebound. In a long sideways stretch the opposite problem appears. The two averages sit close together and cross several times, and each cross is undone by the next. Chart readers call these whipsaws.
+
+## Why the names sound more certain than the signal
+
+The names are dramatic, and they make headlines when an index such as the S&P 500 or a widely held stock prints one. What the cross measures is plain arithmetic: one average of past closing prices is now higher or lower than another.
+Some past crosses were followed by long trends and others by quick reversals. A single cross cannot tell you how long a move will last or how far it will go. It is fair to read a golden cross as a description of a market that has been rising, and nothing more than that.
+
+## Faster crossovers: the same idea with more signals
+
+Any two moving averages can cross. Common shorter pairs include 9 and 26 periods, 20 and 50, and the 12 and 26-period exponential averages. That last pair is what the MACD indicator is built on, and its crossover is the moment MACD passes through zero.
+Shorter pairs cross sooner after a turn and far more often. Exponential averages usually cross earlier than simple ones of the same length. The cost is more false starts. Every pair is a trade-off between reacting quickly and being fooled by noise, and no pair is the right one for every stock.
+
+## How to check a crossover rule against past prices
+
+A crossover is easy to turn into a rule: buy when the short average crosses above the long one and sell when it crosses back. You can then backtest a trading strategy on a stock's history and see every trade the rule would have made.
+A common picture is a few large gains from trending stretches and a string of small losses from sideways ones. Comparing the total with simply holding the stock over the same period is the useful part. Results differ from ticker to ticker and from one period to the next, and past results do not predict future ones. What backtesting is covers the limits.
+
+## Common questions
+
+- Is a golden cross bullish? It is commonly described as bullish because it shows the medium-term average moving above the long-term one. It reports a rise that has already happened and does not guarantee that the rise continues.
+- How often does a golden cross happen? It varies by stock. A steadily trending stock can go years between crosses, while one that moves sideways can print several in a year.
+- Do golden and death crosses use simple or exponential averages? The usual definition uses simple moving averages of daily closes. Some people use exponential averages, which cross earlier.
+- Does a death cross mean I should sell? No chart event can decide that for you. A death cross describes past prices, and this guide does not give financial advice.
+
+---
+
+# How to read volume on a stock chart
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-to-read-stock-volume/
+
+Volume is the number of shares that traded during each candle, drawn as bars under the price. A tall bar means many shares changed hands in that period. Volume tells you how much trading stood behind the move you are looking at, and it does not tell you the direction of the next one.
+
+## What a volume bar counts
+
+Every trade has a buyer and a seller, so a volume of one million means one million shares were bought and the same million were sold. There is never more buying than selling in the count itself.
+Bars are usually colored to match the candle above them: green when the candle closed higher than it opened and red when it closed lower. The color only repeats the candle's direction. It does not split the volume into buyers and sellers. On a daily chart one bar is a full session, and on a 5-minute chart it is the shares traded in those five minutes.
+
+## What counts as high volume
+
+High is relative to the stock. Five million shares is a huge day for a small company and a slow hour for one of the largest. Compare today's bar with the stock's typical bar over the past few weeks. Today's volume divided by the average is called relative volume, and 2 means twice the usual activity.
+Time of day matters on intraday charts. Trading is normally heaviest just after the 9:30 a.m. open and into the 4:00 p.m. close, and quieter around midday. Compare a bar with the same time on other days. Earnings days and days when index funds rebalance also bring spikes that say little about an ordinary session. For lists built on this number, see what most active stocks are.
+
+## Running totals: On Balance Volume and Accumulation/Distribution
+
+On Balance Volume (OBV) keeps a running total. When a period closes higher than the one before, its volume is added. When it closes lower, its volume is subtracted. An unchanged close leaves the total alone. The level of the line depends on where the chart starts, so only its direction is worth reading.
+Accumulation/Distribution is also a running total, but it weights each period's volume by where the close falls inside that period's range. A close at the high counts all of the volume as positive, a close at the low counts all of it as negative, and a close in the middle counts none.
+
+## Oscillators: Money Flow Index and Chaikin Money Flow
+
+Money Flow Index (MFI) multiplies each period's typical price, the average of its high, low and close, by its volume. Over 14 periods it measures what share of that money flow came on periods when the typical price rose. The result runs from 0 to 100, like a volume-weighted cousin of RSI, and 80 and 20 are the levels usually quoted.
+Chaikin Money Flow (CMF) takes the range-weighted volume used in Accumulation/Distribution, sums it over 20 periods and divides by the total volume of those periods. It moves between -1 and +1. Above zero, closes have tended to land in the upper half of their ranges on the heavier days.
+
+## Where volume misleads on stocks
+
+US stocks trade on many venues, and data sources do not all count the same trades, so the volume for one day can differ from site to site. Charts of the regular session also leave out shares traded before the open and after the close.
+An index is a calculated number and has no shares of its own, so an index chart may show no volume at all. And one enormous bar on an earnings day records a single event. The saying that volume leads price is a saying. No volume pattern guarantees what follows. To see these tools on a chart you need a stock chart app with technical indicators.
+
+## Common questions
+
+- Is high volume good or bad for a stock? Neither. High volume means many shares traded. It usually comes with news and can go with a rise or a fall.
+- Why does volume spike at the open and the close? Orders build up overnight and are filled at the open, and many funds trade at the closing price, so both ends of the session are busy.
+- Can I use OBV on a 5-minute chart? Yes, but OBV starts from wherever the chart begins, so its level changes with how much history is loaded. Read its direction only.
+- What is the difference between Money Flow Index and Chaikin Money Flow? MFI compares money flow on rising and falling periods and runs from 0 to 100. Chaikin Money Flow weights volume by where each close sits in its range and runs from -1 to +1.
+
+---
+
+# What ATR (average true range) means on a stock chart
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-average-true-range/
+
+ATR, the average true range, is the average distance a stock's price covers per candle, measured in dollars and usually taken over 14 periods. A daily ATR of 4 means the stock has recently been moving about $4 a session, overnight gaps included. ATR measures how much a stock moves and says nothing about which way.
+
+## True range: a day's range plus any gap
+
+The plain range of a day is its high minus its low. Stocks often open away from the previous close, and the plain range misses that jump. True range fixes it by taking the largest of three distances:
+- today's high minus today's low
+- today's high minus yesterday's close
+- yesterday's close minus today's low
+Say a stock closes at $100, opens the next morning at $106 and trades between $106 and $108. The day's own range is $2. The true range is $8, measured from yesterday's close to today's high. There is more on these jumps in why stocks gap at the open.
+
+## How the average is calculated
+
+The standard period is 14. The first ATR value is the plain average of the first 14 true ranges. After that, each new value is:
+ATR = (previous ATR x 13 + today's true range) / 14
+This is Wilder's smoothing, named after J. Welles Wilder, who published it in 1978 in the same book that introduced RSI. Because old values never drop out completely, one very large day fades from the ATR gradually over several weeks. Some charting tools use a plain 14-period average of true range, which gives slightly different numbers.
+
+## How to read an ATR value
+
+ATR is in dollars, so it depends on the share price. An ATR of 4 on a $400 stock is 1% of the price. On a $40 stock it is 10%. To compare two stocks, divide each ATR by its share price.
+A rising ATR means the candles have been getting larger, and a falling one means they have been getting smaller. That happens in rallies and sell-offs alike, so ATR on its own cannot tell you the trend. The time period matters too. On a weekly chart, ATR is the average weekly range, which is naturally larger than the daily figure.
+
+## What people use ATR for
+
+The most direct use is judging whether a move is unusual. A $6 day on a stock with an ATR of 2 is three times its typical range.
+ATR is also used to set distances. Some traders place stops a multiple of ATR away from the price, so that the stop is wider on a jumpy stock than on a calm one. The Chandelier Exit indicator does this in a fixed way: the highest high of the last 22 periods minus three times ATR. Keltner Channels and SuperTrend are built on ATR as well. These are conventions for choosing a distance. They do not make any exit a good one.
+
+## Where ATR misleads on stocks
+
+An earnings gap inflates ATR for weeks afterwards, so the stock looks more volatile than its ordinary sessions are. The reverse happens just before a report: ATR is built from quiet weeks and understates the jump that may come.
+ATR is backward-looking and has no direction. It measures range, which is different from the spread of closing prices used by Bollinger Bands, so the two can disagree. Raw ATR values also should not be compared between tickers with different prices. A stock chart app with technical indicators will plot ATR under the price so you can watch it change.
+
+## Common questions
+
+- What is a good ATR for a stock? There is no good or bad value. ATR is in dollars, so a higher-priced stock normally has a higher ATR. Dividing by the share price gives a fairer comparison.
+- What is the standard ATR period? 14 periods. On a daily chart that is 14 trading sessions.
+- Is ATR the same as volatility? It is one measure of it. ATR averages the high-to-low range with gaps counted, while standard deviation measures how spread out closing prices are.
+- Can ATR fall while the price rises? Yes. A stock can climb steadily in small daily steps, which lowers ATR while the price goes up.
+
+---
+
+# What backtesting a trading strategy means
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-backtesting/
+
+Backtesting means running a trading rule on historical prices to see what it would have done. You define exactly when the rule buys and sells, replay past data through it and measure the result. It is a way to study how a rule behaves, and past results do not predict future ones.
+
+## How a backtest works, step by step
+
+- Write a rule that leaves no room for judgment. For example: buy when the 9-day average crosses above the 26-day average, and sell when it crosses back.
+- Get historical prices for the stock and the time period you care about.
+- Step through the data one candle at a time, applying the rule with only the information available at that point.
+- Record each trade and the running value of the account.
+- Compare the result with buying on the first day and holding to the last.
+Software does steps three to five in a moment. The first step is where the thinking goes, because a vague rule cannot be tested.
+
+## The numbers a backtest reports
+
+- Total return: the gain or loss over the whole test.
+- Buy and hold: what holding the stock for the same period returned. This is the benchmark.
+- Number of trades: five trades tell you very little, however good they look.
+- Win rate: the share of closed trades that made money. A rule can win most of its trades and still lose overall if its losses are larger than its gains.
+- Maximum drawdown: the largest fall in account value from a peak to a later low. It shows how bad things got along the way.
+
+## Why a backtest can look better than reality
+
+- Overfitting: adjusting the settings until the past result looks great. The rule ends up fitted to noise in that one stretch of data.
+- Look-ahead: using information that was not available at the time, such as buying at the same closing price that produced the signal.
+- Survivorship: testing only stocks that exist today, which leaves out the companies that failed or were delisted.
+- Costs: commissions, the gap between bid and ask prices, slippage and taxes are often left out.
+- Dividends: price-only data ignores them, which changes the comparison with holding a dividend-paying stock.
+
+## Why past results do not carry forward
+
+Markets change character. A rule that suited a year of steady trends can lose money through a year of sideways trading, and nothing in the backtest tells you which kind of year comes next.
+One stock's history is also a single path out of many that could have happened. A rule that did well on AAPL over two years might have done poorly on MSFT over the same two years, or on AAPL over the two years before. Even an honest backtest with realistic costs is a description of one stretch of the past.
+
+## How to get something useful from a backtest
+
+Use it to learn how a rule behaves. Look at where it bought late, how often it was whipsawed and how deep the drawdowns went. Seeing the individual trades on the chart teaches more than the total at the bottom.
+Run the same rule on several stocks and more than one time period, and add a fee to see how much of the result survives. If small changes flip the outcome, the result was fragile. Apps and websites that backtest a trading strategy on stocks make this quick. For the reasoning behind one common rule, see golden cross vs death cross.
+
+## Common questions
+
+- Is backtesting accurate? It is accurate about the past only as far as its assumptions are realistic. It usually leaves out things like slippage, and it says nothing certain about the future.
+- What is the difference between backtesting and paper trading? Backtesting replays a rule over past prices in seconds. Paper trading follows the rule in real time with pretend money, so it takes longer but cannot peek at the future.
+- How much data do I need for a backtest? Enough to produce a meaningful number of trades across different market conditions. A handful of trades over a few months tells you very little.
+- Does beating buy and hold in a backtest mean a strategy works? No. It means the rule did better than holding on that data. The same rule can trail buy and hold on another stock or in another period.
+
+---
+
+# Daily vs weekly stock charts
+
+URL: https://backflippedstudios.com/stock-ta/guides/daily-vs-weekly-stock-charts/
+
+On a daily chart each candle is one trading session, and on a weekly chart each candle is a whole week, from Monday's open to Friday's close. Daily charts show detail and react quickly, while weekly charts hide day-to-day noise and show the longer trend. Many people look at both: the weekly chart first for context, then the daily one for detail.
+
+## What one candle covers on each chart
+
+A daily candle is built from the regular session, 9:30 a.m. to 4:00 p.m. Eastern time. It records that day's open, high, low and close.
+A weekly candle opens at the first session's open and closes at the last session's close, with the highest high and lowest low of the week in between. A normal week has five sessions and a holiday week has fewer. A monthly candle covers about 21 sessions. Over a year, a US stock prints about 252 daily candles, 52 weekly ones and 12 monthly ones, which is why a weekly chart can show a decade on a phone screen.
+
+## What each chart shows and hides
+
+The weekly chart filters. A spike on Tuesday that reverses by Thursday becomes a wick on one candle. You see the main trend with fewer distractions, and you get years of history at once.
+The daily chart keeps the events. Each morning's opening gap is visible, an earnings day stands out as its own candle, and you can find the exact session when a move started. On a weekly chart a mid-week earnings gap disappears inside the week's candle, and only the gap from Friday's close to Monday's open remains. The guide on why stocks gap at the open has more on that.
+
+## How indicators change with the time frame
+
+Indicators count candles. A 14-period RSI on a daily chart covers 14 sessions, under three weeks. On a weekly chart the same setting covers 14 weeks, more than three months. A 50-period moving average is ten weeks of trading on the daily chart and nearly a year on the weekly one.
+So one stock can look stretched on the daily chart and unremarkable on the weekly chart at the same moment. Both readings are correct for their window. If you want a weekly line that matches a familiar daily one, a 10-week average is close to the 50-day and a 40-week average is close to the 200-day.
+
+## Intraday charts, from 1 minute to 1 hour
+
+The regular session lasts six and a half hours. That is 390 one-minute candles, 78 five-minute candles or 13 thirty-minute candles a day. Intraday charts show how a session unfolded, with the opening gap ahead of the first candle and the heaviest volume near the open and the close.
+They also carry the most noise. Small candles react to single large orders and to headlines that are forgotten by the afternoon. People who trade within the day need that detail. If you look at a stock once a week, most of what an intraday chart shows will have washed out by the time you check.
+
+## How to pick a time frame for your purpose
+
+Match the candle to how often you look and how far ahead you think. For holdings you review a few times a year, weekly or monthly candles are enough. For following a stock over days and weeks, the daily chart is the usual choice. No time frame is the best one.
+A common routine is to start on the weekly chart, note the trend and the major price areas, then switch to the daily chart for recent detail. Remember that signals and backtests belong to the time frame they were made on. A rule tested on daily candles is a different test on weekly ones. A candlestick chart app for stocks with several time periods makes the comparison easy.
+
+## Common questions
+
+- Is a weekly chart more reliable than a daily chart? A weekly chart has less noise because each candle sums up five sessions, but its signals come later. Neither is more reliable about the future.
+- When does a weekly candle close? At the end of the week's last trading session, normally Friday at 4:00 p.m. Eastern. Until then the current weekly candle keeps changing.
+- How many trading days are there in a year? About 252 for US stocks, after weekends and market holidays.
+- What time frame do long-term investors look at? Weekly and monthly charts are common for long holding periods because they fit many years on one screen.
+
+---
+
+# Why stocks gap up or down at the open
+
+URL: https://backflippedstudios.com/stock-ta/guides/why-stocks-gap-at-the-open/
+
+A stock gaps when it opens at a price well above or below the previous close. It happens because news and orders keep arriving while the regular market is shut, from 4:00 p.m. to 9:30 a.m. Eastern time and over weekends. The opening price takes in everything that changed overnight in one jump, and that leaves an empty space on the chart.
+
+## What happens between the close and the open
+
+The regular session ends at 4:00 p.m. Eastern. Companies usually publish earnings after that close or before the next open, so the market cannot react during normal hours. Economic reports, analyst rating changes and events overseas arrive overnight too.
+Investors respond by placing orders that wait for the morning. At 9:30 a.m. the exchange runs an opening auction that matches the built-up buy and sell orders at a single price. If buyers heavily outnumber sellers at yesterday's closing price, the matching price has to be higher, and the stock opens there. The chart then shows a gap up. A surplus of sellers produces a gap down.
+
+## Extended-hours trading and why some charts skip it
+
+Many brokers let customers trade before the open and after the close. These pre-market and after-hours sessions have far fewer participants, but prices do move in them, especially after earnings.
+Many charts draw the regular session only. On those, the overnight move shows up as a jump between one day's last candle and the next day's first. A chart that includes extended hours shows the same move as a run of small candles on thin volume. Both are accurate pictures of the same prices. If you use a candlestick chart app for stocks, check which of the two it draws.
+
+## What counts as a gap up or a gap down
+
+A gap up is an open above the previous close, and a gap down is an open below it. A stricter definition, common in chart books, counts a gap only when the whole day's range stays clear of the previous day's range. For a gap up, that means today's low is above yesterday's high, which leaves visible empty space between the two candles on a daily chart.
+Technical analysis books also sort gaps into types such as common, breakaway, runaway and exhaustion gaps, depending on where they fall in a trend. The trouble is that the type is only clear afterwards, once you know what the price did next.
+
+## Do gaps always get filled?
+
+A gap is filled when the price later trades back through the empty range. Many small gaps fill within days, because ordinary overnight drift often reverses during the session.
+Gaps that follow major news are different. After a big earnings surprise a stock can leave a gap open for months or never return to it. The saying that gaps always fill is not a rule, and nothing on the chart tells you which kind you are looking at on the morning it happens.
+
+## What gaps do to indicators, stops and alerts
+
+Indicators handle gaps in different ways. Average true range counts the gap as part of the day's movement. A long moving average barely moves that day, and RSI can jump in a single candle.
+Orders and alerts are affected as well. A standard stop order becomes a market order once its price is reached, so if a stock gaps past the stop, the order fills near the open, which can be well beyond the stop price. A price alert behaves the same way: it fires at the open with the price already past your level. See how stock price alerts work. Smaller gaps have routine causes too. On its ex-dividend date a stock typically opens lower by about the amount of the dividend.
+
+## Common questions
+
+- Why do stocks gap after earnings? Results are usually published outside regular trading hours. If they differ from what investors expected, the first regular-session price reflects that all at once.
+- Can a stock gap during the trading day? It is rare on heavily traded stocks. Intraday gaps can appear after a trading halt or in thinly traded stocks, where there are few trades to connect one price to the next.
+- What is a weekend gap? The difference between Friday's close and Monday's open. It covers more than two days of news, so it can be larger than a normal overnight gap.
+- Is a gap up a good sign? A gap up shows that the opening price was higher than the last close. It reflects news that is already known and does not tell you where the stock goes next.
+
+---
+
+# Why stock quotes are delayed
+
+URL: https://backflippedstudios.com/stock-ta/guides/why-stock-quotes-are-delayed/
+
+Stock quotes are delayed mostly because real-time prices cost money. Exchanges charge fees to distribute live market data, while data that is at least 15 minutes old is much cheaper or free to show. Free websites and apps often use the delayed kind, and brokers generally pay for real-time quotes for their customers.
+
+## Who sells stock prices and what they charge for
+
+Every trade happens on an exchange or another trading venue, and those venues sell the stream of trades and quotes as a product. Any site or app that shows prices to the public generally needs a license for the data it displays.
+Live data is the expensive tier, and the fees can depend on how many people see it and whether they are professionals. Once the data is a set number of minutes old, commonly 15, it can be shown for far less. That is why so many free sources carry a note saying prices are delayed. The delay is a licensing choice. It has nothing to do with slow computers.
+
+## Why your broker shows real-time prices
+
+A broker needs live prices to take orders, so it pays the data fees and treats them as a cost of doing business. You usually have to be logged in to see them, and some brokers ask you to confirm that you are not a market professional first.
+Some free services show real-time prices from a single exchange instead of the combined feed from all of them. Those prices are live, but they can differ by a few cents from what your broker shows, because they reflect only the trades on that one venue.
+
+## Other reasons a price looks stale
+
+- Refresh interval: an app may fetch a new price every few seconds, every minute or only when you pull to refresh.
+- Closed market: after 4:00 p.m. Eastern the last regular-session price stays put until the next open, unless the source shows after-hours trades.
+- Thin trading: a stock that trades rarely can have a last price that is minutes old even on a live feed.
+- Saved data: with a poor connection, an app may be showing the last numbers it managed to download.
+Any of these can stack on top of a licensing delay.
+
+## How to tell whether a quote is delayed
+
+Look for a label or footnote near the price. Wording such as delayed 15 minutes, or a data disclaimer at the bottom of the screen, is the usual sign. A timestamp next to the price helps too.
+If you are still unsure, compare the number with the one in your brokerage account during market hours. As a rule of thumb, a free source that asks for no login is probably working from delayed data unless it clearly says otherwise. That includes most tools in the category of a stock chart app without an account.
+
+## When the delay matters and when it does not
+
+It matters whenever the exact current price matters. Before placing an order, check the price where you trade. A stock can move a long way in 15 minutes after news breaks.
+For reading charts it matters much less. Yesterday's daily candle is final, and so is last week's. A delay affects only the newest, unfinished candle. Indicators built on many candles, such as a 50-day moving average, come out almost the same on live and delayed data. See daily vs weekly charts for how the candles are built. Price alerts are the in-between case, because an alert on delayed data fires late, as how stock price alerts work explains.
+
+## Common questions
+
+- Are delayed quotes always exactly 15 minutes behind? No. Fifteen minutes is the common minimum, and some sources are 20 minutes or more behind. The label next to the price should say.
+- Is the closing price delayed too? Once the market has closed and the delay has passed, the closing price you see is the final one for the day.
+- Can I get real-time stock quotes for free? Often yes, through a brokerage account, which typically includes real-time quotes for customers. Some sites also show real-time prices from a single exchange.
+- Do delayed quotes change how a chart looks? Only at the right-hand edge. Completed daily and weekly candles are the same whether your feed is live or delayed.
+
+---
+
+# How stock price alerts work
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-stock-price-alerts-work/
+
+A stock price alert is a saved condition, such as AAPL above $370, that gets checked against the latest price over and over. When the condition is met, you get a notification. An alert only tells you: it does not buy or sell anything, and it can arrive late if the price data is delayed or the checks are far apart.
+
+## The three parts of an alert
+
+Every alert has a symbol, a condition and a way of reaching you. The condition is most often a price level with a direction: above a number or below it. Some tools also offer alerts on a percentage change, on volume or on an indicator reading.
+Delivery is usually a notification on your phone, and some services send email or a text message. Many price alerts fire once and are then removed, so you have to set the level again if you still care about it. Others repeat each time the level is crossed. It is worth knowing which kind you have before you rely on one.
+
+## Where the checking happens: a server or your phone
+
+With server-side alerts, the company's computers watch prices and push a notification to your phone. They keep working while your phone is asleep. They usually need an account, so the server knows where to send the message, and the company then knows which stocks you are watching.
+With on-device alerts, the app on your phone wakes up from time to time, downloads prices and compares them itself. No account is needed and your list of levels stays on the phone. The catch is timing. The phone's operating system decides how often an app may run in the background, so checks can be many minutes apart.
+
+## Why an alert can arrive late or not at all
+
+- The price feed is delayed, often by 15 minutes on free sources. See why stock quotes are delayed.
+- Checks are spaced out, so the crossing is noticed at the next check.
+- A battery saver or low power mode is holding back background activity.
+- Notifications are switched off for the app, or a focus or do-not-disturb mode is silencing them.
+- The phone has no connection.
+- The price touched your level only briefly and was back on the other side by the next check, so nothing fired.
+
+## Alerts, gaps and market hours
+
+An alert can only fire when there is a new price to compare. Suppose a stock closes at $98 and you have an alert for below $95. Earnings come out overnight and the stock opens at $91. The alert fires at the open with the price already $4 past your level. It reports that the level was crossed. It cannot promise you a chance to act at that level. The guide on why stocks gap at the open covers these jumps.
+Whether pre-market and after-hours prices can trigger an alert depends on the tool, so check before you count on it.
+
+## An alert is not an order
+
+An alert sends you a message and stops there. A limit order or a stop order placed with a broker is an instruction to trade, and it acts on its own when its price is reached.
+The two suit different moments. An alert fits when you want to look at a stock again once it reaches a certain price and decide then. An order fits when the decision is already made. They are easy to mix up. An alert left on a level will never sell anything for you. If all you need is the reminder, a stock price alert app is enough.
+
+## Step by step
+
+1. Pick the stock and the level Decide which price you want to hear about and whether you care about a move above it or below it.
+2. Create the alert In your broker's app or a stock app, enter the symbol, the price and the direction.
+3. Allow notifications Check that the app is permitted to notify you and is not blocked by a focus mode or battery saver.
+4. Test how fast it is Set a throwaway alert just beyond the current price during market hours and note how long the notification takes.
+5. Clear out old alerts Delete levels that no longer matter, so a forgotten alert does not confuse you months later.
+
+## Common questions
+
+- Do price alerts work when the app is closed? Server-based alerts do. Alerts that are checked on the phone rely on the operating system letting the app run in the background, so they can be later.
+- Are stock price alerts free? Many brokers and stock apps include basic price alerts at no charge.
+- Can I set an alert for a percentage move? Some tools offer it. A percentage alert watches the change from a reference price, usually the previous close.
+- What is the difference between a price alert and a watchlist? A watchlist is a list you check yourself. An alert watches one condition for you and notifies you when it is met.
+
+---
+
+# What most active stocks are
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-are-most-active-stocks/
+
+Most active stocks are the stocks with the heaviest trading in a session. Some lists rank by the number of shares traded and others by the dollar value of those shares, so two lists can look quite different. A place on the list means a stock is busy and says nothing about whether it is rising, falling or worth owning.
+
+## Share volume vs dollar volume
+
+Share volume counts shares. Dollar volume multiplies the shares by the price they traded at. The two rankings favor different stocks.
+A share-volume list leans towards low-priced stocks, because each dollar moves more shares. One million shares of a $2 stock is $2 million of trading. One hundred thousand shares of a $100 stock is $10 million, five times as much money on a tenth of the share count. A dollar-volume list leans towards large, high-priced companies. Before comparing two lists, check which measure each one uses. The basics of the number itself are in how to read volume on a stock chart.
+
+## Why a stock is on the list
+
+Stocks get there in two ways. Some are nearly always present. Very large, widely held companies have so many shares and so many owners that they trade heavily on an ordinary day. Where a list includes funds, the big index funds rank high for the same reason.
+Others are there for the day because something happened: an earnings report, a takeover offer, a regulatory decision, a change in an index or a burst of attention online. These names rotate. A stock that tops the list on Tuesday can be gone from it by Thursday, once the news has been absorbed.
+
+## Most active vs top gainers and losers
+
+Gainers and losers are ranked by percentage price change. Most active is ranked by volume. A stock can trade more shares than any other and finish the day unchanged, and a small stock can gain 40% on volume that would not register on an active list.
+The lists overlap on big news days, when a sharp price move and heavy trading arrive together. Reading them side by side is more useful than reading either alone. Volume next to the percentage change tells you whether a move came with broad participation or with relatively few trades.
+
+## What heavy trading means for charts and orders
+
+A heavily traded stock is usually liquid. The gap between the best buying price and the best selling price tends to be narrow, and ordinary orders fill without moving the price much. Its intraday chart is also cleaner, with a trade in every candle and few odd jumps.
+A stock that is busy only today is another matter. Compare today's volume with its own average, a ratio known as relative volume. A reading several times above normal points to an event, and the price around events moves fast in both directions.
+
+## What the list does not tell you
+
+The list is a snapshot of one session and changes every day. It is not a set of recommendations. Heavy volume comes with collapses as well as rallies, and a stock's absence from the list means nothing at all.
+The sensible use is as a starting point for seeing what the market is busy with today. From there you would look at each stock's chart and the news behind the activity. Free sources may also show the list with delayed prices. A most active stocks app puts the list on your phone with a chart one tap away.
+
+## Common questions
+
+- Is it a good idea to buy the most active stocks? The list is no guide to that. It ranks trading activity only, and heavy trading happens on bad news as well as good.
+- When does the most active list update? It changes through the trading day as volume builds and starts again each session. Free sources may show it with a delay.
+- What is average daily volume? The average number of shares a stock trades per day, measured over recent weeks or months. It is the yardstick for judging whether today's volume is unusual.
+- Do most active lists include ETFs? Some do and some list stocks only. Large index funds trade heavily, so they rank high where they are included.

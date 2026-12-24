@@ -1,0 +1,1068 @@
+# PlanMyPlate
+
+> Plan the week's dinners and get the grocery list written for you.
+
+PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839)
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate)
+
+## Features
+
+- [PlanMyPlate overview](https://backflippedstudios.com/plan-my-plate/): Pick the week's dinners once and PlanMyPlate writes the grocery list, grouped by store section. Free to download on iPhone and Android.
+- [Turn your meal plan into a grocery list](https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/): Plan the week's dinners and PlanMyPlate puts every ingredient on one grocery list, tagged with its meal. Free on iPhone and Android.
+- [A grocery list sorted the way your store is laid out](https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/): PlanMyPlate groups your grocery list by store section and learns your store's aisle order from how you check items off. Free on iPhone and Android.
+- [Import a recipe from a link into your meal plan](https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/): Paste a link from a recipe site and PlanMyPlate brings in the ingredients and steps, ready for your week and grocery list. 3 imports free.
+- [Auto-plan a week of dinners from meals you already make](https://backflippedstudios.com/plan-my-plate/auto-weekly-meal-planner/): Auto-plan fills the empty days of your week with dinners from your own meal library. Shuffle or move any pick first. Premium, with a 7-day trial.
+- [Share your meal plan and grocery list with your partner](https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/): Share the week's dinners and the grocery list with your partner in PlanMyPlate. They see the plan on their own phone. Sharing is free.
+- [Type a dish name and get the recipe written for you](https://backflippedstudios.com/plan-my-plate/ai-recipe-from-dish-name/): Type a meal's name and PlanMyPlate uses AI to write the ingredients and instructions, ready for your week and grocery list. Part of Premium.
+
+## Guides
+
+- [How to meal plan for a week](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-a-week/): A beginner's method: check the calendar, pick dinners you know, write one grocery list and shop once.
+- [How to make a grocery list from a meal plan](https://backflippedstudios.com/plan-my-plate/guides/make-grocery-list-from-meal-plan/): Five steps from a week of planned dinners to one complete shopping list, with nothing bought twice.
+- [How to organize a grocery list by aisle](https://backflippedstudios.com/plan-my-plate/guides/organize-grocery-list-by-aisle/): Group items by store section, then order the sections the way you walk your own store.
+- [How to stop asking what's for dinner every night](https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/): Answer the dinner question once a week, make the choosing smaller and put the plan where the whole house can see it.
+- [Meal planning for two](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-two/): Plan fewer cooking nights than days, let each recipe cover two meals and buy amounts two people can finish.
+- [How to meal plan for a family](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-family/): Plan from the family calendar, use dinners the table already eats and give everyone a pick.
+- [How to plan takeout nights into your meal plan](https://backflippedstudios.com/plan-my-plate/guides/how-to-plan-takeout-nights/): Pick the takeout night ahead of time, shop for fewer dinners and keep restaurant details where you can find them.
+- [How to save recipes from websites in one place](https://backflippedstudios.com/plan-my-plate/guides/how-to-save-recipes-from-websites/): Four ways to keep web recipes together, what to save with each one and how to sort them so you can find dinner.
+- [How to share a grocery list with your partner or household](https://backflippedstudios.com/plan-my-plate/guides/how-to-share-a-grocery-list/): Four ways to share a grocery list compared, plus the habits that keep everyone on one list.
+- [Dinner theme nights: ideas and how to set up a week](https://backflippedstudios.com/plan-my-plate/guides/dinner-theme-night-ideas/): Theme ideas by cuisine, dish, method and effort, with a sample week and ways to keep it from going stale.
+- [How to make a dinner rotation](https://backflippedstudios.com/plan-my-plate/guides/how-to-make-dinner-rotation/): Build a repeating list of dinners your household likes, pick a cycle length and keep one slot open for new recipes.
+- [How to meal plan for a month](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-month/): Mark the calendar, fill the open nights from your regular dinners and shop one week at a time.
+- [How to stick to meal planning](https://backflippedstudios.com/plan-my-plate/guides/how-to-stick-to-meal-planning/): Fix a planning day, keep the plan small, make each week quicker and restart without guilt after a miss.
+- [Meal planning vs meal prep: what is the difference](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-vs-meal-prep/): Planning is deciding and shopping. Prep is cooking ahead. What each involves and which to start with.
+
+## Meal planner templates
+
+- [Free printable meal planner templates](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/): 15 printable planners, grocery lists and kitchen inventories. Type in them or print them blank.
+- [Weekly dinner planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-dinner-planner/): One row per night for dinner and a side or note, on a single printable page.
+- [Weekly meal planner with breakfast, lunch and dinner](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-meal-planner-breakfast-lunch-dinner/): A seven-day grid with rows for breakfast, lunch, dinner and snacks. Prints sideways.
+- [Weekly meal planner with grocery list](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/weekly-meal-planner-with-grocery-list/): Seven dinner boxes and a 26-line grocery list side by side on one page.
+- [Two-week meal planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/two-week-meal-planner/): Fourteen dinners in two side-by-side columns, with a shopping box for each week.
+- [Monthly dinner calendar template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/monthly-dinner-calendar/): A month grid for dinners. Print it blank or have the dates filled in for any month.
+- [Grocery list by aisle template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/grocery-list-by-aisle/): 9 store sections with checkbox lines. Rename the headings to match your store.
+- [Blank grocery list with checkboxes](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/blank-grocery-list/): 84 checkbox lines in three columns. Type your list in or print it empty.
+- [Pantry inventory template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/pantry-inventory/): 6 pantry groups with columns for what you have and what to buy.
+- [Freezer inventory template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/freezer-inventory/): 26 lines for what is in the freezer, with portion boxes to cross off.
+- [Fridge clean-out list](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/fridge-clean-out-list/): A use-it-up table, a zone-by-zone checklist and grocery lines for a weekly fridge clean-out.
+- [Meal rotation chart template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/meal-rotation-chart/): Four week blocks for a repeating dinner cycle, with lines for dinners waiting to join.
+- [Theme night planner template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/theme-night-planner/): A band per day for a dinner theme and four dishes that take turns in it.
+- [Family favorites list template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/family-favorites-list/): 30 numbered lines for the dinners your household likes, each with a note.
+- [Leftovers plan template](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/leftovers-plan/): A row for each dinner that makes extra: what is left, what it becomes and when.
+- [Party and holiday meal planner](https://backflippedstudios.com/plan-my-plate/meal-planner-templates/party-meal-planner/): One page for a big meal: menu, who brings what, a four-part timeline and serving dishes.
+
+## Dinner ideas
+
+- [What should I make for dinner?](https://backflippedstudios.com/plan-my-plate/dinner-ideas/): A one-tap dinner idea picker, plus 23 lists of dishes by theme, cooking method, season and household.
+- [37 taco night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/taco-night-ideas/): Taco fillings by type, from ground beef and carnitas to fish and black beans, plus other shapes for the same fillings.
+- [39 pasta night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/pasta-night-ideas/): Pasta dinners sorted by sauce, from marinara and carbonara to baked ziti, shrimp scampi and one-pot pasta.
+- [38 soup night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/soup-night-ideas/): Dinner soups by type: chicken, vegetable and bean, beef and sausage, chowders and noodle soups.
+- [38 breakfast for dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/breakfast-for-dinner-ideas/): Breakfast dishes that work at dinner time: eggs, pancakes and waffles, hash, casseroles and build-your-own boards.
+- [38 sheet pan dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sheet-pan-dinner-ideas/): One-tray dinners sorted by main ingredient: chicken, sausage and pork, beef, fish and meatless.
+- [38 slow cooker dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/slow-cooker-dinner-ideas/): Dinners for the slow cooker by main ingredient: beef, pork, chicken, meatless pots and rice or pasta dishes.
+- [41 meatless dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/meatless-dinner-ideas/): Familiar dinners without meat or fish: pasta, beans and lentils, eggs and cheese, and vegetable mains.
+- [39 pizza night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/pizza-night-ideas/): Pizza night by topping, sauce, crust and format, from Margherita and pepperoni to calzones and make-your-own.
+- [41 stir fry night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/stir-fry-night-ideas/): Stir fries by main ingredient, plus stir-fried noodle dishes and fried rice from several cuisines.
+- [45 sandwich and wrap night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sandwich-and-wrap-night-ideas/): Dinner sandwiches by type: hot, deli, burgers and buns, wraps and pitas, with ways to serve them.
+- [43 rice bowl ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/rice-bowl-ideas/): Dinner rice bowls by topping, plus one-pot rice dishes such as jambalaya, biryani and arroz con pollo.
+- [43 leftover night ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/leftover-night-ideas/): Second-night dinners grouped by the leftover you have: chicken, beef, pork, rice, pasta, potatoes, bread or vegetables.
+- [45 dinner ideas for picky eaters](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-picky-eaters/): Familiar, plain dinners and build-your-own meals for a table with a picky eater.
+- [45 dinner ideas for two](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-two/): Dinners that work in small amounts for two people, plus a few worth cooking big for a second meal.
+- [45 dinner ideas for a family of six](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinner-ideas-for-family-of-six/): Dinners that are easy to make for six: casseroles, big pots, sheet pans, build-your-own tables and roasts.
+- [42 dinners kids can help make](https://backflippedstudios.com/plan-my-plate/dinner-ideas/dinners-kids-can-help-make/): Dinners with a real job for a child: assembling, mixing, rolling, topping and layering.
+- [45 make-ahead and freezer dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/make-ahead-freezer-dinner-ideas/): Dinners commonly cooked ahead or frozen: casseroles, soups and sauces, cooked meats, filled foods and prep kits.
+- [45 no-oven summer dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/no-oven-summer-dinner-ideas/): Summer dinners with the oven off: grilled, main salads, cold and no-cook, stovetop and slow cooker.
+- [44 cozy winter dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/cozy-winter-dinner-ideas/): Winter dinners by type: soups and stews, roasts and braises, baked dishes and stovetop comfort food.
+- [44 Sunday dinner ideas](https://backflippedstudios.com/plan-my-plate/dinner-ideas/sunday-dinner-ideas/): Sunday dinners by type: roasts, braises, family-style classics, big bakes and relaxed options.
+- [45 lunch ideas for the week](https://backflippedstudios.com/plan-my-plate/dinner-ideas/lunch-ideas-for-the-week/): Packable lunches by type: sandwiches and wraps, salads and bowls, hot lunches, snack boxes and dinner leftovers.
+- [45 side dish ideas for dinner](https://backflippedstudios.com/plan-my-plate/dinner-ideas/side-dish-ideas/): Dinner sides by type: vegetables, potatoes, rice and grains, salads and slaws, breads and beans.
+- [30 dinner theme night names](https://backflippedstudios.com/plan-my-plate/dinner-ideas/theme-night-names/): 30 named dinner themes by day, dish, method, effort and who chooses, with what each one means.
+
+## Meal planning tools
+
+- [Free meal planning tools](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/): A serving scaler, a weekly dinner randomizer and a grocery list sorter. Free, in your browser.
+- [Recipe serving scaler](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/recipe-serving-scaler/): Multiply every amount in an ingredient list by a serving factor, with fractions kept readable.
+- [Weekly dinner randomizer](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/weekly-dinner-randomizer/): Paste your own dinners and get a random week of seven. Keep, reshuffle or swap any day.
+- [Grocery list sorter](https://backflippedstudios.com/plan-my-plate/meal-planning-tools/grocery-list-sorter/): Paste a list and get it grouped by store section. A best guess from a table of grocery words.
+
+## Common questions
+
+- Is PlanMyPlate free? Yes. Planning, grocery lists and sharing are free, with room for 30 of your own meals and 3 recipe imports. Premium is an optional subscription that removes both limits and adds Auto-plan and recipe fill.
+- Do I need to create an account? No. You can plan weeks and build grocery lists as a guest. You only need to sign in, with Google or with Apple on iPhone and iPad, to share a plan with someone or to import recipes.
+- Is it available for both iPhone and Android? Yes. PlanMyPlate is on the App Store for iPhone and iPad and on Google Play for Android phones.
+- Can I put takeout nights on the plan? Yes. Mark a meal as takeout and save the restaurant's address and phone number with it. You can call or get directions from the meal's page.
+- Will the app remind me what's for dinner? If you turn reminders on. There is a dinner reminder that names tonight's meal, a weekly planning reminder on the day and time you pick, and a nudge when the coming week has no meals yet.
+- Does PlanMyPlate give nutrition or diet advice? No. It is a planning and organizing tool. It does not give medical, nutritional or dietary advice, so check ingredients yourself if you have allergies or dietary needs.
+
+---
+
+# Turn your meal plan into a grocery list
+
+URL: https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/
+
+PlanMyPlate builds your grocery list from your meal plan. Each dinner you put on the week adds its ingredients to that week's list, with quantities, and every item shows which meal it is for. The app is free to download for iPhone and Android, and grocery lists are part of the free version.
+
+## How the grocery list gets built
+
+When you add a meal to a day, its ingredients go onto the grocery list for that week. Each line carries the quantity and unit from the recipe, the store section it belongs to and the name of the meal it came from, so you can see why sour cream is on the list. When two meals call for the same ingredient in the same unit, the amounts are added together on one line.
+Every week has its own list. The Plan tab shows how many items are on it, and one tap opens it.
+
+## Keeping pantry staples off the list
+
+Most recipes list salt, pepper and oil, and you probably have them already. Mark those as pantry staples and meals stop adding them to your lists.
+You can set staples in Settings under Pantry staples, or open the menu on any list item and choose Always have at home. Matching looks past recipe wording. If olive oil is a staple, "extra virgin olive oil" stays off the list too, and "kosher salt, to taste" counts as salt.
+
+## Adding things that aren't in a recipe
+
+A weekly shop is more than dinner ingredients, so the list takes other items too.
+- Add item: type a name, a quantity and a unit.
+- Quick Add: pick from a searchable set of common groceries.
+- Bulk Import: paste or type several items separated by commas, such as "2 apples, milk, 3 lbs chicken, bread", then review them before they are added.
+- Voice Import: tap the microphone and say the items.
+These sit on the same list as the recipe ingredients and are grouped into store sections the same way.
+
+## Using the list at the store
+
+Check items off as you put them in the cart. A counter at the top shows how far along you are, and checked items move to a Completed section at the bottom. By default the screen stays on for a few minutes after your last tap, so the phone does not lock between aisles.
+You can search the list, copy it to the clipboard to paste into a message, and change how it is sorted. The sort by store layout option puts sections in the order you reach them in your own store.
+
+## Step by step
+
+1. Pick the week's dinners On the Plan tab, tap a day and choose a meal. Repeat for the days you plan to cook.
+2. Open the week's grocery list Tap the grocery list button under the week. The ingredients for every planned meal are already there.
+3. Add the extras Use Add item, Quick Add, Bulk Import or the microphone for things like milk, coffee and paper towels.
+4. Check items off as you shop Tap the checkbox on each item at the store. Checked items drop to the Completed section.
+
+## Common questions
+
+- Does the app combine ingredients that appear in more than one meal? Yes, when the ingredient name and unit match. The amounts are added onto one line instead of showing twice.
+- Can I add items that are not part of a recipe? Yes. You can type single items, pick from Quick Add, paste a comma-separated list or add items by voice.
+- Is the grocery list feature free? Yes. Planning meals and building grocery lists are in the free version. The free version holds up to 30 of your own meals, and the built-in meals do not count toward that.
+- Can someone else in my house see the list? Yes. When you <a href="../shared-meal-planner-for-couples/">share your plan</a> with a partner or family member, they see the week and its grocery list on their own phone.
+
+---
+
+# A grocery list sorted the way your store is laid out
+
+URL: https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/
+
+PlanMyPlate groups your grocery list by store section, and it can learn the order of the sections in the store where you shop. Add a store, check items off as you walk it, and after three trips the Store Layout sort lists sections in the order you reach them. It is free on iPhone and Android.
+
+## Every item gets a store section
+
+Each item on the list is filed under a section such as Fruits & Vegetables, Dairy, Meat, Bakery, Frozen Foods or Household. Ingredients from recipes arrive with a section, and items you type in are sorted into one in the background.
+If the app files something in the wrong place, change the item's category. Your correction is remembered for that item from then on. You can also type a section of your own, such as Baby or Pet, and it will be offered the next time you pick a category.
+
+## How the app learns your store's layout
+
+Open the store picker on a grocery list, add a store and give it a name you will recognize. From then on, the order in which you check items off teaches the app which sections you reach first.
+A store's layout is used once it has three trips to go on, and the picker shows the count until then. Later trips are blended in, so one unusual shop does not reorder everything. A trip only counts when the list has at least five items and you check off most of them, and clearing the list in one go at home is ignored.
+
+## Setting the section order yourself
+
+If you would like to set the order by hand, choose the By Category sort and tap Set Category Order. Drag the sections into the order you walk them, and the list follows it.
+This is useful for a store you already know well, or one you visit too rarely for the app to learn. The order you set applies to every list you sort by category.
+
+## Other ways to sort the list
+
+The sort menu at the top of the list has five options:
+- Default: the order the items were added.
+- Alphabetical: by item name.
+- By Category: grouped by store section.
+- Store Layout: sections in the order learned for the store you picked.
+- By Meal: ordered by the dinner each item is for.
+The list itself comes from your week's dinners. See how PlanMyPlate builds the grocery list from your meal plan.
+
+## Stores are shared with the people you shop with
+
+If you share plans and lists with someone, they see the stores you have added, and their trips help teach the layout too. Each trip learns only from the items that the shopper checked off, so a partner ticking something off at home does not change the order. Which store a list is being shopped at is chosen separately on each phone.
+
+## Common questions
+
+- How many trips does it take before the list sorts by my store's layout? Three. Until then the Store Layout sort uses a standard section order, and the store picker shows how many trips have been recorded.
+- Does the app know the aisle numbers in my store? No. It has no store maps or aisle numbers. It learns the order of sections, such as produce before dairy, from the order you check items off.
+- Can I set up more than one store? Yes. Add each store you shop at and choose the one you are in when you open the list. Each store learns its own layout.
+- Is sorting by store layout a paid feature? No. Grocery lists and their sort options are part of the free version.
+
+---
+
+# Import a recipe from a link into your meal plan
+
+URL: https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/
+
+PlanMyPlate imports recipes from a URL. Paste a link from a recipe site and the app brings in the ingredients and steps, then shows you the result to review before it is saved. After that you can put the meal on a day and shop for it from your grocery list. The free version on iPhone and Android includes 3 imports.
+
+## How importing a recipe from a URL works
+
+On the Meals tab, tap Add meal and choose Import Recipe from URL. Paste the link and the app reads the page, then uses AI to pick out the recipe's name, its ingredients with quantities and its steps as a numbered list.
+You see the imported recipe before anything is saved. From there you can save it to your meals, edit it first or discard it. The app keeps a link back to the original page with the recipe, so you can open the source again later.
+
+## When a site will not import
+
+Some recipe sites block automated readers. When that happens the app tells you and nothing is saved.
+For those recipes, use Paste Recipe Text from the same menu. Copy the recipe from the page, an email or a note, paste it in, and the app sorts it into ingredients and steps the same way. You can also type a meal in by hand with Create New Meal.
+
+## What you can do with an imported recipe
+
+An imported recipe sits in your Meal Catalog next to the built-in meals and the ones you typed in yourself. You can search for it, change its ingredients or steps, and add a photo.
+Put it on a day in your week and its ingredients go onto that week's grocery list, filed by store section. Importing from the day itself saves a step: the recipe is saved and planned for that day together.
+
+## What importing costs and what you need
+
+You need to be signed in to import recipes. The free version includes 3 imports, and recipes you paste as text count toward the same 3. It also holds up to 30 of your own meals. Premium is a monthly or yearly subscription that makes both unlimited, with a 7-day free trial for new subscribers.
+The first time you import, the app explains that the link or text you enter is sent to its server and on to OpenAI to produce the recipe, and asks for your permission. Your name, email and the rest of your account are not sent.
+
+## Step by step
+
+1. Copy the recipe's link Open the recipe in your browser and copy its web address.
+2. Choose Import Recipe from URL In PlanMyPlate, go to the Meals tab, tap Add meal and pick Import Recipe from URL.
+3. Paste the link Paste the address and start the import. The app reads the page and pulls out the recipe.
+4. Review and save Check the ingredients and steps, edit anything that looks off, then save it to your meals.
+
+## Common questions
+
+- Which recipe websites does it work with? You can paste a link from any recipe site. A few sites block automated readers, and when that happens the app tells you and you can paste the recipe's text instead.
+- How many recipes can I import for free? Three, whether you import from a link or paste the text. Premium removes the limit.
+- Do I need an account to import recipes? Yes. Importing needs you to be signed in, with Google or with Apple on iPhone and iPad. Planning and grocery lists work without an account.
+- Can I edit a recipe after I import it? Yes. You can edit it before saving and at any time afterwards, including the ingredients, quantities, steps and photo.
+
+---
+
+# Auto-plan a week of dinners from meals you already make
+
+URL: https://backflippedstudios.com/plan-my-plate/auto-weekly-meal-planner/
+
+Auto-plan in PlanMyPlate fills the empty days of your week with dinners from your own meal library. You get a preview first, where you can shuffle any day or move meals around, and nothing is saved until you confirm. Auto-plan is a Premium feature on iPhone and Android, and Premium has a 7-day free trial for new subscribers.
+
+## What Auto-plan does
+
+Tap Auto-plan on the Plan tab and the app suggests one dinner for each day of the week that is still empty and has not passed. Days you have already planned are left alone, so you can pin Friday's pizza night yourself and let Auto-plan handle the rest.
+In the week view it plans the week you are looking at. In the month view it offers this week and next week, whichever still have days to fill.
+
+## How it chooses the meals
+
+Auto-plan picks from the meals in your library. It does not invent recipes. The choice is random within a few rules:
+- It avoids using a meal twice in the same week.
+- Meals you planned in the last four weeks are less likely to come up.
+- Meals you added or edited are preferred over the built-in ones.
+- It tries not to put the same category, such as Mexican or Italian, on back-to-back days.
+Meals marked as takeout are never suggested.
+
+## Reviewing and changing the suggestions
+
+The suggestions open in a preview sheet, one line per day. Each line has a shuffle button that swaps in a different meal for that day. Shuffle all redraws the whole week, and you can drag a meal to move it to another day.
+When the week looks right, tap the plan button and the dinners are added. Until you do, nothing in your plan changes. Afterwards you can still swap any single day by hand, the same as a week you planned yourself.
+
+## What happens after the week is filled
+
+Dinners added by Auto-plan behave like any other planned meal. Their ingredients go onto the week's grocery list, your pantry staples are left off, and anyone you share the plan with sees the new week.
+The more of your own meals the library holds, the more the week looks like your household's cooking. You can add them by hand or import recipes from a link.
+
+## What Auto-plan costs
+
+Auto-plan is part of Premium, a monthly or yearly subscription billed through the App Store or Google Play. New subscribers get a 7-day free trial. The price for your country is shown in the app before you subscribe.
+Planning by hand stays free. You can pick dinners for every day, use the week and month views and build grocery lists without subscribing.
+
+## Common questions
+
+- Does Auto-plan use AI to make up meals? No. It picks from meals already in your library using rotation rules. If you want a recipe written for you, see <a href="../ai-recipe-from-dish-name/">recipes from a dish name</a>.
+- Will Auto-plan overwrite the dinners I already picked? No. It only fills days that are empty and have not passed, and it shows a preview before saving anything.
+- Is Auto-plan free? No. Auto-plan is a Premium feature. Premium is a monthly or yearly subscription with a 7-day free trial for new subscribers.
+- Can I change a meal that Auto-plan picked? Yes. Shuffle a single day or the whole week in the preview, or drag a meal to a different day. After saving, you can still swap any day by hand.
+
+---
+
+# Share your meal plan and grocery list with your partner
+
+URL: https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/
+
+PlanMyPlate lets you share the week's dinners and the grocery list with a partner or family member. They see what is planned on their own phone, and whoever stops at the store has the current list. Sharing is free, and the app is on both iPhone and Android, so you don't need matching phones.
+
+## How sharing works
+
+Both of you install PlanMyPlate and sign in. Then one of you opens Settings, finds Share with Contacts and picks the other person from the phone's contacts. That sends a connection request, and the other person accepts it in the app.
+Once you are connected, you see each other's plans and grocery lists. If the person you pick is not on the app yet, they see your request when they sign up with the email saved on that contact.
+
+## What the other person sees
+
+A connected person sees the week with each day's dinner and can open any meal to read its recipe, ingredients and photo. They also see the week's grocery list. Changes made on one phone show up on the other, and meals and grocery items added to a shared plan are labeled with who added them.
+You can turn on a notification for when the other person changes something, so a swapped dinner does not come as a surprise.
+
+## Who can change a shared plan
+
+Seeing a plan that someone shared with you is free. To add, swap or remove meals on a plan that belongs to the other person, one of you needs Premium. It can be either of you: if the person who shared the plan has Premium, you can edit it too.
+Plans you created yourself are always yours to edit, with or without Premium.
+
+## Shopping from the same list
+
+The grocery list for a shared week is the same list on both phones, built from the planned dinners. Whoever is at the store opens it there, and a change made on one phone shows up on the other.
+Stores you add for sorting the list by layout are shared with your connections as well, and both people's trips help the app learn the order of the sections.
+
+## Stopping sharing and your contacts
+
+You can stop sharing with someone from Settings at any time. After that, neither of you sees the other's plans and lists, and you can connect again later if you want to. Settings also shows requests you have sent that are still waiting for an answer, and you can withdraw them.
+Contacts access is only used when you pick someone to share with. The app works without it, and it does not upload your whole address book.
+
+## Common questions
+
+- Is sharing a meal plan free? Yes. Sharing your plan and grocery list is free, and so is seeing a plan shared with you. Editing someone else's plan needs Premium on one of the two accounts.
+- Does my partner need to install the app? Yes. Each person needs PlanMyPlate on their phone and has to be signed in for the connection to work.
+- Does it work if one of us has an iPhone and the other has Android? Yes. The app is on the App Store and Google Play, and plans are stored in your account, so the type of phone does not matter.
+- Can I share with more than one person? Yes. You can connect with several people, and Settings lists everyone you share with.
+
+---
+
+# Type a dish name and get the recipe written for you
+
+URL: https://backflippedstudios.com/plan-my-plate/ai-recipe-from-dish-name/
+
+PlanMyPlate can write a recipe from a meal's name. Type something like "chicken tortilla soup" and the app uses AI to fill in the ingredients with quantities and the cooking instructions, ready to put on your week and your grocery list. Recipe fill is part of Premium on iPhone and Android, with a 7-day free trial for new subscribers.
+
+## What the AI in PlanMyPlate does
+
+The app uses AI for writing recipes, in two places:
+- Generate Meal from Name: you type a dish and get a full recipe, with an ingredient list, quantities and instructions.
+- Generate Meals: you choose a category and a cuisine and get several meal ideas with their recipes.
+The AI does not choose your week's dinners. That is a separate feature, Auto-plan, which picks from meals already in your library. AI is also what reads a recipe page when you import a recipe from a link.
+
+## Filling in a meal while you add it
+
+When you create or edit a meal, type its name and use the fill buttons in the editor. You can have the app write the ingredients, the instructions or both. If you have already typed something in that part of the recipe, it asks before replacing it.
+Each ingredient comes with a quantity, a unit and a store section, which is what lets the meal feed your grocery list later. Everything stays editable, so you can change amounts or rewrite steps before you save.
+
+## Getting meal ideas by cuisine
+
+On the Meals tab, tap Add meal and choose Generate Meals. Pick a category and a cuisine, or leave either open. The cuisine list runs from Italian, Mexican and Thai to Lebanese, Ethiopian and Caribbean.
+The app asks for ideas that are different from the meals you already have. Each idea arrives with its ingredients and preparation steps, and you add the ones you like to your meals.
+
+## What gets sent, and to whom
+
+The first time you use an AI feature, the app shows a notice and asks for permission. What you enter for that feature, meaning the meal name, recipe text or link, is sent to the app's server, which passes it to OpenAI to produce the recipe. Your name, email and the rest of your account are not sent.
+If you choose Not Now, nothing is sent, and the app asks again the next time you use the feature. You need to be signed in to use the AI features.
+
+## Check the recipe before you cook
+
+A recipe written by AI is a starting point. Read through the quantities, cooking times and temperatures and adjust them to how you cook. If anyone at the table has an allergy or a dietary need, check every ingredient yourself. PlanMyPlate is a planning tool and does not give nutritional or dietary advice. If a generated recipe is not what you had in mind, edit it or delete the meal and try a more specific name.
+
+## Common questions
+
+- Is the AI recipe feature free? Recipe fill from a meal's name is part of Premium, a monthly or yearly subscription with a 7-day free trial for new subscribers. Planning and grocery lists are free.
+- Does the AI plan my whole week? No. The AI writes recipes and suggests meal ideas. Filling a week is done by Auto-plan, which chooses from the meals in your library.
+- Can I edit a recipe the AI wrote? Yes. You can change the ingredients, amounts and instructions before saving and at any time afterwards.
+- What information is sent to the AI? Only what you enter for that feature: the meal name, recipe text or link. Your name, email and the rest of your account are not sent, and the app asks permission first.
+
+---
+
+# How to meal plan for a week
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-a-week/
+
+To meal plan for a week, check your calendar, pick a dinner for each night you will cook, and write one grocery list from those dinners. Start with dinners only, and choose meals you already know how to make. The first plan is the slowest, because after it you have a list of meals to pick from.
+
+## Check your calendar before you pick meals
+
+Look at the seven days ahead before you think about food. Mark the nights someone is out, the nights you get home late and any night you already expect to eat out. The nights that are left are the ones that need a dinner. You may find there are only four or five, which is a smaller job than seven.
+Note how much time each of those nights gives you. A night with twenty minutes needs a different dinner from a slow Sunday, and matching the meal to the evening is what makes a plan hold up.
+
+## Plan dinners only at first
+
+Breakfast and lunch tend to repeat from day to day without much thought. Dinner is the meal that has to be decided fresh every evening, so it is where a plan pays off first. Planning only dinners also keeps the job short enough that you will do it again next week.
+If lunches are a problem in your house, the simplest fix sits inside the dinner plan. Cook a little extra on two nights and pack what is left for the next day.
+
+## Choose meals you already know
+
+Write down the dinners your household already eats. Ten is plenty. This is the list you plan from, and most weeks should come straight off it. Add one new recipe a week at most, on a night when you have time for it to go wrong.
+Two habits make the week easier to shop for and to cook:
+- Pick meals that share ingredients, so the second half of a bunch of cilantro or a tub of sour cream has somewhere to go.
+- Put meals built on the most perishable food, such as fresh fish or salad leaves, early in the week.
+
+## Write the grocery list from the plan
+
+Go through the dinners one at a time and write down what each needs, with amounts. Then walk to the fridge and the cupboards and cross off what you already have. Add the things that are not for dinner, such as milk, coffee and lunch food, and you have the week's list.
+This step takes the most care, because a missing ingredient on Wednesday sends you back to the store. There is a fuller walk-through in how to make a grocery list from a meal plan.
+
+## Leave room for the week to change
+
+A plan that fills every night breaks the first time something comes up. Leave one night open for leftovers, or put a takeout night on the plan on purpose.
+Treat the days as a suggestion. What the plan really gives you is a set of dinners you have the food for. If Tuesday's meal suits Thursday better, swap them. The only meals worth keeping in order are the ones that use food that will not last.
+
+## Planning a week in PlanMyPlate
+
+PlanMyPlate is an app for iPhone and Android, free to download, that follows the same steps. On the Plan tab you tap a day and pick a dinner, from the built-in meals or from ones you have added, and all seven days show on one screen. Each dinner you pick puts its ingredients on that week's list, so the app builds the grocery list from your meal plan as you go. If plans change, long-press a day and drag its dinner to another day.
+To see a finished week before you make your own, tap Show me a sample week when you first open the app.
+
+## Step by step
+
+1. Check the week's calendar Mark the nights you will not cook and note how much time the other nights give you.
+2. List dinners you already make Write down about ten meals your household eats without complaint.
+3. Give each cooking night a dinner Match quick meals to busy nights and put the most perishable food early in the week.
+4. Write the grocery list List every ingredient with its amount, then cross off what is already in your kitchen.
+5. Shop once Buy everything in one trip so each dinner is ready to cook when its night comes.
+
+## Common questions
+
+- What day of the week is best for meal planning? The day before you usually shop. Many people plan on Saturday or Sunday, but any day works if you keep it the same each week.
+- How long does it take to plan a week of meals? The first week takes longest, because you are also writing your list of regular dinners. After that you are mostly choosing from the list, and it gets quicker.
+- Is a paper meal planner enough? Yes. A sheet of paper on the fridge does the job. An app mainly saves you writing the grocery list by hand and lets other people in the house see the plan on their phones.
+
+---
+
+# How to make a grocery list from a meal plan
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/make-grocery-list-from-meal-plan/
+
+To make a grocery list from a meal plan, write down every ingredient for each planned dinner, add up the ones that repeat, and cross off what is already in your kitchen. Then add the household items that are not in any recipe. Done in that order, one list covers the whole week.
+
+## List the ingredients for every planned meal
+
+Work through the plan one meal at a time with the recipe open, even for dinners you know well. Memory is where the forgotten can of tomatoes comes from.
+For each ingredient, write the amount next to it. "Chicken" on a list does not tell you whether to buy one pound or three. It also helps to note which meal the item is for. If Thursday's dinner gets canceled, you can see at once which lines to cross off, and you will not stand in the store wondering why you wrote down sour cream.
+
+## Add up ingredients that appear in more than one meal
+
+When two dinners need onions, they belong on one line with the total. Scan the list for repeats and merge them, adding the amounts together.
+Only add amounts that use the same unit. If one recipe asks for cheese by the cup and another by the ounce, keep both notes on the same line and decide at the shelf which pack covers them. Merging is also a good moment to notice waste. A recipe that needs two tablespoons of an ingredient you will not use again may be worth swapping for another dinner.
+
+## Check your kitchen before you shop
+
+Take the list to the fridge, the freezer and the cupboards and cross off what you already have. Look inside the containers. A jar of cumin on the shelf can still be nearly empty.
+Most recipes list basics such as salt, pepper, oil and flour. You probably keep those in the house all the time, so there is no need to write them down for each meal. Keep a short standing list of your staples, skip them when you copy out ingredients, and add one to the grocery list only when it is running low.
+
+## Add what the recipes do not cover
+
+A list made only from dinner recipes leaves out half the shop. Add breakfast food, lunch things, snacks and drinks, then household goods such as dish soap and paper towels.
+The easiest way to catch these is a running note that anyone in the house adds to during the week, at the moment they finish the last of something. On planning day, copy that note onto the grocery list. Then group the whole list by section of the store, which is covered in how to organize a grocery list by aisle.
+
+## Letting an app write the list
+
+Copying ingredients by hand works, but it is slow and it is easy to miss a line. A planner app can do it for you. PlanMyPlate turns your meal plan into a grocery list: each dinner you put on a day adds its ingredients to that week's list, with the quantity, the store section and the name of the meal on every line.
+When two meals use the same ingredient in the same unit, the amounts are added onto one line. Items you mark as pantry staples stay off future lists. Extras such as milk or paper towels can be typed in, picked from Quick Add or added by voice.
+
+## Step by step
+
+1. Write out each meal's ingredients Go meal by meal with the recipe open and write each ingredient with its amount.
+2. Combine the repeats Put ingredients that appear in more than one meal on one line and add the amounts together.
+3. Cross off what you have Check the fridge, freezer and cupboards, including how much is left in each container.
+4. Add the non-recipe items Add breakfast, lunch, snacks and household goods from your running note.
+5. Group by store section Sort the finished list into sections so you walk the store once.
+
+## Common questions
+
+- Should I write the list on paper or on my phone? Either works. Paper is quick to write on. A list on your phone is harder to leave at home and can be shared with whoever is doing the shopping.
+- What if I change a dinner after I have written the list? Cross off the ingredients that were only for that meal and add the new ones. This is why it helps to note the meal next to each item.
+- How often should I shop from a weekly meal plan? One trip is the aim. Some households add a short midweek stop for things that are best bought fresh, such as bread or fish.
+
+---
+
+# How to organize a grocery list by aisle
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/organize-grocery-list-by-aisle/
+
+To organize a grocery list by aisle, group the items by store section, then put the sections in the order you walk through your store. You do not need aisle numbers. Knowing which section you reach first and which you reach last is enough to stop you doubling back.
+
+## Group the items by store section first
+
+Start by sorting the list into the sections a supermarket is divided into. These cover most shops:
+- Fruits and vegetables
+- Bakery
+- Meat and seafood
+- Dairy and eggs
+- Canned and dry goods
+- Frozen foods
+- Household and personal care
+Every item goes under one heading. When something could sit in two places, such as tortillas, file it where your own store keeps it. Grouping alone already helps in any store, because you pick up everything from a section while you are standing in it.
+
+## Put the sections in the order you walk your store
+
+Stores are laid out differently, so the order has to come from yours. On your next trip, notice the sections as you pass them from the entrance to the checkout and write the order down. One trip is enough.
+Then rewrite your section headings in that order. If you walk the outer wall first and the middle aisles after, the list should do the same. For the middle aisles, a rough order is fine. "Canned goods before cereal" does the job, and you do not need to know that one is aisle 6 and the other aisle 9.
+
+## Save cold and fragile items for the end
+
+When your route allows it, pick up frozen and chilled food last so it spends less time in the cart. If the freezers are in the middle of your store, it can be worth walking past them and coming back at the end.
+The same thinking applies to what goes on top. Heavy things such as cans, bottles and bags of potatoes go in first. Bread, eggs and soft fruit are easier to protect when they go in late, so place their sections toward the end of the list where the layout lets you.
+
+## Make a template you can reuse
+
+Once you know the order, save it. Write the section headings in store order on a sheet of paper or in a note on your phone and leave space under each. Each week you fill in the items under the right heading, and the list comes out sorted.
+If you shop at two stores, keep one template for each. When a store moves things around, change the template on that trip. Writing the list is quicker when it starts from the week's dinners. See how to make a grocery list from a meal plan.
+
+## A list that learns the order for you
+
+Some list apps do the sorting. PlanMyPlate files each item on your list under a store section. It can also give you a grocery list sorted by aisle order that it works out from your own shopping. You add a store, check items off as you walk it, and after three trips the Store Layout sort lists the sections in the order you reach them.
+If you would rather set the order yourself, choose the By Category sort and drag the sections into place. The app has no store maps or aisle numbers. It works with the order of sections, the same as the method above.
+
+## Step by step
+
+1. Sort the list into sections Put every item under a heading such as produce, dairy, frozen or household.
+2. Note your store's order On your next trip, write down the sections in the order you pass them.
+3. Reorder the headings Arrange the sections on your list to match the walk, with cold and fragile items near the end.
+4. Save it as a template Keep the ordered headings and fill them in each week.
+
+## Common questions
+
+- Is it better to sort a grocery list by category or by aisle? Do both, in that order. Grouping by category works in any store. Putting the categories in your store's order is the second step, and it is worth doing for the store you use most.
+- How do I organize a list for two different stores? Write a separate list for each store, or mark each item with the store it comes from. Each store gets its own section order.
+- Does the order matter for grocery pickup or delivery? No, because someone else walks the store. Grouping by section is still useful for checking the list for gaps before you order.
+
+---
+
+# How to stop asking what's for dinner every night
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/
+
+The way to stop asking what's for dinner is to answer it once a week, in one sitting, and then buy the food. Put the plan where everyone in the house can see it. The nightly question goes away because the answer already exists and anyone can look it up.
+
+## Why the dinner question wears you down
+
+"What's for dinner?" sounds like one question, but it holds several. You have to work out what people will eat, what is in the house, how much time there is and who is cooking. It also arrives every day at the hour when you have the least energy to answer it.
+Deciding at five o'clock limits you to whatever is in the fridge. That is how the same three fallback meals, or an unplanned takeout order, end up being the answer. The decision is easier when it is made earlier, away from the hungry hour.
+
+## Decide once a week
+
+Pick a day, sit down for a few minutes and choose the dinners for the nights you will cook. Then shop for exactly those meals. For the rest of the week the thinking is done and the food is in the house.
+You do not need to plan all seven nights. Choose dinners for the nights you know you will be home and leave one open. If this is new to you, how to meal plan for a week covers the method step by step.
+
+## Make the choosing itself smaller
+
+Even once a week, picking dinners from nothing is hard. Give yourself less to choose from.
+- Keep a written list of the dinners your household already eats, and plan from it.
+- Give some nights a theme, such as pasta on Monday, so you only pick the dish. There are more examples in dinner theme night ideas.
+- Hand out nights. Each person in the house picks one dinner a week from the list.
+The third one also changes who is being asked. When someone has chosen Wednesday's dinner, they already know what it is.
+
+## Put the plan where everyone can see it
+
+A plan that lives in one person's head still gets asked about. Write it somewhere the whole house looks: a whiteboard on the fridge, a shared note, or a planner app on everyone's phone.
+Add who is cooking next to each dinner if that changes from night to night. Then whoever gets home first can start, and "what's for dinner?" has an answer that does not depend on you being in the room.
+
+## Keep a fallback for nights the plan fails
+
+Some evenings the planned dinner will not happen. Somebody is late, or the chicken is still frozen. Decide in advance what you do then, so the question does not come back.
+Keep the ingredients for two backup dinners in the cupboard or freezer at all times. Pasta with a jar of sauce and eggs on toast are the usual kind of thing. When you use one, add it to the next grocery list. The skipped dinner moves to another night, if its ingredients will keep.
+
+## How PlanMyPlate answers the question
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android. The Plan tab opens with tonight's dinner at the top and the rest of the week under it. If you turn on the What's for Dinner? reminder, the app sends a daily heads-up that names tonight's meal, at the time you choose.
+You can share the week with the people you live with, so they can look instead of asking. For weeks when even the weekly choice is too much, Premium includes an automatic weekly meal planner that fills the empty days with dinners from your own meal library.
+
+## Common questions
+
+- What if I don't feel like the dinner that was planned? Swap it with another night. You bought the food for all of them, so the order does not matter much. Just cook the meals with the most perishable ingredients first.
+- Who should do the planning in a household? Whoever does it, the plan should be visible to everyone. Taking turns by week keeps one person from carrying the job every time.
+- Is it worth planning if I only cook three nights a week? Yes. Three decided dinners still remove three evenings of deciding, and the grocery list gets shorter and more exact.
+
+---
+
+# Meal planning for two
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-two/
+
+Meal planning for two works best when you plan fewer cooking nights than there are days. Many recipes serve four, so each one can cover two dinners, or a dinner and the next day's lunches. Three or four recipes are usually enough for a week for two people.
+
+## Decide what to do with recipes that serve four
+
+A recipe written for four gives two people a choice, and it helps to make it when you plan.
+- Eat it twice. Cook on Monday and have the second half on Tuesday or Wednesday.
+- Turn it into lunch. Pack the other two portions for the next day.
+- Halve it. Cook two portions and have nothing left over.
+Halving is simple for soups, stir-fries and pasta dishes. It gets awkward when a recipe uses one egg or one can, so those are better cooked in full and eaten twice.
+
+## Pick a few cooking nights
+
+If each recipe covers two meals, you do not need to cook every night. A week for two might look like this:
+- Sunday: cook a recipe that serves four
+- Monday: second half of Sunday's dinner
+- Tuesday: cook
+- Wednesday: second half of Tuesday's dinner
+- Thursday: cook a quick meal for two
+- Friday: takeout or out
+- Saturday: open
+That is three recipes for the week. Put the cooking on the nights when you both have time, and the reheated dinners on the nights you do not.
+
+## Buy amounts two people can finish
+
+Supermarket packs are often sized for bigger households, and food that does not get used is a common frustration when you cook for two. A few habits help:
+- Buy loose produce where you can, so you take two carrots and leave the bag.
+- Choose recipes in the same week that share an ingredient, so a bunch of herbs or a carton of cream gets used up.
+- Divide large packs of meat or bread when you get home and freeze the part you will not need this week.
+Write amounts on the grocery list. "2 chicken breasts" keeps you from buying the family pack out of habit.
+
+## Plan it together
+
+With two people, planning is quick to share. Each of you picks a dinner or two, and you agree who cooks on which night. The plan then belongs to both of you, and neither person has to guess what the other wants.
+Keep the plan and the grocery list somewhere you can both see and add to. That way either of you can stop at the store on the way home. Options for that are compared in how to share a grocery list, and the basic weekly method is in how to meal plan for a week.
+
+## Planning for two in PlanMyPlate
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android. Put a dinner on each night you cook and leave the leftover nights empty. The grocery list is then built from the meals you will really make. The app does not resize recipes, so if you halve a dinner, open that item on the list and edit its quantity.
+It also works as a shared meal planner for two people. Once you connect your accounts, each of you sees the week and its grocery list on your own phone. Sharing is free, and it does not matter if one of you has an iPhone and the other has Android.
+
+## Common questions
+
+- What if the two of us like different food? Take turns choosing, or pick meals with a shared base where each person adds their own toppings, such as tacos, rice bowls or baked potatoes.
+- How do we plan when we get home at different times? Choose meals that reheat well for those nights, such as soups, stews and pasta bakes, so the second person can eat when they get in.
+- Is it worth meal planning for just two people? Yes. A plan tells you how much to buy, and that is the hard part of shopping for a small household.
+
+---
+
+# How to meal plan for a family
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-family/
+
+To meal plan for a family, start from the family calendar, build the week from dinners most of the table already eats, and write one grocery list for all of it. Give each person a small say in the plan, and post it where the whole house can see it.
+
+## Start with the family calendar
+
+A family's week decides its dinners more than any recipe does. Before you choose meals, write down what is happening each evening: practices, lessons, late shifts, a parent traveling. Next to each night, note how long there is between getting home and needing to eat.
+Now match the effort to the evening. Nights with half an hour get something quick or something made ahead, such as a slow cooker meal started in the morning. Save recipes that need attention for the nights when someone is home early.
+
+## Build a list of dinners the family eats
+
+Write down every dinner that gets eaten without a fight. Ask the family to add to it. The list is often longer than you expect. It is your menu, and planning becomes choosing from it.
+Put a new recipe on the plan once a week at most, and pair it with a side everyone knows. If the new dish goes well, add it to the list. If it does not, you have lost one dinner and learned something.
+
+## Give everyone a night to choose
+
+Let each person pick one dinner a week from the family list. A child who chose Wednesday's dinner has a reason to look forward to it, and you have one less meal to decide.
+Set the rules once so the choosing stays quick. Picks come from the list, the same dinner cannot be picked two weeks running, and the cook can move a pick to a night that suits it. Older children can take the next step and help cook the dinner they chose.
+
+## Cook once for more than one meal
+
+Family schedules rarely leave time to cook from scratch every night, so plan meals that stretch.
+- Double a recipe that freezes well, such as chili or a pasta sauce, and freeze half for a busy night later in the month.
+- Cook a base that works twice. Shredded chicken can be tacos one night and go into soup the next.
+- Put a leftovers night on the plan, so the containers in the fridge get eaten before the next shop.
+Write these on the plan like any other dinner, including the leftovers night.
+
+## Post the plan and share the shopping
+
+Put the week where everyone walks past it. When the plan is on the fridge or on each person's phone, children can check it themselves, which is half of how to stop being asked what's for dinner.
+Do the same with the grocery list. If both adults can see and add to one list, whoever passes the store can do the shop, and nobody has to phone home to ask what is needed. The ways to set that up are in how to share a grocery list.
+
+## Family planning in PlanMyPlate
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android. You tap a day and pick a dinner, and the week's grocery list is written from the meals. The app comes with built-in meals, and you can add your family's own and give each a category, including one called Family Favorite, then filter by it when you plan.
+It is also a meal planner the family can share. A partner or family member you connect with sees the week and its grocery list on their own phone. An optional daily reminder tells you what tonight's dinner is.
+
+## Step by step
+
+1. Write out the week's evenings Note each night's activities and how much time there is to cook.
+2. Choose from the family list Pick dinners the family already eats, matched to the time each night allows.
+3. Collect everyone's pick Each person chooses one dinner from the list for the week.
+4. Write one grocery list List the ingredients for every dinner, then add breakfasts, lunches and snacks.
+5. Post the plan Put it where the whole family can see it.
+
+## Common questions
+
+- Does the whole family need to eat the same dinner? It is simpler when they do. Meals served in parts, such as tacos or rice bowls, let each person leave out what they dislike without a second dinner being cooked.
+- How far ahead should a family plan meals? A week is the usual unit, because it matches one grocery trip and one look at the calendar. Once weekly plans feel easy, some families plan a month at a time.
+- What do I do when the week's schedule changes? Swap nights. Move the quick dinner to the night that just got busy and push the slower one to a free evening.
+
+---
+
+# How to plan takeout nights into your meal plan
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-plan-takeout-nights/
+
+Put takeout on the meal plan the same way you put a cooked dinner on it: choose the night in advance and write it down. A planned takeout night goes on the evening that needs it most and adds nothing to the grocery list. It also stops takeout from replacing a dinner you already bought food for.
+
+## Why takeout belongs on the plan
+
+Unplanned takeout usually happens on a night when a cooked dinner was on the plan. The food for that dinner is already in the fridge, and if it is not cooked in the next day or two it may go to waste. You end up paying for two dinners and eating one.
+When takeout has its own night, you shop for one dinner fewer. Nothing is left waiting in the fridge, and ordering in is simply what the plan says for that evening. It counts as meal planning as much as any recipe does.
+
+## Pick the night that needs it most
+
+Look at the week's calendar and find the evening with the least time or energy. That might be Friday, or it might be the night with a late practice or a long commute.
+You can do this in two ways. A fixed night, such as pizza every Friday, becomes a routine nobody has to think about. A floating night moves each week to wherever the calendar is worst. Fixed is simpler. Floating suits weeks that never look the same. In both cases, write it on the plan next to the other dinners.
+
+## Agree on how many nights
+
+Decide as a household how many takeout nights a week you want. There is no right number. What matters is that the grocery shop matches it. If the plan says two takeout nights and you shop for seven dinners, two of those dinners will not get cooked.
+Count restaurant meals and dinners at someone else's house the same way. Any night you will not cook goes on the plan as a night that needs no groceries. This is one of the basics in how to meal plan for a week.
+
+## Keep the restaurant details handy
+
+A takeout night can still turn into half an hour of scrolling and debating. Cut that down by keeping a short list of the places you order from, with what you need to place an order:
+- The restaurant's name and phone number
+- Its address, if you collect the food
+- Your usual order, or the dishes each person likes
+Three or four places are enough to rotate through. If you choose the place when you write the plan, there is nothing left to decide when the night arrives.
+
+## What to do when plans swap
+
+Some weeks you will want takeout on a night you planned to cook. Treat it as a swap. Tonight becomes the takeout night, and the dinner you skipped moves to the evening takeout was planned for.
+Before you swap, check the ingredients. A dinner built on fresh fish or salad should be cooked soon, so move it to tomorrow. A dinner made from frozen or cupboard food can wait until later in the week. If the swap leaves you with one dinner too many, carry it into next week's plan and buy less.
+
+## Takeout nights in PlanMyPlate
+
+In PlanMyPlate, a takeout night is a meal like any other. When you create the meal, tick Takeout/Restaurant Meal. It then needs no ingredients and adds nothing to the week's grocery list. Find restaurant looks the place up and fills in its address and phone number, or you can type them. The meal's page then has Call and Directions buttons.
+Put the takeout meal on its night and plan the rest of the week around it. With Premium you can auto-plan the remaining dinners. Auto-plan leaves the days you have filled alone and never suggests a takeout meal.
+
+## Common questions
+
+- How many takeout nights a week is normal? It varies from one household to the next. Pick a number you all agree on and plan groceries for the other nights.
+- Should takeout always be on the same night? A fixed night is easier to remember and plan around. If your schedule changes every week, choose the night when you write each week's plan.
+- Does a frozen pizza night count as takeout? For planning, no. A frozen pizza has to be bought, so it goes on the plan as a quick cooked dinner and on the grocery list.
+
+---
+
+# How to save recipes from websites in one place
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-save-recipes-from-websites/
+
+The most reliable way to save recipes from websites is to copy each one into a single place you control, with its ingredients, its steps and a link back to the page. Bookmarks on their own tend to let you down, because pages move or disappear and a folder of links cannot be searched by ingredient.
+
+## Why bookmarks and screenshots fall short
+
+A bookmark saves the address of a recipe. The recipe itself stays on someone else's site. If the page is rewritten or taken down, what you saved changes or stops working. Bookmarks also pile up across browsers and devices, and their titles rarely say what is in the dish.
+Screenshots do keep the content, but they land in your photo roll between everything else, often split across several images. Open browser tabs are the weakest of all, since one restart can close them. All three leave your recipes in different places, and that is the problem to fix.
+
+## Four ways to keep recipes in one place
+
+- Print them into a binder. Nothing to charge and easy to cook from. It cannot be searched, and it is not with you at the store.
+- Copy them into a notes app or documents. Free and searchable. You do the copying and tidying by hand.
+- Keep a spreadsheet of links. Quick to build, with columns for category and notes. It still depends on the original pages staying up.
+- Use a recipe or meal planning app that imports from a link. The app pulls out the ingredients and steps for you. Check what it costs and how many imports are included.
+Any of these works, as long as it is the only place you save recipes.
+
+## What to save with each recipe
+
+Whichever method you pick, save the same things every time:
+- The name of the dish
+- The ingredients with their amounts
+- The steps
+- A link to the original page
+- Your own notes, such as what you changed and who liked it
+The link matters even when you have copied the full recipe. It credits the person who wrote it, and it lets you go back for a video or for comments from other cooks. Your notes record what you changed, so the dish comes out the same way next time.
+
+## Sort recipes so you can find one on a weeknight
+
+Sort by the way you choose dinner. If you start from what is in the fridge, group by main ingredient. If you start from how much time you have, group by effort, with labels such as quick or slow cooker. Cuisine works well if your household thinks in terms of "Italian tonight".
+Keep recipes you have cooked and liked apart from recipes you want to try. The first group is what you plan most weeks from. The second is where you look when you want something new. Go through the to-try pile now and then and delete what no longer appeals.
+
+## Put saved recipes on the week's plan
+
+Saving recipes is only useful if they get cooked. When you plan the week, pick most dinners from your tried group and one from the to-try group. If it goes well, move it across.
+Over time the tried group becomes a list of regular dinners you can cycle through, which is the idea behind a dinner rotation. If you have not planned a week before, start with how to meal plan for a week.
+
+## Importing recipes into PlanMyPlate
+
+PlanMyPlate is a dinner planner for iPhone and Android that can import a recipe from a URL. You paste the link and the app reads the page, pulls out the name, ingredients and steps, and shows you the result to check before it is saved. It keeps a link back to the original page.
+Some sites block automated readers. For those you can paste the recipe's text and the app sorts it the same way. Saved recipes can be searched and filtered by category, and putting one on a day adds its ingredients to that week's grocery list. Importing needs you to be signed in.
+
+## Common questions
+
+- How do I save a recipe from a cookbook or a handwritten card? Type it into the same place as your web recipes, so everything is searchable together. A photo of the page is a useful backup, but type out at least the name and the ingredient list.
+- What if a recipe site will not let me copy the text? Type the ingredient list and a short version of the steps by hand, and keep the link. You only need enough to shop for the dish and cook it.
+- How many recipes should I keep? Keep the ones you have cooked and would cook again, plus a short to-try list. A smaller collection is quicker to choose from.
+
+---
+
+# How to share a grocery list with your partner or household
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-share-a-grocery-list/
+
+You can share a grocery list on paper in the kitchen, in a shared note, in a group message, or in a list app that each person opens on their own phone. What matters is that there is one list, everyone can add to it, and the person at the store sees the latest version.
+
+## Four ways to share a grocery list
+
+- Paper on the fridge. Anyone can add to it with no setup. It stays at home unless the shopper takes it or photographs it, and nobody can add to it once it has left.
+- A shared note. Many notes apps let two people edit the same note. It is free and updates on both phones, though some notes apps work best when both people use the same kind of phone.
+- A group message. Easy to start. Items get buried between other messages and there is nothing to check off.
+- A shared list app. Both phones show the same list, and items can be checked off as they go in the cart. Each person needs to install it.
+
+## Habits that make any shared list work
+
+The tool matters less than how you use it. These habits apply to all four:
+- Keep one list. A second list in someone's head or pocket is how things get missed.
+- Add an item when you notice it is low. Do not wait for shopping day.
+- Be specific. "2 cans chopped tomatoes" is better than "tomatoes".
+- Mark items as bought while you shop, so nobody buys them again.
+- Say who is shopping and when, so two people do not both stop at the store.
+
+## Start the list from the week's dinners
+
+A shared list that people only add to as things run out will cover milk and toothpaste. It will not cover Thursday's curry, because nobody has run out of those ingredients yet. They were never in the house.
+The fix is to decide the week's dinners first and put their ingredients on the list before anyone shops. If one person plans the meals, the other can still do the shop, because the list holds everything the plan needs. The steps are in how to make a grocery list from a meal plan.
+
+## Divide the shopping fairly
+
+A shared list makes it possible to share the errand too. Common arrangements:
+- Take turns by week.
+- One person plans the meals and the other shops.
+- Split by store, if you use more than one.
+- Whoever passes a store that day picks up what is on the list.
+The last one only works when the list is on the shopper's phone and up to date. If you plan for two, the same ideas are covered from the cooking side in meal planning for two.
+
+## Sharing a list in PlanMyPlate
+
+PlanMyPlate is a dinner planner for iPhone and Android where the grocery list comes from the week's meals, so the shared list already holds the dinner ingredients. To share, both people install the app and sign in. One of you opens Settings, chooses Share with Contacts and picks the other person, who accepts the request in the app.
+After that it works as a shared meal plan and grocery list. You both see the week's dinners and the same list on your own phones, and items show who added them. Sharing is free, and one of you can be on iPhone and the other on Android.
+
+## Common questions
+
+- Can an iPhone and an Android phone share a grocery list? Yes, if the app or service you pick runs on both. Check this before you settle on a tool, because some built-in apps are tied to one kind of phone.
+- Do both people need the same app? For a shared note or a list app, yes. Each person opens the same list in the same app, signed in to their own account.
+- Is a shared list worth it if only one of us shops? Yes. The other person can add things as they run out, so the shopper does not have to ask around before leaving.
+- Can we share a list with more than two people? Most shared notes and list apps allow several people. Agree on the same habits, especially marking items as bought.
+
+---
+
+# Dinner theme nights: ideas and how to set up a week
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/dinner-theme-night-ideas/
+
+Dinner theme nights give each day of the week a category, such as pasta on Monday or soup on Thursday. You then choose a dish within the theme, which is far easier than choosing from everything. Three or four themed nights are enough to make planning a week quicker.
+
+## How theme nights make planning easier
+
+The hard part of planning dinners is the blank page. A theme removes it. "Which pasta this Monday?" is a much smaller question than "what should we eat?".
+A theme fixes the kind of dinner and leaves the dish open. Pasta night can be baked ziti one week and pesto with green beans the next, so the week has a pattern and the food still changes. Themes also make shopping more regular. If Tuesday is always tacos, tortillas go on the list every week without anyone having to remember them.
+
+## Theme ideas to choose from
+
+- By cuisine: Mexican, Italian, Asian, Mediterranean, Indian
+- By dish: pasta, soup, pizza, tacos, rice bowls, burgers, salad, breakfast for dinner
+- By cooking method: slow cooker, sheet pan, grill, one-pot
+- By effort: leftovers night, takeout night, 20-minute night, new recipe night
+- By who chooses: kids' pick, cook's pick
+Pick themes your household already eats. A theme works when you can name four or five dishes for it without looking anything up.
+
+## Build a week of themes
+
+Match each theme to the kind of evening it falls on. Low-effort themes go on the busiest days, and new recipes go where there is time. One example:
+- Monday: pasta
+- Tuesday: tacos
+- Wednesday: slow cooker
+- Thursday: soup and bread
+- Friday: pizza or takeout
+- Saturday: new recipe
+- Sunday: leftovers
+You do not have to theme all seven days. Start with three nights and leave the rest open. Planned takeout fits well as a theme of its own, as described in how to plan takeout nights.
+
+## Keep theme nights from going stale
+
+Themes get dull when one dish takes over the slot. Collect several dishes for each theme and work through them, so a given dinner comes back about once a month.
+Change a theme when the household is tired of it. Soup night can give way to salad night when the weather warms up. You can also keep one night free of any theme for whatever people feel like. If you want the dishes themselves on a schedule, a theme list can grow into a dinner rotation.
+
+## Theme nights in PlanMyPlate
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android. Meals in it carry a category, such as Italian, Mexican or Soup, and you choose the category for meals you add yourself. When you tap a day to pick its dinner, you can filter the meal list by category, so on taco night you only see the Mexican meals.
+If a theme is short on dishes, Generate Meals on the Meals tab gives you AI meal ideas by category and cuisine, each with ingredients and steps, and you keep the ones you like. That needs you to be signed in. You can also add your own meals by hand or import them from a recipe link.
+
+## Common questions
+
+- Are theme nights the same as a meal rotation? No. A theme fixes the type of dinner and leaves the dish open, while a rotation fixes the dishes themselves and repeats them in a cycle. Many households use both.
+- Do I have to use the same themes every week? No. Keeping them the same makes planning quickest, but you can change a theme whenever it stops being useful.
+- What is a good theme for the busiest night of the week? Slow cooker, leftovers or takeout. Each of them needs little or no cooking at dinner time.
+- Do theme nights work with picky eaters? They can help, because the type of dinner is predictable. Themes built from parts, such as tacos or rice bowls, let each person choose what goes on their plate.
+
+---
+
+# How to make a dinner rotation
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-make-dinner-rotation/
+
+A dinner rotation is a fixed list of dinners your household likes, cooked in a repeating cycle. To make one, write down 10 to 15 dinners everyone eats, spread them over two to four weeks, and start again when you reach the end. Planning a week then means taking the next set from the list.
+
+## What a dinner rotation is
+
+Many households already cook from the same short set of dinners. They just decide them one evening at a time. A rotation writes those dinners down and puts them in an order, so the deciding is done once for the whole cycle.
+Each meal comes back every two to four weeks, depending on how long the cycle is. That gap is long enough that a dinner does not feel repeated and short enough that favorites show up often. The grocery shopping becomes predictable too, because each week of the cycle needs roughly the same food every time it comes round.
+
+## List the dinners you already make
+
+Start with what you cook now. Look back through recent weeks using photos, old shopping lists or the order history from a grocery pickup, and ask everyone in the house to name their favorites.
+Keep only the dinners that most of the table eats without complaint. Next to each one, note two things: the main ingredient, and how much work it is. Those notes are what you will use to arrange the cycle. If the list is short, that is fine. Eight dinners are enough to start a rotation.
+
+## Choose the length of the cycle
+
+- One week. The same dinner on the same day every week. The simplest to run, and the first to feel repetitive.
+- Two weeks. Each dinner comes back twice a month. With five cooking nights a week, this takes ten dinners.
+- Four weeks. Each dinner comes back once a month. With five cooking nights a week, this takes twenty, and that is more to set up and maintain.
+Two weeks is a good place to start. Count only the nights you cook. Takeout and leftover nights hold their place in the week without using up a dinner from the list.
+
+## Arrange the meals across the weeks
+
+Use your notes to spread things out. Avoid the same main ingredient on back-to-back nights, so chicken is not Monday, Tuesday and Wednesday. Put the quick dinners on the days that are usually busy and the slower ones on the days with time.
+Within each week, group dinners that share fresh ingredients. If two meals use half a head of cabbage each, they belong in the same week. Once the cycle is set, write a grocery list for each of its weeks and keep it. The next time that week comes round, most of the list is already written.
+
+## Keep the rotation fresh
+
+A rotation should change slowly. Leave one night a week open for a new recipe. If the household likes it, it takes the place of the dinner people are least excited about. Recipes you have saved to try are a good source, and how to save recipes from websites covers keeping them in one place.
+Look over the whole list a few times a year and swap dinners in and out with the seasons. If you would rather fix the type of dinner than the exact dish, dinner theme nights are a looser version of the same idea.
+
+## Rotating your own meals in PlanMyPlate
+
+In PlanMyPlate, your meal library is the rotation list. When you pick a dinner for a day, each meal shows how many times you have planned it, and you can sort the list by Most Picked or search it by name.
+With Premium, Auto-plan does the rotating. It is an automatic weekly meal planner that uses your own meals. It fills the empty days of the week from your library and avoids using a meal twice in one week. Meals you planned in the last four weeks are less likely to come up. You see a preview first and can shuffle any day before saving.
+
+## Step by step
+
+1. Write down your regular dinners List the meals your household already eats, with the main ingredient and effort for each.
+2. Pick a cycle length Two weeks suits most lists of around ten dinners.
+3. Spread the dinners across the weeks Vary the main ingredient from night to night and match effort to the day.
+4. Save a grocery list for each week Reuse it every time that week of the cycle comes round.
+5. Leave one slot for something new Swap a new favorite in when it earns a place.
+
+## Common questions
+
+- Can I use a rotation if my schedule changes every week? Yes. Treat each week of the cycle as a set of dinners with no fixed days, and assign them to nights once you have seen the calendar.
+- Should takeout and leftovers be part of the rotation? Give them a place in the week if they are part of how you really eat. Then the number of dinners in the cycle matches the nights you cook.
+- Do I buy the same groceries every cycle? Mostly. The dinner ingredients repeat, so you can reuse each week's list and add that week's extras.
+
+---
+
+# How to meal plan for a month
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-month/
+
+To meal plan for a month, mark the fixed events on a calendar, fill the remaining nights from a list of dinners you already make, and still shop one week at a time. A month plan is four weekly plans made in one sitting, with room left to move things around.
+
+## When a month plan makes sense
+
+Planning a month works when two things are true. Your schedule is fairly predictable a few weeks out, and you have a list of at least ten or so dinners your household eats. With both, one longer sitting replaces four short ones.
+If you have never planned meals before, start with a single week. You will learn how many nights you really cook and which dinners get skipped, and a month plan needs to know both. The weekly method is in how to meal plan for a week.
+
+## Mark the calendar first
+
+Use a calendar that shows the whole month. Before any food goes on it, write in everything that affects dinner: birthdays, guests, late meetings, trips, nights out. Then add the nights you do not intend to cook, such as a weekly takeout night and a leftovers night.
+Count the nights that are still empty. That number is how many dinners you need. In a 30-day month with four takeout nights and four leftovers nights, it is 22.
+
+## Fill the nights from your regular dinners
+
+Decide how often a dinner can repeat. Twice a month suits most favorites, so 22 open nights need 11 dinners, each used twice. If your list is longer, repeat less.
+Place the dinners with some care:
+- Put the second appearance of a meal about two weeks after the first.
+- Vary the main ingredient from night to night.
+- Match quick meals to the busy evenings you marked.
+Giving weekdays a theme speeds this up, because each column of the calendar then needs only one kind of dish. See dinner theme nights for ideas.
+
+## Shop weekly from a monthly plan
+
+Planning a month ahead does not mean buying a month of food. Fresh produce, meat and bread are still best bought for the week you will eat them. Write a grocery list for one week of the plan at a time, just before you shop for it.
+The month view does help with the food that keeps. You can see that rice or canned tomatoes come up many times and buy them in one go, if you have the storage. Before each weekly shop, look at the week ahead and adjust it to what has changed since you made the plan.
+
+## Expect to move things
+
+No month goes as written. Someone gets sick, a friend invites you over, a dinner turns out to be too much for a Tuesday. Treat the first week as firm and the later weeks as a draft.
+When a dinner is skipped, move it to an open night or into next week, and take it off the following week's shopping if you already have the ingredients. At the end of the month, keep the plan. With a few changes it can be next month's, and after a couple of rounds you have a repeating cycle.
+
+## Planning a month in PlanMyPlate
+
+PlanMyPlate has a week view and a month view on its Plan tab. The month view shows a calendar with the dinner written on each planned day. Tap a day in a coming week to choose its dinner, and long-press a planned day to drag its dinner to another day.
+Each week keeps its own grocery list. The app builds each week's grocery list from the planned dinners, so planning ahead does not pile a month of ingredients onto one list. With Premium, Auto-plan can fill the empty days of this week and next week from your meal library.
+
+## Step by step
+
+1. Write in the fixed events Mark everything in the month that affects dinner, plus takeout and leftovers nights.
+2. Count the open nights The empty days are the number of dinners you need.
+3. Fill them from your list Repeat favorites about twice, two weeks apart, and vary the main ingredient.
+4. Shop one week at a time Write each week's grocery list just before that week's shop.
+
+## Common questions
+
+- How long does it take to plan a month of meals? Longer than a week the first time, because you need your list of regular dinners. After that, most of the work is adjusting last month's plan.
+- Can I reuse the same month plan? Yes. Many people keep the plan and change a few dinners each time. That turns it into a four-week rotation.
+- What if my schedule is hard to predict? Plan two weeks at a time, or plan a month of dinners without fixing which day each one falls on. Assign days at the start of each week.
+
+---
+
+# How to stick to meal planning
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-stick-to-meal-planning/
+
+Meal planning sticks when it happens on the same day each week, takes little effort and survives a bad week. Tie it to something you already do, such as the day before your grocery shop. Keep the plan small, and when you miss a week, start again the next one.
+
+## Why meal plans get abandoned
+
+Most plans fail for ordinary reasons. Knowing them helps you avoid them.
+- The plan was too ambitious, with seven dinners and several new recipes.
+- It ignored the calendar, so the long recipe landed on the late night.
+- Planning had no set time and kept getting pushed back until the week had already started.
+- One missed week felt like failing, so the next week was skipped too.
+All of these come from how the plan is set up, and each has a simple fix.
+
+## Give planning a fixed day and time
+
+Planning is easier to keep up when it has a fixed slot. Choose the day before you usually shop and attach planning to something that already happens then, such as Saturday morning coffee or Sunday after lunch. Doing it at the same point each week means you do not have to remember to start.
+Set a reminder on your phone or calendar for that time. Keep the session short. Sit down, check the week's calendar, pick the dinners and write the list. If it regularly runs long, the plan is too big.
+
+## Plan less than you think you need
+
+A small plan that gets followed is more use than a full one that gets dropped. Plan four dinners and leave the other nights open for leftovers, eating out or something from the freezer. Choose meals you have cooked before. A new recipe is welcome once a week, on a night with time.
+There is nothing wrong with repeating. If last week's plan worked, use it again with one or two changes. The plan has done its job when dinner is decided and the food is in the house.
+
+## Make planning quicker each week
+
+Planning gets easier when you stop starting from nothing. Three things help, and you can add them one at a time:
+- A written list of the dinners your household eats, so you pick from it.
+- Themes for some nights, so only the dish is left to choose. See dinner theme nights.
+- A repeating cycle of dinners, so whole weeks are already decided. See how to make a dinner rotation.
+Keep your old plans as well. A stack of past weeks gives you plenty of plans to reuse.
+
+## What to do after a week you skipped
+
+You will miss a week. Travel, illness and plain tiredness all get in the way. The habit survives if the next week still happens.
+Restart with a smaller plan than usual. Three dinners is enough to get going again. Then ask what got in the way. If the planning day stopped working, move it. If the plan was too big, cut it. Some people like to count the weeks they have planned in a row, with a tick on the calendar for each one. If a count motivates you, keep one. If a broken count would put you off, leave it out.
+
+## Reminders and streaks in PlanMyPlate
+
+PlanMyPlate has optional reminders in Settings. The Weekly Planning Reminder goes off on the day and time you pick. The Unplanned Week Nudge tells you when the week has no meals yet. The app also counts a planning streak, the number of weeks in a row in which you added a meal to a plan. It shows next to the Week and Month switch on the Plan tab. Tap it to see your current streak, your longest and your total weeks planned.
+For weeks when you are out of ideas, Premium's Auto-plan fills the week from your own meals, and you can change any pick before saving.
+
+## Common questions
+
+- Is it OK to repeat the same meal plan every week? Yes. A plan you repeat is still a plan. Change a dinner when people get tired of it.
+- What if I planned the week but did not cook what I planned? Move the unused dinners into next week and plan fewer new ones. It also tells you something about how many nights you really cook.
+- Do I need an app to keep a meal planning habit? No. Paper works. An app helps with reminders and with turning the plan into a grocery list, which is the slowest step to do by hand.
+- What if the rest of my household does not follow the plan? Ask each person to choose one dinner a week and put the plan where they can see it. A plan is easier to go along with when part of it is yours.
+
+---
+
+# Meal planning vs meal prep: what is the difference
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/meal-planning-vs-meal-prep/
+
+Meal planning is deciding what you will eat and buying the food for it. Meal prep is cooking or preparing some of that food ahead of time. Planning comes first and works on its own, while prep is an optional second step that needs a plan to work from.
+
+## What meal planning is
+
+Meal planning means choosing your meals for a set period, usually a week, before the period starts. What you end up with is a list of dinners by day and a grocery list that covers them.
+It is desk work. You do it sitting down with a calendar and a list of meals, and nothing gets cooked. On each night of the week you still cook dinner from scratch. The difference is that the choice is already made and the ingredients are already in the kitchen. A full method is in how to meal plan for a week.
+
+## What meal prep is
+
+Meal prep means doing kitchen work ahead of time so that later meals are faster. It comes in a few forms:
+- Full meals. Cooking complete dishes and portioning them into containers to reheat.
+- Batch cooking. Making a large amount of one base, such as rice or shredded chicken, to use in several dinners.
+- Ingredient prep. Washing and chopping vegetables or mixing a marinade, so weeknight cooking starts halfway done.
+Prep takes a block of kitchen time, often on a weekend, along with containers and fridge space. In exchange you spend less time cooking on the nights themselves.
+
+## How the two fit together
+
+Prep depends on planning. You cannot know how much rice to cook on Sunday until you know which dinners will use it. A plan tells you what to buy and, if you prep, what to prepare.
+Planning does not depend on prep. Plenty of households plan the week, shop once and then cook each dinner fresh on its night. That is a complete system. The weekly plan removes the nightly deciding and the extra trips to the store, and for many households that is enough.
+
+## Which one to start with
+
+Start with planning. It takes one short sitting a week and needs no equipment. Run it for a few weeks and see what is still hard.
+If the remaining problem is that weeknights are too short to cook, add a little prep. Begin small. Chop the onions for two dinners at once, or cook a double batch of something on Sunday. If your weeknights are fine once dinner is decided, you may never need prep at all. Staying with planning takes its own habits, covered in how to stick to meal planning.
+
+## Where PlanMyPlate fits
+
+PlanMyPlate is a meal planning app for iPhone and Android. It handles the planning side. You pick a dinner for each day, the week shows on one screen, and each meal keeps its recipe so you can cook from it on the night. The app also makes the grocery list from your meal plan, grouped by store section.
+It does not schedule prep sessions or scale recipes for batch cooking. If you prep, use the week's plan and its grocery list to decide what to make ahead. PlanMyPlate does not give nutrition or diet advice.
+
+## Common questions
+
+- Do I need to meal prep if I meal plan? No. You can plan the week, shop once and cook each dinner on its night. Prep is only worth adding if cooking time on weeknights is the problem.
+- Is batch cooking the same as meal prep? It is one kind of meal prep. Batch cooking means making a large amount of one thing to use across several meals.
+- Does meal planning mean eating the same thing every day? No. A plan can hold a different dinner every night. Eating the same meal for several days is a choice some people make when they prep full meals in bulk.
+- How far ahead do people usually plan meals? A week is the most common, because it matches one grocery trip. Some people plan two weeks or a month once weekly planning feels easy.

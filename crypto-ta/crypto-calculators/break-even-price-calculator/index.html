@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Break-Even Calculator: Sell Price After Fees</title>
+<meta name="description" content="Find the sell price at which a crypto trade breaks even once the buy fee and sell fee are paid. Formula, worked example and a table by fee level.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Crypto-TA">
+<meta property="og:title" content="Crypto Break-Even Calculator: Sell Price After Fees">
+<meta property="og:description" content="Find the sell price at which a crypto trade breaks even once the buy fee and sell fee are paid. Formula, worked example and a table by fee level.">
+<meta property="og:url" content="https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/">
+<meta property="og:image" content="https://backflippedstudios.com/crypto-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/", "url": "https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/", "name": "Crypto break-even price calculator, with fees", "description": "Find the sell price at which a crypto trade breaks even once the buy fee and sell fee are paid. Formula, worked example and a table by fee level.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/crypto-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Crypto-TA", "item": "https://backflippedstudios.com/crypto-ta/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://backflippedstudios.com/crypto-ta/crypto-calculators/"}, {"@type": "ListItem", "position": 3, "name": "Crypto break-even price calculator, with fees", "item": "https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate a break-even price in crypto?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the buy price by 1 plus the buy fee, then divide by 1 minus the sell fee, using the fees as decimals. With no fees the break-even price is simply the buy price."}}, {"@type": "Question", "name": "Does the amount I bought change the break-even price?", "acceptedAnswer": {"@type": "Answer", "text": "Not when fees are a percentage of the trade. The number of coins cancels out. It does matter for fixed fees, which weigh more on small trades."}}, {"@type": "Question", "name": "How do I find the break-even price after several buys?", "acceptedAnswer": {"@type": "Answer", "text": "Work out your average cost per coin first, then use that as the buy price here."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Break-even price calculator", "description": "The sell price at which a trade covers its buy fee and sell fee and ends at exactly zero.", "url": "https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>.x-f{flex:1 1 150px;min-width:0}.x-f input,.x-f select{width:100%}.x-out td{text-align:right;font-weight:700;color:var(--ink)}.x-out th{font-weight:600}.x-out .x-big td,.x-out .x-big th{font-size:1.12rem;color:var(--ink)}.x-msg{margin:0;color:var(--muted);font-size:0.92rem;min-height:1.4em}.x-hint{font-weight:400;color:var(--muted);font-size:0.88rem}.x-buys{display:grid;gap:12px}.x-buys .x-f{flex:1 1 120px}.x-n{flex:1 1 100%;font-weight:700;color:var(--muted);font-size:0.9rem}.tool [hidden]{display:none !important}@media (min-width:640px){.x-n{flex:0 0 4em;padding-bottom:11px}}</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Crypto-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Crypto-TA</a> <span aria-hidden="true">/</span> <a href="../">Calculators</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Calculators</p>
+    <h1>Crypto break-even price calculator, with fees</h1>
+    <p class="lede">The break-even price is the sell price at which a trade makes neither a profit nor a loss after fees. It is the buy price times (1 + buy fee), divided by (1 − sell fee). With a 0.5% fee on each side, the price has to rise by a little over 1% before a sale covers its costs.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody"><h2>Find the break-even price</h2><div class="tool"><div class="row"><label class="x-f"><span>Buy price ($)</span><input id="x-buy" type="text" inputmode="decimal" autocomplete="off" value="2000"></label><label class="x-f"><span>Buy fee (%)</span><input id="x-fb" type="text" inputmode="decimal" autocomplete="off" value="0.5"></label><label class="x-f"><span>Sell fee (%)</span><input id="x-fs" type="text" inputmode="decimal" autocomplete="off" value="0.5"></label></div><div class="x-out" aria-live="polite"><table class="data"><tbody><tr class="x-big"><th scope="row">Break-even sell price</th><td id="x-o-be">$2,020.10</td></tr><tr><th scope="row">Rise needed from the buy price</th><td id="x-o-rise">+1.01%</td></tr></tbody></table><p class="x-msg" id="x-msg"></p></div></div><h2>The formula</h2><ul><li><strong>Break-even price</strong> = buy price × (1 + buy fee) / (1 − sell fee)</li><li><strong>Rise needed</strong> = (break-even price − buy price) / buy price × 100</li></ul><p>It comes from setting profit to zero. Selling N coins at price S brings in S × N × (1 − sell fee). Buying them cost B × N × (1 + buy fee). The two are equal when S = B × (1 + buy fee) / (1 − sell fee). The number of coins cancels out, so the break-even price is the same for any trade size when fees are percentages.</p><h2>Worked example</h2><p>You buy at $2,000 with a 0.5% fee on the buy and a 0.5% fee on the sell.</p><ul><li>Break-even price = 2,000 × 1.005 / 0.995 = $2,020.10</li><li>Rise needed = (2,020.1 − 2,000) / 2,000 × 100 = 1.01%</li></ul><p>The rise needed is slightly more than the two fees added together, because the sell fee is charged on the higher sale amount.</p><div class="scroll"><table class="data"><caption>Break-even rise when the buy fee and sell fee are equal</caption><thead><tr><th scope="col">Fee on each side</th><th scope="col">Rise needed to break even</th></tr></thead><tbody><tr><td>0.05%</td><td>0.1%</td></tr><tr><td>0.1%</td><td>0.2%</td></tr><tr><td>0.25%</td><td>0.5%</td></tr><tr><td>0.5%</td><td>1.01%</td></tr><tr><td>1%</td><td>2.02%</td></tr><tr><td>1.5%</td><td>3.05%</td></tr><tr><td>2%</td><td>4.08%</td></tr></tbody></table></div><h2>What the result leaves out</h2><p>Fixed fees, such as a flat charge per trade or a network fee for moving coins, do not scale with trade size and are not included. Add them by hand: divide the fixed amount by the number of coins and add the result to the break-even price.</p><p>A fee hidden in the quoted price, the <a href="../../crypto-terms/spread/">spread</a>, raises the real buy price. Use the price you actually paid. Tax is not considered.</p><p>The calculator does arithmetic on the numbers you type. It has no live prices and it is not financial or tax advice.</p><h2>Related pages</h2><ul class="chips"><li><a href="../crypto-profit-calculator/">Profit and loss calculator</a></li><li><a href="../crypto-average-cost-calculator/">Average cost calculator</a></li><li><a href="../../crypto-terms/spread/">Spread</a></li><li><a href="../../crypto-terms/slippage/">Slippage</a></li><li><a href="../../guides/what-is-backtesting-crypto/">What is backtesting</a></li><li><a href="../">All calculators</a></li></ul></article>
+  <aside class="side late"><div class="sidebox"><p><strong>Crypto-TA</strong></p><p>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dcrypto-calculators-break-even-price-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no in-app purchases and no account.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do you calculate a break-even price in crypto?</h3><p>Multiply the buy price by 1 plus the buy fee, then divide by 1 minus the sell fee, using the fees as decimals. With no fees the break-even price is simply the buy price.</p></div><div class="qa"><h3>Does the amount I bought change the break-even price?</h3><p>Not when fees are a percentage of the trade. The number of coins cancels out. It does matter for fixed fees, which weigh more on small trades.</p></div><div class="qa"><h3>How do I find the break-even price after several buys?</h3><p>Work out your average cost per coin first, then use that as the buy price here.</p></div></div></section>
+<section class="wrap noprint"><h2>More calculators</h2><div class="rels"><a class="rel" href="../../crypto-calculators/crypto-profit-calculator/"><strong>Profit and loss calculator</strong><span>Profit or loss on a trade from buy price, sell price, amount and the fee on each side.</span></a><a class="rel" href="../../crypto-calculators/crypto-average-cost-calculator/"><strong>Average cost (DCA) calculator</strong><span>Average cost per coin from several buys at different prices, as used in dollar cost averaging.</span></a><a class="rel" href="../../crypto-calculators/percentage-change-calculator/"><strong>Percentage change calculator</strong><span>Percentage change between two prices, and the gain needed to recover from a given loss.</span></a><a class="rel" href="../../crypto-calculators/satoshi-to-bitcoin-converter/"><strong>Satoshi to bitcoin converter</strong><span>Convert between satoshis and bitcoin in either direction. 1 BTC is 100,000,000 satoshis.</span></a><a class="rel" href="../../crypto-calculators/fibonacci-retracement-calculator/"><strong>Fibonacci retracement calculator</strong><span>Retracement levels at 23.6%, 38.2%, 50%, 61.8% and 78.6% between a swing high and a swing low.</span></a><a class="rel" href="../../crypto-calculators/crypto-price-target-calculator/"><strong>Value at a price target</strong><span>What a holding would be worth at a price you choose, with the gain and the multiple of your cost.</span></a><a class="rel" href="../"><strong>Calculators</strong><span>Calculators for profit and loss, average cost, break-even, market cap, satoshis and chart levels.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Crypto-TA</h2><p>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dcrypto-calculators-break-even-price-calculator-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no in-app purchases and no account.</p></div>
+  </div>
+</section>
+</main>
+<script>
+function parseNum(s){
+  s=String(s==null?'':s).replace(/[\s,$%]/g,'').toLowerCase();
+  var m=/^(-?(?:\d+\.?\d*|\.\d+))([kmbt]?)$/.exec(s);
+  if(!m)return NaN;
+  return parseFloat(m[1])*{'':1,k:1e3,m:1e6,b:1e9,t:1e12}[m[2]];
+}
+function groupInt(s){return s.replace(/\B(?=(\d{3})+(?!\d))/g,',');}
+function trimZeros(s){return s.indexOf('.')<0?s:s.replace(/0+$/,'').replace(/\.$/,'');}
+function fmtFixed(x,d){
+  var s=Math.abs(x).toFixed(d),p=s.split('.');
+  return ((x<0&&Number(s)!==0)?'-':'')+groupInt(p[0])+(p.length>1?'.'+p[1]:'');
+}
+function fmtNum(x,d){if(!isFinite(x))return 'n/a';return trimZeros(fmtFixed(x,d==null?8:d));}
+function fmtMoney(x){
+  if(!isFinite(x))return 'n/a';
+  var a=Math.abs(x),body;
+  if(a>=1||a===0){body=fmtFixed(a,2);}
+  else{body=trimZeros(fmtFixed(a,8));var dot=body.indexOf('.');if(dot<0)body+='.00';else if(body.length-dot-1<2)body+='0';}
+  return ((x<0&&Number(body.replace(/,/g,''))!==0)?'-':'')+'$'+body;
+}
+function fmtPct(x,signed){
+  if(!isFinite(x))return 'n/a';
+  var s=fmtNum(x,2);
+  if(signed&&x>0&&s!=='0')s='+'+s;
+  return s+'%';
+}
+function fmtShort(x){
+  if(!isFinite(x))return 'n/a';
+  var a=Math.abs(x),u=[[1e12,'T'],[1e9,'B'],[1e6,'M'],[1e3,'K']];
+  for(var i=0;i<u.length;i++){if(a>=u[i][0])return (x<0?'-':'')+'$'+trimZeros(fmtFixed(a/u[i][0],2))+u[i][1];}
+  return fmtMoney(x);
+}
+function coinsForSpend(spent,buy,feeBuyPct){return spent/(buy*(1+feeBuyPct/100));}
+function profitLoss(buy,sell,qty,feeBuyPct,feeSellPct){
+  var cost=buy*qty,buyFee=cost*feeBuyPct/100,proceeds=sell*qty,sellFee=proceeds*feeSellPct/100;
+  var totalCost=cost+buyFee,net=proceeds-sellFee,profit=net-totalCost;
+  return {cost:cost,buyFee:buyFee,totalCost:totalCost,proceeds:proceeds,sellFee:sellFee,net:net,
+          fees:buyFee+sellFee,profit:profit,roi:profit/totalCost*100};
+}
+function averageCost(buys){
+  var qty=0,cost=0,n=0;
+  for(var i=0;i<buys.length;i++){qty+=buys[i].qty;cost+=buys[i].price*buys[i].qty;n++;}
+  return {count:n,qty:qty,cost:cost,avg:cost/qty};
+}
+function pctChange(from,to){return (to-from)/from*100;}
+function gainToRecover(lossPct){return lossPct/(100-lossPct)*100;}
+function breakEven(buy,feeBuyPct,feeSellPct){return buy*(1+feeBuyPct/100)/(1-feeSellPct/100);}
+function btcToSats(str){
+  var s=String(str).replace(/[\s,]/g,'');
+  if(!/^(\d+\.?\d*|\.\d+)$/.test(s))return null;
+  var p=s.split('.'),whole=p[0]||'0',frac=p[1]||'';
+  if(frac.length>8){if(/[1-9]/.test(frac.slice(8)))return null;frac=frac.slice(0,8);}
+  while(frac.length<8)frac+='0';
+  return (whole+frac).replace(/^0+(?=\d)/,'');
+}
+function satsToBtc(str){
+  var s=String(str).replace(/[\s,]/g,'');
+  if(!/^\d+$/.test(s))return null;
+  s=s.replace(/^0+(?=\d)/,'');
+  while(s.length<9)s='0'+s;
+  var frac=s.slice(-8).replace(/0+$/,'');
+  return s.slice(0,s.length-8)+(frac?'.'+frac:'');
+}
+function overSupply(sats){return sats.length>16||(sats.length===16&&sats>'2100000000000000');}
+var FIB_RATIOS=[0,0.236,0.382,0.5,0.618,0.786,1];
+function fibLevels(high,low,up){
+  return FIB_RATIOS.map(function(r){return {ratio:r,price:up?high-(high-low)*r:low+(high-low)*r};});
+}
+function positionValue(qty,buy,target){
+  var cost=qty*buy,value=qty*target;
+  return {cost:cost,value:value,gain:value-cost,pct:(target-buy)/buy*100,multiple:target/buy};
+}
+function marketCap(price,supply){return price*supply;}
+function priceAtCap(cap,supply){return cap/supply;}
+function pivotLevels(h,l,c,o){
+  var p=(h+l+c)/3,r=h-l;
+  var out={classic:{R3:h+2*(p-l),R2:p+r,R1:2*p-l,P:p,S1:2*p-h,S2:p-r,S3:l-2*(h-p)},
+           fib:{R3:p+r,R2:p+0.618*r,R1:p+0.382*r,P:p,S1:p-0.382*r,S2:p-0.618*r,S3:p-r},demark:null};
+  if(isFinite(o)){var x=c<o?h+2*l+c:c>o?2*h+l+c:h+l+2*c;out.demark={R1:x/2-l,P:x/4,S1:x/2-h};}
+  return out;
+}
+
+function $(id){return document.getElementById(id);}
+function val(id){return parseNum($(id).value);}
+function valOr0(id){return $(id).value.replace(/\s/g,'')===''?0:parseNum($(id).value);}
+function put(id,t){$(id).textContent=t;}
+function watch(ids,fn){ids.forEach(function(id){$(id).addEventListener('input',fn);$(id).addEventListener('change',fn);});fn();}
+
+(function(){
+  function run(){
+    var buy=val('x-buy'),fb=valOr0('x-fb'),fs=valOr0('x-fs');
+    if(!(buy>0)||!(fb>=0)||!(fb<100)||!(fs>=0)||!(fs<100)){put('x-o-be','n/a');put('x-o-rise','n/a');put('x-msg','Enter a buy price above zero. Fees are percentages from 0 up to 100.');return;}
+    var be=breakEven(buy,fb,fs);
+    put('x-o-be',fmtMoney(be));put('x-o-rise',fmtPct(pctChange(buy,be),true));put('x-msg','');
+  }
+  watch(['x-buy','x-fb','x-fs'],run);
+})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Crypto-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../crypto-chart-rsi-macd/">Indicators</a></li><li><a href="../../backtest-crypto-strategy-app/">Backtests</a></li><li><a href="../../crypto-price-alert-no-account/">Price alerts</a></li><li><a href="../../crypto-market-cap-list-app/">Markets list</a></li><li><a href="../../crypto-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../crypto-pivot-points-app/">Pivot points</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../indicators/">Indicator reference</a></li><li><a href="../../crypto-calculators/">Calculators</a></li><li><a href="../../crypto-terms/">Crypto terms</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/crypto-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/crypto-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/crypto-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/stock-ta/">Stock-TA</a><span>Stock charts with 57 technical indicators, strategy backtests and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

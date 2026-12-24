@@ -2,3 +2,11 @@ User-agent: *
 Allow: /
 
 Sitemap: https://backflippedstudios.com/sitemap.xml
+Sitemap: https://backflippedstudios.com/talk-about-the-day/sitemap.xml
+Sitemap: https://backflippedstudios.com/plan-my-plate/sitemap.xml
+Sitemap: https://backflippedstudios.com/mantel/sitemap.xml
+Sitemap: https://backflippedstudios.com/color-by-numbers/sitemap.xml
+Sitemap: https://backflippedstudios.com/crypto-ta/sitemap.xml
+Sitemap: https://backflippedstudios.com/stock-ta/sitemap.xml
+Sitemap: https://backflippedstudios.com/timer-reminder/sitemap.xml
+Sitemap: https://backflippedstudios.com/piano-pals/sitemap.xml

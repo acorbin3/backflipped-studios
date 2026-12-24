@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double bottom pattern: definition, drawing and limits</title>
+<meta name="description" content="A double bottom is two lows at about the same price with a peak between them, completed by a close above that peak. See it drawn from plotted points.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Stock-TA">
+<meta property="og:title" content="Double bottom pattern: definition, drawing and limits">
+<meta property="og:description" content="A double bottom is two lows at about the same price with a peak between them, completed by a close above that peak. See it drawn from plotted points.">
+<meta property="og:url" content="https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/">
+<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/", "url": "https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/", "name": "Double bottom chart pattern", "description": "A double bottom is two lows at about the same price with a peak between them, completed by a close above that peak. See it drawn from plotted points.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stock-TA", "item": "https://backflippedstudios.com/stock-ta/"}, {"@type": "ListItem", "position": 2, "name": "Chart patterns", "item": "https://backflippedstudios.com/stock-ta/chart-patterns/"}, {"@type": "ListItem", "position": 3, "name": "Double bottom chart pattern", "item": "https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a double bottom look like?", "acceptedAnswer": {"@type": "Answer", "text": "Like the letter W: a low, a bounce, a second low near the first and a rise past the middle peak."}}, {"@type": "Question", "name": "Does the second low have to match the first exactly?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only needs to be close. Sources give different tolerances, commonly a few percent."}}, {"@type": "Question", "name": "When is a double bottom complete?", "acceptedAnswer": {"@type": "Answer", "text": "When the price closes above the high between the two lows. Before that, chart readers treat it as unconfirmed."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Double bottom", "description": "Two lows at about the same price with a peak between: a W shape. Read as a floor that held twice.", "inDefinedTermSet": "https://backflippedstudios.com/stock-ta/chart-patterns/"}</script>
+<style>
+.x-fig{margin:0;display:grid;gap:8px}
+.x-cs,.x-cp{width:100%;height:auto;display:block}
+.x-bg{fill:var(--surface);stroke:var(--line)}
+.x-band{fill:var(--tint)}
+.x-grid{stroke:var(--line);stroke-width:1}
+.x-ax{fill:var(--muted);font:500 12px var(--body)}
+.x-lab{fill:var(--ink);font:700 12.5px var(--body)}
+.x-up{fill:var(--surface);stroke:#3ddc97;stroke-width:2}
+.x-dn{fill:#ff6b6b;stroke:#ff6b6b;stroke-width:2}
+.x-wu{stroke:#3ddc97;stroke-width:2}
+.x-wd{stroke:#ff6b6b;stroke-width:2}
+.x-in .x-up{fill:var(--tint)}
+.x-lead{opacity:.62}
+.x-key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.x-key svg{width:.8em;height:1.3em;display:inline-block}
+.x-keys{display:grid;gap:4px}
+@media(max-width:480px){.x-idx{font-size:.84rem}.x-idx td,.x-idx th{padding:8px 6px}}
+.x-price{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.x-dot{fill:var(--ink)}
+.x-pl{stroke:var(--link);stroke-width:2;stroke-dasharray:6 4;fill:none}
+.x-pt{fill:var(--link);font:700 12px var(--body)}
+.x-facts li{font-size:.96rem}
+.x-formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);overflow-x:auto;line-height:1.7}
+.x-formula span{display:block;padding-left:1.6em;text-indent:-1.6em}
+.x-idx td:first-child a{font-weight:700}
+.x-hint{color:var(--muted);font-size:.9rem;margin:0}
+.x-fig figcaption{margin-top:0}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Stock-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock-TA</a> <span aria-hidden="true">/</span> <a href="../">Chart patterns</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Chart patterns</p>
+    <h1>Double bottom chart pattern</h1>
+    <p class="lede">A double bottom is two lows at roughly the same price after a decline, separated by a peak. It looks like the letter W. Chart readers treat a close above the peak between the lows as the pattern completing, and read it as sellers failing twice at the same level. It has no guaranteed outcome.</p>
+    
+  </div>
+  <div class="article">
+    <article class="prose xbody"><h2>What a double bottom looks like</h2><figure class="x-fig"><svg viewBox="0 0 400 236" role="img" aria-label="Double bottom pattern drawn as a price line. Two lows near 46 with a peak at 53.50 between them. At the right, the price is above the peak." class="x-cp"><rect class="x-bg" x="0" y="0" width="400" height="236" rx="10"/><line class="x-grid" x1="46" x2="392" y1="197.9" y2="197.9"/><text class="x-ax" x="40" y="201.9" text-anchor="end">$45</text><line class="x-grid" x1="46" x2="392" y1="160.0" y2="160.0"/><text class="x-ax" x="40" y="164.0" text-anchor="end">$50</text><line class="x-grid" x1="46" x2="392" y1="122.0" y2="122.0"/><text class="x-ax" x="40" y="126.0" text-anchor="end">$55</text><line class="x-grid" x1="46" x2="392" y1="84.0" y2="84.0"/><text class="x-ax" x="40" y="88.0" text-anchor="end">$60</text><line class="x-grid" x1="46" x2="392" y1="46.1" y2="46.1"/><text class="x-ax" x="40" y="50.1" text-anchor="end">$65</text><line class="x-pl" x1="129.0" y1="190.3" x2="288.2" y2="190.3"/><line class="x-pl" x1="177.5" y1="133.4" x2="381.6" y2="133.4"/><polyline class="x-price" points="46.0,53.7 77.1,106.8 94.4,87.8 149.8,190.3 208.6,133.4 267.4,186.5 357.4,87.8"/><circle class="x-dot" cx="46.0" cy="53.7" r="3.2"/><circle class="x-dot" cx="149.8" cy="190.3" r="3.2"/><text class="x-lab" x="149.8" y="209.3" text-anchor="middle">Low 1</text><circle class="x-dot" cx="208.6" cy="133.4" r="3.2"/><text class="x-lab" x="208.6" y="124.4" text-anchor="middle">Peak</text><circle class="x-dot" cx="267.4" cy="186.5" r="3.2"/><text class="x-lab" x="267.4" y="205.5" text-anchor="middle">Low 2</text><circle class="x-dot" cx="357.4" cy="87.8" r="3.2"/><text class="x-pt" x="381.6" y="150.4" text-anchor="end">Resistance</text><text class="x-lab" x="392" y="19" text-anchor="end">Double bottom</text></svg><figcaption>Two lows near 46 with a peak at 53.50 between them. At the right, the price is above the peak.</figcaption></figure><p class="x-hint">The solid line is the price. The dashed blue lines are the pattern&#x27;s lines: support and resistance.</p><h2>Double bottom: the parts and the rules</h2><ul><li>There is a decline into the first low.</li><li>The price bounces to a peak, then falls back to a second low at about the same level as the first.</li><li>The second low can be slightly higher or slightly lower than the first. Sources differ on how much difference is allowed.</li><li>The pattern is complete when the price closes above the peak between the lows.</li></ul><h3>The points in this drawing</h3><p>The price line is plotted from these values, and the rules are checked against them.</p><div class="scroll"><table class="data x-num"><thead><tr><th scope="col">Point</th><th scope="col">Price</th></tr></thead><tbody><tr><th scope="row">Start of the prior decline</th><td>64.00</td></tr><tr><th scope="row">Low 1: First low</th><td>46.00</td></tr><tr><th scope="row">Peak: High between the lows</th><td>53.50</td></tr><tr><th scope="row">Low 2: Second low</th><td>46.50</td></tr><tr><th scope="row">After the close above the peak</th><td>59.50</td></tr></tbody></table></div><ul class="x-facts"><li>The price falls from 64.00 to the first low at 46.00.</li><li>The lows are 46.00 and 46.50, about 1 percent apart.</li><li>The peak between them is 53.50, which is 16.3 percent above the first low.</li><li>The last point (59.50) is above the middle peak, which is the event that completes the pattern.</li></ul><h2>What chart readers take the double bottom to mean</h2><p>The second low is the test. The stock comes back to the price where the last decline stopped, and it stops there again. Chart readers take that as buyers defending a level, which is the idea of support. The close above the middle peak then adds a higher high. A second low that holds a little above the first is sometimes read as a slightly firmer version, since sellers could not even match their earlier low.</p><h3>How its size is measured</h3><p>The height here is the middle peak minus the first low: 53.50 minus 46.00, or 7.50. The usual convention projects that distance above the peak level. The projection is a way of describing how big the pattern is. Nothing obliges the price to travel that far.</p><h2>Double bottom and its look-alikes</h2><ul><li><a href="../triple-bottom/">Triple bottom</a>: a third test of the same level.</li><li><a href="../inverse-head-and-shoulders/">Inverse head and shoulders</a>: three lows, with the middle one clearly lowest.</li><li><a href="../double-top/">Double top</a>: the mirror image after an advance.</li><li><a href="../../candlestick-patterns/tweezer-bottom/">Tweezer bottom</a>: the two-candle version of matching lows.</li></ul><h2>Where the double bottom misleads</h2><p>In a falling stock, a low that holds once more is common and often temporary. The W is only complete after the price has already risen from the second low to above the middle peak, in this drawing from 46.50 to past 53.50, so the confirmed pattern arrives late. A second low that undercuts the first by a little is accepted by some readers and treated as a failed pattern by others. No pattern has a guaranteed outcome.</p><p>Trend, support and resistance are covered in <a href="../../guides/how-to-read-a-stock-chart/">how to read a stock chart</a>.</p></article>
+  <aside class="side late"><div class="sidebox"><p><strong>Chart patterns in Stock-TA</strong></p><p>Stock-TA draws candlestick charts for US stocks, funds and indexes in nine time periods, from 1 minute to 1 month. It has no drawing tools and does not detect patterns, so the lines are ones you picture yourself.</p><p><a href="../../stock-candlestick-chart-app/">A candlestick chart app for US stocks</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dchart-patterns-double-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>What does a double bottom look like?</h3><p>Like the letter W: a low, a bounce, a second low near the first and a rise past the middle peak.</p></div><div class="qa"><h3>Does the second low have to match the first exactly?</h3><p>No. It only needs to be close. Sources give different tolerances, commonly a few percent.</p></div><div class="qa"><h3>When is a double bottom complete?</h3><p>When the price closes above the high between the two lows. Before that, chart readers treat it as unconfirmed.</p></div></div></section>
+<section class="wrap noprint"><h2>More chart patterns</h2><div class="rels"><a class="rel" href="../../chart-patterns/triple-bottom/"><strong>Triple bottom</strong><span>Three lows at about the same price. Read as support that held three times before resistance gave way.</span></a><a class="rel" href="../../chart-patterns/inverse-head-and-shoulders/"><strong>Inverse head and shoulders</strong><span>Three lows with the middle one deepest, and a neckline over the peaks. Read as a decline running out.</span></a><a class="rel" href="../../chart-patterns/double-top/"><strong>Double top</strong><span>Two peaks at about the same price with a trough between: an M shape. Read as a ceiling that held twice.</span></a><a class="rel" href="../../chart-patterns/triple-top/"><strong>Triple top</strong><span>Three peaks at about the same price. Read as resistance that held three times before support gave way.</span></a><a class="rel" href="../../chart-patterns/ascending-triangle/"><strong>Ascending triangle</strong><span>A flat line across the highs and a rising line under the lows. Read as buyers pressing against a fixed ceiling.</span></a><a class="rel" href="../../chart-patterns/descending-triangle/"><strong>Descending triangle</strong><span>A flat line under the lows and a falling line across the highs. Read as sellers pressing on a fixed floor.</span></a><a class="rel" href="../"><strong>Chart patterns</strong><span>Fourteen classic chart patterns drawn from plotted points, with their rules and limits.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Stock-TA</h2><p>Stock charts with 57 technical indicators, strategy backtests and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dchart-patterns-double-bottom-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Stock-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../stock-chart-technical-indicators/">Technical indicators</a></li><li><a href="../../backtest-trading-strategy-stocks/">Strategy backtests</a></li><li><a href="../../stock-price-alert-app/">Price alerts</a></li><li><a href="../../most-active-stocks-app/">Market overview</a></li><li><a href="../../stock-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../stock-app-no-account/">No account needed</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../candlestick-patterns/">Candlestick patterns</a></li><li><a href="../../chart-patterns/">Chart patterns</a></li><li><a href="../../stock-calculators/">Stock calculators</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/stock-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/stock-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/stock-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

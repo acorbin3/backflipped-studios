@@ -1,0 +1,1135 @@
+# Crypto-TA
+
+> Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.
+
+Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no in-app purchases and no account. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169)
+- [Google Play](https://play.google.com/store/apps/details?id=com.backflippedstudios.cryptota)
+
+## Features
+
+- [Crypto-TA overview](https://backflippedstudios.com/crypto-ta/): Candlestick charts for about 250 coins with 50+ indicators, one-tap backtests on past prices and price alerts. On iPhone and Android, no account.
+- [A crypto chart with RSI, MACD and 50+ other indicators](https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/): Add RSI, MACD, Bollinger Bands and 50+ other indicators to a live crypto candlestick chart on iPhone or Android. No account and no ads.
+- [Backtest a crypto strategy on your phone, with no code](https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/): Run six preset strategies, such as a MACD cross or RSI 30/70, against past candles for a coin and compare each with buy and hold. No code needed.
+- [Crypto price alerts with no account and no sign-up](https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/): Set a price alert for Bitcoin or any of the top 250 coins and get a notification when it crosses your price. No sign-up and no ads.
+- [A crypto market cap list for your phone: the top 250 coins](https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/): See the top 250 coins by market cap with price, 24-hour change and a 7-day trend line. Star favorites to keep them on top. No account, no ads.
+- [A crypto candlestick chart app with 13 time periods](https://backflippedstudios.com/crypto-ta/crypto-candlestick-chart-app/): Live candlestick charts for about 250 coins in 13 time periods, from 1 minute to 1 week. Pan, zoom and read exact values. No ads, no account.
+- [Pivot points on a crypto chart: support and resistance levels](https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/): Draw classic, DeMark and Fibonacci pivot levels on a crypto candlestick chart. Daily or weekly levels are calculated for you. No account, no ads.
+
+## Guides
+
+- [How to read a crypto candlestick chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-candlestick-chart/): What a candle's body, wicks and color tell you, and what changes on a market that never closes.
+- [How to read RSI on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-rsi-crypto/): What the RSI number measures, what 70, 30 and 50 mean, and why it can stay extreme for a long time.
+- [MACD explained for crypto charts](https://backflippedstudios.com/crypto-ta/guides/macd-explained-for-crypto/): The MACD line, signal line and histogram, what each cross means, and why the values can't be compared between coins.
+- [Bollinger Bands explained for crypto charts](https://backflippedstudios.com/crypto-ta/guides/bollinger-bands-explained-crypto/): How the bands are calculated, what a touch and a squeeze mean, and how %B and Band Width fit in.
+- [SMA vs EMA on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/sma-vs-ema-crypto/): How the two averages are calculated, why the EMA turns sooner, and what common periods cover on a 24/7 market.
+- [Which time frame to look at on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/best-time-frame-crypto-charts/): How to match the chart period to your question, why to check a second one, and when crypto candles close.
+- [What backtesting is, and what it cannot tell you](https://backflippedstudios.com/crypto-ta/guides/what-is-backtesting-crypto/): How a trading rule is replayed on past prices, what the result numbers mean, and why a good result proves little.
+- [Moving average crossovers: what they are and how they are tested](https://backflippedstudios.com/crypto-ta/guides/moving-average-crossover-explained/): What a crossover, a golden cross and a death cross are, why they lag, and the steps a backtest follows.
+- [How to calculate pivot points for a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-calculate-crypto-pivot-points/): The classic pivot formulas, a worked Bitcoin example, and how to pick a daily close on a 24/7 market.
+- [How crypto price alerts work and why they can be late](https://backflippedstudios.com/crypto-ta/guides/why-crypto-price-alerts-are-late/): The two ways alerts are built, the reasons one arrives late or never, and settings that help.
+- [What market cap rank means in crypto](https://backflippedstudios.com/crypto-ta/guides/what-market-cap-rank-means/): How market cap and rank are worked out, what the supply figures mean, and what the ranking leaves out.
+- [Why crypto prices differ between exchanges and apps](https://backflippedstudios.com/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/): Why every exchange has its own price, what keeps them close, and what the gaps do to charts and alerts.
+- [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
+- [How to read the Ichimoku cloud on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
+- [How to read volume on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
+
+## Indicator reference
+
+- [Technical indicators: formulas, settings and limits](https://backflippedstudios.com/crypto-ta/indicators/): Formulas, worked examples and default settings for the indicators on a crypto chart.
+- [Average Directional Index (ADX): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/adx-indicator/): Trend strength from 0 to 100, with +DI and −DI for direction. Every step of Wilder's calculation.
+- [Aroon indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/aroon-indicator/): How long ago the highest high and lowest low were made, as two lines from 0 to 100, plus the oscillator.
+- [Parabolic SAR: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/parabolic-sar/): Trailing dots that flip sides when price touches them. The step-by-step formula and the acceleration factor.
+- [VWAP (Volume Weighted Average Price): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/vwap/): The average price weighted by volume, with the formula and the difference between session and rolling VWAP.
+- [Hull Moving Average (HMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/hull-moving-average/): Three weighted moving averages combined to reduce lag. The formula, an example and the overshoot it causes.
+- [Kaufman Adaptive Moving Average (KAMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/kaufman-adaptive-moving-average/): A moving average that speeds up in straight moves and slows down in chop. Efficiency ratio and formula.
+- [Zero Lag EMA (ZLEMA): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/zero-lag-ema/): An EMA fed a price pushed forward by its own recent change. Formula, example and the catch.
+- [EMA ribbon: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/ema-ribbon/): Several EMAs of rising length drawn together. The periods, the formula and how the fan is read.
+- [ZigZag indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/zigzag-indicator/): Straight lines between swings larger than a set percentage. The rule, an example and why the last leg moves.
+- [Stochastic Oscillator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/stochastic-oscillator/): Where the close sits in the recent high to low range, from 0 to 100, with the %K and %D formulas.
+- [Commodity Channel Index (CCI): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/commodity-channel-index/): How far price sits from its average, scaled by mean deviation. The formula and the meaning of plus and minus 100.
+- [Williams %R: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/williams-percent-r/): How close the latest close is to the top of the recent range, on a scale from 0 down to −100.
+- [Awesome Oscillator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/awesome-oscillator/): A 5-period average of the candle midpoint minus a 34-period one, with the formula and a worked example.
+- [Rate of Change (ROC): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/rate-of-change/): The percentage change in the close over the last N candles, with the formula and the effect of the period.
+- [Chande Momentum Oscillator (CMO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chande-momentum-oscillator/): Sum of gains minus sum of losses, divided by their total, from −100 to +100. Formula and comparison with RSI.
+- [Coppock Curve: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/coppock-curve/): A weighted average of two rates of change added together, built for monthly charts. Formula and limits.
+- [Fisher Transform: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/fisher-transform/): Price's position in its recent range, stretched by a log formula into sharp peaks. All four steps with an example.
+- [Percentage Price Oscillator (PPO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/percentage-price-oscillator/): MACD as a percentage of the slower average, so coins at different prices can be compared. Formula and settings.
+- [Detrended Price Oscillator (DPO): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/detrended-price-oscillator/): Price minus a moving average from half a period earlier, used to look at swings around the trend.
+- [Keltner Channel: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/keltner-channel/): An EMA with bands set by average true range. Formula, true range explained, and the comparison with Bollinger Bands.
+- [Chandelier Exit: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chandelier-exit/): A trailing line a few ATRs below the recent highest high, or above the lowest low. Both formulas.
+- [Bollinger %B: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/bollinger-percent-b/): Where the close sits between the Bollinger Bands, as one number: 0 at the lower band and 1 at the upper.
+- [Bollinger Band Width: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/bollinger-band-width/): The gap between the Bollinger Bands divided by the middle band. Low readings mark a squeeze.
+- [Standard deviation indicator: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/standard-deviation-indicator/): How widely recent closes are spread around their average. Step-by-step formula, variance and standard error.
+- [Ulcer Index: formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/ulcer-index/): A downside-only measure: how deep and how long price has been below its recent high. Formula and example.
+- [On Balance Volume (OBV): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/on-balance-volume/): A running total that adds volume on up closes and subtracts it on down closes. Formula and five-candle example.
+- [Chaikin Money Flow (CMF): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/chaikin-money-flow/): Volume weighted by where each candle closed in its range, averaged over a period. Runs from −1 to +1.
+- [Accumulation Distribution line (A/D): formula, settings and how to read it](https://backflippedstudios.com/crypto-ta/indicators/accumulation-distribution/): A running total of volume weighted by where each candle closed in its range. Formula and comparison with OBV.
+- [Positive and Negative Volume Index (PVI and NVI): formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/positive-negative-volume-index/): Two running indexes: one follows price on rising-volume candles, the other on falling-volume candles.
+- [DeMark pivot points: formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/demark-pivot-points/): One support and one resistance level from the previous period, weighted by how that period closed.
+- [Fibonacci pivot points: formula, settings and how to read them](https://backflippedstudios.com/crypto-ta/indicators/fibonacci-pivot-points/): The classic pivot plus and minus 38.2%, 61.8% and 100% of the previous range. Formula and worked example.
+
+## Calculators
+
+- [Crypto calculators](https://backflippedstudios.com/crypto-ta/crypto-calculators/): Calculators for profit and loss, average cost, break-even, market cap, satoshis and chart levels.
+- [Crypto profit calculator: profit and loss after fees](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-profit-calculator/): Profit or loss on a trade from buy price, sell price, amount and the fee on each side.
+- [Crypto average cost calculator for several buys (DCA)](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-average-cost-calculator/): Average cost per coin from several buys at different prices, as used in dollar cost averaging.
+- [Percentage change calculator for crypto prices](https://backflippedstudios.com/crypto-ta/crypto-calculators/percentage-change-calculator/): Percentage change between two prices, and the gain needed to recover from a given loss.
+- [Crypto break-even price calculator, with fees](https://backflippedstudios.com/crypto-ta/crypto-calculators/break-even-price-calculator/): The sell price at which a trade covers its buy fee and sell fee and ends at exactly zero.
+- [Satoshi to bitcoin converter: sats to BTC and BTC to sats](https://backflippedstudios.com/crypto-ta/crypto-calculators/satoshi-to-bitcoin-converter/): Convert between satoshis and bitcoin in either direction. 1 BTC is 100,000,000 satoshis.
+- [Fibonacci retracement calculator](https://backflippedstudios.com/crypto-ta/crypto-calculators/fibonacci-retracement-calculator/): Retracement levels at 23.6%, 38.2%, 50%, 61.8% and 78.6% between a swing high and a swing low.
+- [Crypto price target calculator: what a holding is worth at a price](https://backflippedstudios.com/crypto-ta/crypto-calculators/crypto-price-target-calculator/): What a holding would be worth at a price you choose, with the gain and the multiple of your cost.
+- [Crypto market cap calculator](https://backflippedstudios.com/crypto-ta/crypto-calculators/market-cap-calculator/): Market cap from price and circulating supply, plus fully diluted valuation and the price at another market cap.
+- [Pivot point calculator: classic, Fibonacci and DeMark levels](https://backflippedstudios.com/crypto-ta/crypto-calculators/pivot-point-calculator/): Classic, Fibonacci and DeMark pivot levels from the previous period's open, high, low and close.
+
+## Crypto terms
+
+- [Crypto chart and market terms, explained](https://backflippedstudios.com/crypto-ta/crypto-terms/): Plain definitions of crypto market and chart terms, each with a worked example.
+- [What is market cap in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/market-cap/): Price multiplied by circulating supply: the usual measure of a coin's size.
+- [What is circulating supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/circulating-supply/): The number of coins that exist and are free to trade now. The figure behind market cap.
+- [What is total supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/total-supply/): Every coin that exists today, locked ones included: coins created minus coins burned.
+- [What is max supply in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/max-supply/): The most coins that can ever exist under a coin's rules. Not every coin has one.
+- [What is fully diluted valuation (FDV) in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/fully-diluted-valuation/): Price multiplied by max supply: the market cap a coin would have with every coin issued.
+- [What is trading volume in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trading-volume/): The amount of a coin traded over a period: 24 hours on market lists, one candle on a chart.
+- [What is liquidity in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/liquidity/): How easily a coin can be traded without the trade moving the price.
+- [What is slippage in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/slippage/): The gap between the price you expected and the average price your order filled at.
+- [What is the spread in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/spread/): The gap between the best buy offer (bid) and the best sell offer (ask). A cost of trading.
+- [What is an order book in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/order-book/): An exchange's live list of open buy orders (bids) and sell orders (asks), sorted by price.
+- [What is a market order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/market-order/): An order to buy or sell immediately at the best available prices. Certain to fill, at an uncertain price.
+- [What is a limit order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/limit-order/): An order to buy or sell at a set price or better. You control the price, and it may not fill.
+- [What is a stop order in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/stop-order/): An order that activates only when price reaches a trigger level, then becomes a market or limit order.
+- [What is a candlestick in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/candlestick/): A chart shape showing the open, high, low and close of one period of time.
+- [What is a time frame on a crypto chart?](https://backflippedstudios.com/crypto-ta/crypto-terms/time-frame/): The amount of time each candle on a chart covers, such as 15 minutes, 4 hours or 1 day.
+- [What are support and resistance in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/support-and-resistance/): Price areas where falls (support) or rises (resistance) have tended to stop in the past.
+- [What is a trend line in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trend-line/): A straight line drawn through successive lows in a rise, or successive highs in a fall.
+- [What does ATH mean in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/all-time-high/): ATH is the all-time high: the highest price a coin has ever traded at.
+- [What is volatility in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/volatility/): How much and how fast a price moves, usually measured as the standard deviation of its changes.
+- [What is a stablecoin?](https://backflippedstudios.com/crypto-ta/crypto-terms/stablecoin/): A cryptocurrency designed to hold a steady value, usually one US dollar per coin.
+- [What is a trading pair in crypto?](https://backflippedstudios.com/crypto-ta/crypto-terms/trading-pair/): Two assets priced against each other, such as BTC/USD: how much of the second buys one of the first.
+- [Base currency and quote currency in a crypto pair](https://backflippedstudios.com/crypto-ta/crypto-terms/base-and-quote-currency/): In BTC/USD, BTC is the base (what is priced) and USD is the quote (what the price is in).
+- [Bull market and bear market: what they mean in crypto](https://backflippedstudios.com/crypto-ta/crypto-terms/bull-and-bear-market/): A bull market is a sustained rise in prices and a bear market a sustained fall.
+- [What is a moving average crossover?](https://backflippedstudios.com/crypto-ta/crypto-terms/moving-average-crossover/): The moment a short-period moving average crosses a longer one, up or down.
+- [What do overbought and oversold mean?](https://backflippedstudios.com/crypto-ta/crypto-terms/overbought-and-oversold/): Labels for an indicator reading near the top or bottom of its range, such as RSI above 70 or below 30.
+- [What is divergence in crypto trading?](https://backflippedstudios.com/crypto-ta/crypto-terms/divergence/): Price and an indicator moving in opposite directions, such as a higher price high with a lower RSI high.
+- [What is a backtest?](https://backflippedstudios.com/crypto-ta/crypto-terms/backtest/): A simulation that applies a fixed trading rule to past prices and adds up the result.
+- [What is drawdown?](https://backflippedstudios.com/crypto-ta/crypto-terms/drawdown/): The fall from a peak to a later low, as a percentage of the peak. Max drawdown is the largest one.
+
+## Common questions
+
+- Is Crypto-TA free? It is free to download and has no ads and no in-app purchases. Every indicator, the backtests and the price alerts are included.
+- Which coins does it cover? The top 250 coins by market cap, including Bitcoin and Ethereum. Charts can be priced in USD, BTC or ETH.
+- Where does the price data come from? Market data comes from Coinbase and CoinGecko. It can be delayed or briefly unavailable, so don't rely on the app as your only source of prices.
+- Can I buy or sell crypto in the app? No. Crypto-TA is a charting and information tool. It has no wallet and no exchange connection, and it does not give financial advice.
+- Do I need an account? No. There is no sign-in. Your settings, favorites and alerts are stored on your device.
+- What data does the app collect? Anonymous usage statistics and crash reports, with no name or account attached. You can switch them off in the menu on the chart screen.
+
+---
+
+# A crypto chart with RSI, MACD and 50+ other indicators
+
+URL: https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/
+
+Crypto-TA is a phone app that draws RSI, MACD, Bollinger Bands and more than 50 other technical indicators on a live crypto candlestick chart. You switch an indicator on, set its periods and pick its colors. It is on the App Store and Google Play, with no account to create and no ads.
+
+## Which indicators are included
+
+The indicator tray sorts everything into five groups, so you can go straight to the kind of tool you want.
+- Trend: SMA, EMA, EMA ribbon, Hull and Kaufman moving averages, Ichimoku Cloud, Parabolic SAR, ZigZag, ADX, Aroon, VWAP
+- Momentum: RSI, MACD, Stochastic, CCI, Williams %R, Awesome Oscillator, Rate of Change, PPO
+- Volatility: Bollinger Bands, Bollinger %B and Band Width, Keltner Channel, Chandelier Exit, Standard Deviation
+- Volume: volume bars, On Balance Volume, Chaikin Money Flow, Accumulation/Distribution
+- Levels: pivot points, DeMark pivots, Fibonacci reversal levels
+
+## Where RSI and MACD appear on the chart
+
+Some indicators are drawn on top of the candles: moving averages, Bollinger Bands, Ichimoku Cloud and Parabolic SAR, for example. Others, including RSI, MACD, Stochastic and volume, get their own panel under the price chart. Every panel pans and zooms together with the candles.
+MACD is drawn as the MACD line, its 9-period signal line and a histogram. A legend above each panel names every line and shows its latest value. Long-press the chart to bring up a crosshair, and the legend switches to the values at that candle.
+
+## Changing an indicator's periods and colors
+
+Each indicator opens with a common default: RSI uses 14 periods, MACD uses 12 and 26, and Bollinger Bands use 20. Tap the settings icon next to an indicator to type different numbers. Ichimoku Cloud has four periods you can change, and Parabolic SAR lets you set its acceleration factor.
+Every line also has a color swatch, so you can recolor the upper and lower Bollinger bands separately or make one EMA stand out. A Default button puts a color back. Your choices are saved on your device and are still there the next time you open the app.
+
+## Finding one indicator in a long list
+
+The tray has a search box, and typing "stoch" or "bollinger" narrows the list as you type. The group buttons filter to Trend, Momentum, Volatility, Volume or Levels. An Active filter shows only what is switched on, which is the quick way to turn things off again. The Indicators button under the chart shows how many are on.
+With the screen held sideways, the tray sits next to the chart, so you can watch the lines change while you switch indicators on.
+
+## What the indicators do and don't tell you
+
+An indicator is arithmetic on past prices and volume. Crypto-TA draws the lines and leaves the reading to you. It does not produce buy or sell signals, and it does not give financial advice.
+If you want to see how a simple rule built on one of these indicators would have played out on the candles in front of you, the backtest runs six preset rules against past prices. Those results describe the past and do not predict future prices.
+
+## Step by step
+
+1. Open a chart On the Chart tab, tap the pair name at the top left to pick a coin, then choose a time period.
+2. Tap Indicators The indicator tray opens under the chart.
+3. Switch on RSI and MACD Search for each by name or look in the Momentum group, then flip its switch. Each one appears in its own panel under the candles.
+4. Adjust the settings Tap the settings icon on the indicator's row to change its periods or line colors.
+
+## Common questions
+
+- How many indicators does Crypto-TA have? More than 50, grouped as Trend, Momentum, Volatility, Volume and Levels. The search box in the indicator tray shows the exact count in your version.
+- Can I show RSI and MACD at the same time? Yes. Each gets its own panel under the price chart, and you can keep overlays such as Bollinger Bands on the candles at the same time.
+- Can I change the RSI period? Yes. RSI starts at 14 periods and you can set it anywhere from 2 to 50.
+- Do the indicators cost extra? No. Every indicator is included. The app has no in-app purchases and no ads.
+- Does the app tell me when to buy or sell? No. It draws indicators and leaves decisions to you. It is an information tool and does not give financial advice.
+
+---
+
+# Backtest a crypto strategy on your phone, with no code
+
+URL: https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/
+
+Crypto-TA is a charting app for iPhone and Android with a Backtest button. One tap runs six preset strategies, including a MACD signal cross and RSI 30/70, against the candles on your chart and ranks them next to buy and hold. The results describe past prices only and do not predict what happens next.
+
+## The six strategies it tests
+
+- RSI 30/70: buys when RSI(14) drops below 30, sells when it rises above 70
+- SMA 9/26 crossover: buys when the 9-period SMA crosses above the 26-period SMA, sells on the cross back down
+- EMA 12/26 crossover: the same idea with exponential averages
+- MACD signal cross: buys when MACD(12,26) crosses above its 9-period signal line, sells when it crosses back below
+- Bollinger bounce: buys when price crosses below the lower band, sells at the middle band
+- SMA cross + 5% stop loss: the SMA 9/26 crossover that also sells on a 5% loss
+These are presets. You can't write your own rules or change the periods they use.
+
+## What the results show
+
+The first screen is a scoreboard. At the top is what buying and holding would have returned over the same candles. Below it, each strategy is listed with its number of trades and its return, highest return first.
+Tap a strategy to see four numbers: strategy profit, buy and hold, max drawdown (the largest drop from a peak along the way) and the share of trades that closed at a gain. A label says whether the strategy beat buy and hold on that chart or did not.
+
+## See each trade on the chart
+
+A return figure doesn't show where a rule went wrong. Tap Show trades on chart and the app marks every entry and exit on the candles. You can scroll back and look at each one, such as a cross that came late or a stop that was hit just before a rebound.
+Change the coin or the time period and run the backtest again to see how differently the same rule behaves on a 15-minute chart and a daily one. Clear chart markers, in the backtest window, removes the marks.
+
+## How the test is run, and its limits
+
+Each strategy holds one position at a time and puts the whole balance in. A rule is checked on a candle's close and the order fills at the next candle's open. The test covers the candles loaded on your chart and needs at least 30 of them. A position still open at the end is valued at the last close.
+Slippage is not modeled, and real trading has costs and delays that a simulation leaves out. A backtest shows what a rule would have done on past prices. It cannot tell you what prices will do next, and nothing in the app is financial advice.
+
+## Step by step
+
+1. Open a chart Pick a coin and a time period on the Chart tab.
+2. Tap Backtest The six strategies run on the loaded candles and appear ranked by return, under the buy and hold figure.
+3. Open a strategy Tap a row to see its profit, max drawdown and share of winning trades.
+4. Show the trades Tap Show trades on chart to mark each entry and exit on the candles.
+
+## Common questions
+
+- Can I backtest my own strategy? No. The app runs six preset strategies based on RSI, moving average crossovers, MACD and Bollinger Bands. You choose the coin and time period they run on.
+- Do the backtests include trading fees? The current version has a fee setting for every buy and sell, from no fee up to 1%, and the results screen states which fee was used. Slippage is not included.
+- How much history does a backtest cover? It uses the candles loaded on your chart for the coin and time period you picked, and needs at least 30. Scrolling back on the chart loads earlier candles when the data source has them.
+- Does a good backtest mean the strategy will work? No. A backtest only shows what would have happened on past prices. It does not predict future results.
+- Is the backtest feature free? Yes. It is part of the app, which has no in-app purchases and no ads.
+
+---
+
+# Crypto price alerts with no account and no sign-up
+
+URL: https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/
+
+Crypto-TA lets you set a price alert for Bitcoin or any other coin in its list of 250 without creating an account. Type a price, choose above or below, and your phone shows a notification once the coin crosses it. The app is on the App Store and Google Play, and your alerts are stored only on your device.
+
+## How to set a price alert
+
+There are two places to start. On the Markets tab, every coin has a bell at the end of its row. On the Chart tab, the bell at the top is for the coin you are looking at.
+The alert box opens with the current price filled in. Change it to the price you care about, then tap Above or Below. Alert prices are in US dollars. The first time you set one, the app asks for permission to show notifications. If you decline, the alert is still saved, and the app tells you it cannot notify you until notifications are turned on.
+
+## When the notification arrives
+
+While Crypto-TA is open, it checks your alerts about once a minute. When it is closed, checks run in the background. Android schedules them roughly every 15 minutes while the phone is online. On iPhone and iPad, iOS decides how often background checks run, so an alert can arrive some minutes after the price moved.
+A fast spike that reverses between two checks can be missed, and battery settings can delay background work. Treat these alerts as a convenience and use a second source for anything time-critical.
+
+## Why there is no account
+
+Alerts are checked on your phone and the notification is created on your phone. No push service is involved, so there is nothing to register for and no email address to hand over. Your alert prices are never sent to the developer.
+The app does send anonymous usage statistics and crash reports, which you can turn off in the menu on the chart screen. The prices used for the checks are requested from CoinGecko, which sees that request the way any website would.
+
+## Managing and deleting alerts
+
+While you have alerts waiting, a row at the top of the Markets tab shows how many. Tap it to see the list. Each entry shows the coin, the direction and the price, with a delete button next to it.
+An alert fires once. After it sends its notification it removes itself, so you don't get the same alert over and over while the price hovers around your level. To be told again, set a new one.
+
+## Step by step
+
+1. Find the coin Open the Markets tab and scroll to the coin, or open its chart.
+2. Tap the bell The alert box opens with the coin's current price in US dollars.
+3. Enter your price Type the price you want to be told about.
+4. Tap Above or Below Above fires once the price is at or over your number, Below once it is at or under it.
+5. Allow notifications Say yes when your phone asks, or the alert has no way to reach you.
+
+## Common questions
+
+- Do I need an account to get crypto price alerts? No. Crypto-TA has no sign-in. Alerts are saved and checked on your device.
+- Are the price alerts free? Yes. Alerts are part of the app, which has no in-app purchases and no ads.
+- How fast are the alerts? About a minute while the app is open. In the background it depends on your phone: roughly every 15 minutes on Android, and whenever iOS allows a background check on iPhone.
+- Which coins can I set alerts for? Any coin in the Markets list, which covers the top 250 coins by market cap.
+- Can I set an alert on an indicator, like RSI below 30? No. Alerts are for price only: above or below a US dollar price you choose.
+
+---
+
+# A crypto market cap list for your phone: the top 250 coins
+
+URL: https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/
+
+The Markets tab in Crypto-TA lists the top 250 coins by market cap, each with its price, its 24-hour change and a small 7-day chart. Star the coins you follow and they stay at the top of the list. The app is on the App Store and Google Play, with no ads and no account.
+
+## What each row shows
+
+Coins are listed from the largest market cap down. Each row has the coin's logo, name and symbol, with its market cap in short form such as $1.22T or $208B. Next comes a 7-day trend line, drawn green if the week ended higher than it started and red if lower. On the right is the current price in US dollars and a badge with the 24-hour change.
+A star at the start of the row marks a favorite. A bell at the end sets a price alert for that coin.
+
+## Favorites stay on top
+
+Tap the star next to a coin and it moves above the rest of the list, so the coins you follow are the first thing you see when you open the tab. Tap the star again to put it back in its usual place. Below your favorites, the list keeps its market cap order.
+Favorites are saved on your device. There is no account, so they are not synced to another phone, and removing the app removes them.
+
+## From the list to a chart
+
+Tap a coin to open its candlestick chart priced in US dollars, with whatever indicators you had switched on.
+Long-press a coin for a details card. It shows the coin's rank, market cap, 24-hour volume and supply, with buttons to set an alert or open the chart. On a wide screen such as a tablet, the list and the chart sit side by side.
+
+## Where the numbers come from
+
+The Markets list uses data from CoinGecko, and a credit at the bottom of the list says so. The app keeps the last list it loaded on your device, so the tab has something to show as soon as you open it and then updates. Pull down on the list to refresh it yourself.
+Market data can be delayed, incomplete or briefly unavailable. The list is an overview of prices and sizes. It is not a recommendation to buy or sell any coin.
+
+## Common questions
+
+- How many coins are in the list? The top 250 by market cap.
+- Can I sort the list by price or 24-hour change? No. Coins are ordered by market cap, with your favorites first.
+- Do I need to sign in to save favorites? No. Favorites are stored on your device. They do not sync between devices.
+- Which currency are the prices in? The Markets list shows prices in US dollars. On the chart you can price a coin in USD, BTC or ETH.
+
+---
+
+# A crypto candlestick chart app with 13 time periods
+
+URL: https://backflippedstudios.com/crypto-ta/crypto-candlestick-chart-app/
+
+Crypto-TA draws live candlestick charts for about 250 coins on iPhone, iPad and Android. Pick one of 13 time periods between 1 minute and 1 week, price a coin in USD, BTC or ETH, and pan, zoom or use a crosshair to read exact values. There are no ads and there is no account to create.
+
+## Time periods from 1 minute to 1 week
+
+There are 13 time periods: 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 6h, 12h, 1D, 3D and 1W. Five of them (15m, 1h, 4h, 1D and 1W) are buttons above the chart, and the rest are under More.
+The header shows the latest price and how far it has moved, in percent, since the previous candle closed. The app remembers the coin, currency and time period you last viewed, so it opens where you left off.
+
+## Pan, zoom and read exact values
+
+Drag the chart sideways to move through time and pinch to zoom in or out. Long-press to bring up a crosshair, then slide your finger to read the values at any candle. A tap dismisses the crosshair and a double-tap puts the view back to its starting position.
+When you drag back to the oldest candle, the app loads earlier ones if the data source has them, up to 2,000 candles. The chart also works with the phone held sideways and on a tablet.
+
+## Live prices and data sources
+
+Market data comes from Coinbase and CoinGecko. When a pair is available from Coinbase, the candles come from there and the price updates live as trades happen. Otherwise the chart is built from CoinGecko data and the price is refreshed about every 30 seconds. The name of the source is shown at the top right of the chart.
+Either source can be delayed, incomplete or briefly unavailable, and charts built from CoinGecko data have less history to scroll back through. Don't rely on the app as your only source of prices.
+
+## Choose the coin and the pricing currency
+
+Tap the pair name at the top of the chart to open the coin picker. Type a name or a symbol to search, so "bit" finds Bitcoin and Bitcoin Cash. A Priced in control switches the chart between US dollars, BTC and ETH, which is useful when you want to see how a coin has moved against Bitcoin.
+Coins come from the same top 250 that fill the Markets list, and tapping a coin there opens its chart.
+
+## Add indicators or share the chart
+
+The candles are the starting point. Volume bars are one tap away in the indicator tray. The Indicators button also adds RSI, MACD, Bollinger Bands and more than 50 other indicators, on the candles or in panels below them.
+The share button at the top of the chart saves what you see, indicators included, as an image and hands it to the app you choose, such as messages or email.
+
+## Common questions
+
+- Which coins have candlestick charts? About 250 of the largest coins by market cap, including Bitcoin and Ethereum.
+- Is the chart real time? For pairs available from Coinbase the price updates live as trades happen. For other coins it is refreshed about every 30 seconds, and any market data can be delayed.
+- Can I draw trend lines on the chart? No. The app has indicators but no drawing tools.
+- Does the app have ads? No. There are no ads, no in-app purchases and no account.
+
+---
+
+# Pivot points on a crypto chart: support and resistance levels
+
+URL: https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/
+
+Crypto-TA is a phone charting app that calculates pivot points for a coin and draws them on its candlestick chart. Switch on classic pivots with three support and three resistance levels, DeMark pivots or Fibonacci levels. It is on the App Store and Google Play, with no account and no ads.
+
+## Classic pivot points: P, R1 to R3 and S1 to S3
+
+The Pivot Point indicator uses the standard formulas, based on the previous period's high, low and close.
+- Pivot (P): (high + low + close) / 3
+- R1 and S1: 2 × P − low, and 2 × P − high
+- R2 and S2: P + (high − low), and P − (high − low)
+- R3 and S3: high + 2 × (P − low), and low − 2 × (high − P)
+The seven levels are drawn as horizontal lines across the candles and step to new values when a new period starts. By default the pivot is yellow, resistance is green and support is red, and you can change each color.
+
+## Daily or weekly levels
+
+The app picks the period for you from the chart's time period. On charts shorter than 2 hours, from 1m to 1h, the levels come from the previous day's high, low and close. On the 2h chart and everything longer, they come from the previous week.
+Days and weeks are counted in UTC, since crypto trades around the clock and has no closing bell. There is no setting to force daily levels on a long chart or weekly levels on a short one.
+
+## DeMark pivots and Fibonacci levels
+
+Three more indicators in the Levels group use the same previous-period data.
+- DeMark Pivot Point: one pivot with a single resistance and a single support. The pivot gives extra weight to the high, the low or the close, depending on whether the previous period closed above, below or level with its open.
+- Fibonacci Reversal Resistance: the classic pivot plus 0.382, 0.618 and 1.0 times the previous period's range.
+- Fibonacci Reversal Support: the pivot minus the same three amounts.
+You can switch on any mix of them at once.
+
+## Reading the levels on the chart
+
+The legend above the chart lists each level with its current value. Long-press for a crosshair and the legend shows the values at that candle, which helps when you scroll back to see how price behaved around older levels.
+Levels sit on the same chart as your other indicators. If one of them matters to you, you can type it into a price alert. Pivot levels are calculated from past prices. Price may or may not react to them, and the app does not give financial advice.
+
+## Step by step
+
+1. Open a chart Pick a coin and a time period on the Chart tab.
+2. Tap Indicators The indicator tray opens under the chart.
+3. Choose the Levels group It lists Pivot Point, DeMark Pivot Point and the two Fibonacci reversal indicators.
+4. Switch on Pivot Point The pivot, three resistance levels and three support levels appear on the candles.
+
+## Common questions
+
+- How are the pivot points calculated? From the previous period's high, low and close: P = (high + low + close) / 3, with R1 to R3 and S1 to S3 derived from P and the previous range.
+- Does it use daily or weekly pivots? Daily on time periods under 2 hours and weekly from 2 hours up. The app chooses based on the chart's time period.
+- Can I get an alert when price reaches a pivot level? There is no automatic alert on a level. You can read the level from the chart and set a price alert at that number yourself.
+- Are Camarilla or Woodie pivots included? No. The app has classic pivot points, DeMark pivots and Fibonacci reversal levels.
+
+---
+
+# How to read a crypto candlestick chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-candlestick-chart/
+
+Each candle shows four prices for one slice of time: where the price opened, the highest and lowest it reached, and where it closed. The thick body runs from open to close, the thin wicks reach to the high and the low, and the color tells you whether the close was above or below the open.
+
+## The four prices in every candle
+
+A candle covers one time period, such as one hour or one day. It records four prices from that period.
+- Open: the first price of the period
+- High: the highest price traded
+- Low: the lowest price traded
+- Close: the last price of the period
+The body is the block between the open and the close. The wicks, also called shadows, are the thin lines above and below it. The top of the upper wick is the high and the bottom of the lower wick is the low. A candle with no upper wick never traded above its body.
+
+## What green and red candles mean
+
+On most crypto charts a green candle closed higher than it opened and a red candle closed lower. On a green candle the open is the bottom of the body and the close is the top. On a red candle it is the other way round.
+The color compares a candle's close with its own open. Some platforms use other colors or hollow candles, so check the settings of whatever chart you use before reading it.
+
+## Reading the size of the body and the wicks
+
+A long body means the price traveled a long way between open and close. A short body means it ended near where it began, whatever happened in between. A candle whose open and close are almost equal is called a doji.
+A long wick shows prices that were reached and then given back before the period ended. A long lower wick means the price dropped and recovered inside the candle. A long upper wick means it rose and fell back.
+Named patterns such as hammers and engulfing candles are built from these shapes. They describe what already happened. No single candle or pattern tells you what the next one will do.
+
+## How the time period changes the picture
+
+The same price history looks different at each time period. One daily candle contains 24 hourly candles, and a calm green day can hide a sharp drop and recovery inside it. Short periods show more detail and more noise. Long periods show the larger moves and hide the detail.
+A candle is only final when its period ends. Until then its close, its color and its wicks keep changing with every trade, so remember that the newest candle is still forming. The guide on choosing a time frame covers which period suits which question.
+
+## What is different about crypto candles
+
+Crypto trades all day, every day. There is no opening bell and no closing bell, so a daily candle needs an agreed cut-off. Most charts use midnight UTC. A platform that cuts the day at another hour draws different daily candles from the same trades.
+Because trading never stops, each candle opens at or very near the previous close. The overnight and weekend gaps you see on stock charts are rare.
+Prices also come from one exchange at a time. A sudden wick on one exchange may be smaller or missing on another, which is one reason two charts of the same coin can disagree.
+
+## Reading exact values on a phone chart
+
+On a small screen it is hard to judge a candle's prices by eye. In Crypto-TA, a crypto candlestick chart app for iPhone and Android, you long-press the chart to bring up a crosshair. The legend at the top of the chart then shows the open, high, low, close and volume of the candle under your finger.
+Candles are green when the close is at or above the open and red when it is below. Each candle is drawn opening at the previous close. Daily candles start at midnight UTC and weekly candles start on Monday.
+
+## Common questions
+
+- What does a candle with no wicks mean? The price never traded beyond its open or its close during that period. It is common on very short periods with few trades.
+- Why does the newest candle keep changing? It is still forming. Its close is the latest traded price, so its body, wicks and color can change until the period ends.
+- Do candlestick patterns work in crypto? Patterns describe what price already did. None of them guarantees what comes next, in crypto or anywhere else.
+- When does a daily crypto candle close? On most charts, at midnight UTC. Some platforms use a different hour, so check before comparing daily candles from two sources.
+
+---
+
+# How to read RSI on a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-rsi-crypto/
+
+RSI, the Relative Strength Index, is a number from 0 to 100 that compares the size of recent gains with the size of recent losses, usually over 14 candles. A reading above 70 is commonly called overbought and one below 30 oversold. Those labels only describe how one-sided recent trading has been, and they do not say the price is about to turn.
+
+## How RSI is calculated
+
+RSI looks at the change from each candle's close to the next. It averages the up-moves and the down-moves separately over the chosen period, which is 14 candles by default.
+- RS = average gain / average loss
+- RSI = 100 − 100 / (1 + RS)
+The averages are smoothed, so each new candle nudges them instead of replacing them. If gains and losses have been equal, RSI is 50. If there were no losses at all, it is 100. An RSI of 70 means the average gain has been a little more than twice the average loss.
+
+## What 70, 30 and 50 mean
+
+RSI above 70 means recent closes have been mostly up, and strongly. Below 30 means mostly down. The words overbought and oversold are conventions. Nothing forces the price to reverse at either line.
+The 50 line is the balance point. RSI above 50 says average gains have been larger than average losses over the period, and below 50 says the opposite. Some readers watch which side of 50 the line spends its time on as a rough sense of direction.
+
+## Why RSI stays overbought in a strong crypto trend
+
+RSI measures the balance of gains and losses. It has no idea how far a price can go. In a strong rally a coin can hold RSI above 70 for many candles while the price keeps climbing, and the same is true below 30 in a long slide. Crypto moves are large and often run in one direction for days, so extreme readings are common.
+RSI also resets with time, without any reversal. If the price simply goes sideways after a rally, the big gains fade from the average and RSI drifts back toward 50.
+
+## What RSI divergence is
+
+Divergence is when price and RSI disagree. Price makes a higher high while RSI makes a lower high, or price makes a lower low while RSI makes a higher low. It shows that the latest push was weaker than the one before.
+Divergences are easy to find afterwards and hard to act on. A weaker push is still a push, and trends often continue through several divergences in a row. A divergence tells you momentum has slowed. It does not tell you the trend is over.
+
+## The period and the time frame change the reading
+
+RSI(14) on a 15-minute chart covers three and a half hours. On a daily chart it covers two weeks, weekends included, because crypto trades every day. The two can sit at opposite ends of the scale at the same moment, and both are correct for their own window.
+A shorter period, such as 7, swings faster and hits the extremes more often. A longer one, such as 21, is calmer and rarely gets there. No setting is right for every coin. When you quote an RSI value, say which period and which time frame it came from.
+
+## Putting RSI on a chart
+
+Most charting tools draw RSI in its own panel under the candles. In Crypto-TA it sits in the Momentum group of the indicator tray, and the app is one way to get a crypto chart with RSI and MACD on a phone. RSI starts at 14 periods and you can set anything from 2 to 50. The legend shows the latest value, and a long-press shows the value at any earlier candle.
+RSI is often read next to MACD, which tracks momentum in a different way.
+
+## Common questions
+
+- What is a good RSI setting for crypto? 14 is the standard and what most published readings use. Shorter periods react faster and give more extreme readings, and longer ones give fewer. None is proven to be better.
+- Is RSI below 30 a signal to buy? No. It says recent losses have outweighed recent gains by a wide margin. Prices can keep falling with RSI under 30 for a long time.
+- Can RSI be different on two apps for the same coin? Yes, slightly. Apps may use candles from different exchanges, cut daily candles at different hours or load different amounts of history, and each of these shifts the value a little.
+- Does RSI use volume? No. RSI is calculated from closing prices only.
+
+---
+
+# MACD explained for crypto charts
+
+URL: https://backflippedstudios.com/crypto-ta/guides/macd-explained-for-crypto/
+
+MACD is the difference between a fast and a slow exponential moving average of price, normally 12 and 26 periods. A 9-period average of that difference is the signal line, and the histogram is the gap between the two. Together they show whether recent momentum is building or fading, always with some delay.
+
+## The three parts of MACD
+
+- MACD line: the 12-period EMA of the close minus the 26-period EMA
+- Signal line: a 9-period EMA of the MACD line
+- Histogram: the MACD line minus the signal line
+The name stands for Moving Average Convergence Divergence. When the fast average pulls away from the slow one, the MACD line moves away from zero. When they come back together, it returns toward zero. The settings are usually written 12, 26, 9. If you are unsure how an EMA differs from a plain average, see SMA vs EMA.
+
+## What the zero line tells you
+
+MACD is above zero when the 12-period EMA is above the 26-period EMA. That means the average price of the most recent candles is higher than the average over the longer stretch. Below zero means the reverse. A cross of the zero line is the same event as the two EMAs crossing each other on the price chart.
+How far MACD sits from zero shows how wide the gap between the averages is. A wide gap means price has moved fast recently.
+
+## What a signal line cross means
+
+When the MACD line rises above the signal line, MACD is higher than its own recent average, which happens when momentum has been picking up. When it drops below, momentum has been easing. These crosses happen more often than zero-line crosses, and earlier.
+They are still late by design. Every part of MACD is an average of past closes, so a cross shows up after the move has started. In a market that drifts sideways, the two lines tangle and cross again and again without a lasting move in either direction.
+
+## How to read the histogram
+
+The histogram plots the distance between the MACD line and the signal line. Bars above zero mean MACD is above its signal line. Bars below zero mean it is under it. The bars cross zero at the same candle where the two lines cross.
+Bar height matters too. Bars that get shorter show the two lines closing in on each other before any cross happens. That is the earliest hint MACD gives and also the least dependable, because bars often shrink and then grow again.
+
+## Limits of MACD on crypto
+
+MACD is measured in the price units of the chart. On a Bitcoin chart priced in dollars it can read in the hundreds or thousands. On a coin worth a few cents it is a tiny fraction. You cannot compare MACD values between coins, or between the same coin's USD and BTC charts. The Percentage Price Oscillator (PPO) is the same calculation expressed as a percentage, which makes comparison possible.
+Crypto's sharp moves also stretch MACD far from zero, and it then takes many candles to come back even if the price has stalled. And because crypto trades every day, 26 daily candles cover 26 calendar days, a shorter stretch than 26 sessions on a stock chart.
+
+## MACD on a phone chart
+
+In Crypto-TA, MACD has its own panel under the candles with the MACD line, the signal line and the histogram. The two EMA periods start at 12 and 26 and can be changed. The signal line is a fixed 9-period EMA. The app also has PPO, with all three periods adjustable.
+Both sit in the Momentum group of its indicator list for crypto charts, alongside RSI. Long-press the chart and the legend shows the MACD values at that candle.
+
+## Common questions
+
+- What are the best MACD settings for crypto? 12, 26 and 9 are the standard and the ones most people mean when they quote MACD. Faster settings give more crosses and more false starts. No setting is proven to work better.
+- Is MACD a leading or lagging indicator? Lagging. It is built from moving averages of past closes, so it confirms a move after it has begun.
+- What is the difference between MACD and RSI? MACD measures the gap between two moving averages and has no upper or lower limit. RSI compares recent gains with recent losses on a fixed 0 to 100 scale.
+- Does a MACD cross mean I should buy or sell? No. A cross describes a change in momentum that has already happened, and many crosses are followed by no lasting move.
+
+---
+
+# Bollinger Bands explained for crypto charts
+
+URL: https://backflippedstudios.com/crypto-ta/guides/bollinger-bands-explained-crypto/
+
+Bollinger Bands are three lines: a 20-period simple moving average, with a band two standard deviations above it and another two below. The bands widen when price has been volatile and narrow when it has been quiet. A price at the upper or lower band is high or low compared with its own recent range, which describes the recent past and forecasts nothing.
+
+## How the bands are calculated
+
+- Middle band: the simple moving average of the last 20 closes
+- Upper band: the middle band plus 2 standard deviations of those 20 closes
+- Lower band: the middle band minus 2 standard deviations
+Standard deviation measures how spread out the closes are around their average. If the last 20 closes were all near each other, it is small and the bands hug the price. If they were scattered, it is large and the bands stand far apart. The settings are usually written 20, 2.
+
+## What a touch of the band means
+
+At a width of two standard deviations, most closes fall inside the bands. A close at or beyond a band is therefore unusual compared with the last 20 candles. It says the price is stretched relative to its recent average.
+It does not say the stretch is over. In a strong trend, price can ride along the upper or lower band for many candles in a row, which is often called walking the band. Each of those candles touches the band and the price keeps going the same way. Steep crypto trends do this often.
+
+## What a squeeze is
+
+A squeeze is a stretch where the bands draw unusually close together. It means recent closes have barely varied. Quiet periods do not last for ever, and a squeeze is one way to see that a market has gone quiet.
+The bands tell you nothing about the direction of what comes next, or when it comes. A squeeze can last a long time, and the first move out of it sometimes reverses.
+
+## %B and Band Width
+
+Two companion indicators turn the bands into single lines that are easier to compare over time.
+- %B shows where the close sits between the bands: (close − lower band) / (upper band − lower band). It reads 1 at the upper band, 0 at the lower band and 0.5 at the middle. Above 1 or below 0 means the close is outside the bands.
+- Band Width is (upper band − lower band) / middle band. Low values mark a squeeze. High values mark a volatile stretch.
+
+## Where the bands mislead in crypto
+
+The bands react to what already happened. After a sudden spike they widen, and they stay wide until that spike is more than 20 candles old. Then they can snap narrower even though nothing new occurred.
+On short time periods a single large candle can throw both bands far apart. And since crypto never closes, a 20-candle daily window is just under three weeks of calendar time, while the bands on a 15-minute chart describe only the last five hours. A touch on one time frame may be nowhere near a band on another.
+
+## Bollinger Bands on a phone chart
+
+In Crypto-TA the bands are drawn on the candles: a 20-period simple moving average with bands two standard deviations either side. You can change the period from 2 to 50 and color each band separately. The width stays at two standard deviations. Bollinger %B and Band Width are separate indicators with their own panels, and Band Width is shown as a percentage. All three are in the Volatility group of the app's crypto chart indicators.
+The middle band is a plain moving average, which is covered in SMA vs EMA.
+
+## Common questions
+
+- What are the best Bollinger Band settings for crypto? 20 periods and 2 standard deviations are the standard. A shorter period makes the bands react faster and wobble more. No setting is proven to be better.
+- Does price always come back inside the bands? Eventually, because the bands widen to follow the price. That is a result of the arithmetic and says nothing about whether the price itself reverses.
+- Is a Bollinger squeeze bullish or bearish? Neither. A squeeze only shows low recent volatility. It gives no direction.
+- Do Bollinger Bands use the high and low of a candle? No. The standard calculation uses closing prices, so a wick can poke through a band while the close stays inside.
+
+---
+
+# SMA vs EMA on a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/sma-vs-ema-crypto/
+
+A simple moving average (SMA) is the plain average of the last N closes, with every candle counted equally. An exponential moving average (EMA) gives the newest closes more weight, so it turns sooner when price changes direction. The EMA reacts faster and the SMA is steadier, and neither is more accurate.
+
+## How each one is calculated
+
+An SMA adds up the last N closes and divides by N. For a 20-period SMA, each of the 20 closes counts for 5% of the line.
+An EMA updates itself one candle at a time: new EMA = previous EMA + k × (close − previous EMA), where k = 2 / (N + 1). For a 20-period EMA, k is about 0.095, so the newest close counts for roughly 9.5% and each older close counts a little less than the one after it. Old candles fade out gradually and never drop out in one step.
+
+## How they behave when price moves fast
+
+After a sharp move, the EMA bends toward the new price first. The SMA follows more slowly, because the newest candle has the same small weight as the other nineteen.
+The SMA has one quirk of its own. When a large old candle leaves the window, the line shifts even if today's price did nothing. A spike 20 candles ago can make a 20-period SMA move today. The EMA has no window edge, so it does not do this.
+
+## Faster also means more false turns
+
+Reacting sooner has a cost. An EMA also bends toward moves that turn out to be noise, and crypto has plenty of those. On a choppy chart, price crosses a short EMA back and forth many times. An SMA of the same length is crossed less often, and later.
+The period matters more than the type. A 10-period SMA is far quicker than a 50-period EMA. Shorter averages hug the price. Longer ones show the broad direction and lag well behind turns. Every moving average describes where price has been.
+
+## Common periods and what they cover in crypto
+
+Popular settings include 9, 12, 20, 26, 50, 100 and 200. Many of them come from stock charts, where a week has five trading days. Crypto trades all seven. A 200-day average covers 40 weeks of stock trading and under 29 weeks of crypto. A 20-day average is about a month of stock sessions and just under three weeks of crypto.
+The arithmetic is the same on any chart. The calendar time behind it is shorter in crypto, which is worth knowing before borrowing a rule of thumb from another market.
+
+## Which one to use
+
+There is no winner. The two lines answer slightly different questions. The SMA is the true average price over the window, which is why Bollinger Bands are built on it. The EMA is a running estimate that leans toward the present, which is why MACD is built on it.
+Many people put both on a chart, or two lengths of the same type, and watch where they cross. The guide on moving average crossovers covers what a cross means and how such a rule can be checked against past prices.
+
+## Moving averages on a phone chart
+
+Crypto-TA has both lines in the Trend group of its indicators for crypto charts. Each starts at 20 periods and can be set from 2 to 50, so a 200-period average is not available. You can show one SMA and one EMA together and give each its own color. There is also an EMA ribbon, which draws eight EMAs from 20 to 55 periods at once, and Hull, Kaufman and zero-lag averages if you want to compare other types.
+
+## Common questions
+
+- Is EMA more accurate than SMA? No. Both are averages of past closes. The EMA follows recent price more closely and the SMA is smoother.
+- What is the 200-day moving average in crypto? The average of the last 200 daily closes. Because crypto trades every day, that is 200 calendar days, about six and a half months.
+- Why does the same EMA differ between two apps? An EMA depends on every candle before it, so the amount of history loaded and the exchange the candles come from both change it slightly. The difference shrinks as more history is included.
+- Can a moving average predict the price? No. It only smooths what has already happened and always trails the current price.
+
+---
+
+# Which time frame to look at on a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/best-time-frame-crypto-charts/
+
+No time frame is best for everyone. Pick the period that matches how long you care about a move: minutes for the next hour, hours for the next few days, days and weeks for the long run. Then check one longer period for context, because a trend on a short chart is often a small wiggle on a longer one.
+
+## What a time frame changes
+
+The time frame, or time period, is how much time each candle covers. On a 15-minute chart a day is 96 candles. On a 4-hour chart it is 6. On a daily chart it is one.
+The price history is the same and the picture is different. Short periods show every twitch, and most of those twitches mean nothing. Long periods hide the detail and show the larger swings. Indicators change too, because they count candles. RSI(14) covers three and a half hours on a 15-minute chart and two weeks on a daily one.
+
+## Match the period to your question
+
+- 1m to 15m: what price is doing right now. Very noisy, and fees and spreads are large compared with the moves.
+- 1h to 4h: the last few days to weeks. A common middle ground.
+- 1D: the last several months. Each candle is a full day, so one bad hour matters less.
+- 3D and 1W: the long view, across months and years.
+If you check prices once a day, a 5-minute chart mostly shows movement you were never going to act on. If you are watching a move unfold this afternoon, a weekly chart will not show it.
+
+## Look at more than one
+
+A common habit is to read two or three periods together: a longer one for the general direction and a shorter one for detail. A coin can be falling on the 15-minute chart while it rises on the daily. Both are true. They describe different stretches of time.
+A usual rule of thumb is to space the periods four to six times apart, for example 1 hour, 4 hours and 1 day, so each chart adds something the last one did not. When two periods disagree, that is information about the market. No rule says which one wins.
+
+## Crypto has no close, so candles need a cut-off
+
+Stock charts have a session. Crypto trades 24 hours a day, seven days a week, so daily and weekly candles are cut at an agreed time. Most charts use midnight UTC for the day and Monday for the week. That is afternoon or evening in the Americas and morning in East Asia, so the daily close may fall in the middle of your day.
+A platform that uses another cut-off draws different daily candles and different daily indicator values. The same goes for 4-hour candles, which usually start at 00:00, 04:00, 08:00 UTC and so on. Check this before comparing two charts.
+
+## An unfinished candle is not a signal
+
+The newest candle keeps changing until its period ends, and any indicator calculated from it changes too. A moving average cross or an RSI reading that appears mid-candle can vanish by the close.
+This matters more on long periods. A weekly candle is unfinished for seven days. Most written rules, and most backtests, judge a candle only once it has closed. The guide on reading candlesticks explains what is inside each candle.
+
+## Switching periods on a phone
+
+Crypto-TA is a candlestick chart app for crypto with 13 periods: 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 6h, 12h, 1D, 3D and 1W. Five of them, 15m, 1h, 4h, 1D and 1W, are one-tap buttons above the chart, and the others are under More. Your indicators stay on when you switch, so you can compare the same setup across periods. Daily candles start at midnight UTC and weekly candles on Monday.
+
+## Common questions
+
+- What time frame is best for beginners? Longer periods such as 4 hours or 1 day are easier to read, because each candle smooths out more noise. Easier to read does not mean more predictive.
+- When does the weekly candle close in crypto? On most charts the week runs Monday to Sunday in UTC, so the weekly candle closes at midnight UTC at the end of Sunday.
+- Do indicators work better on higher time frames? Nobody can promise that. Longer periods produce fewer readings and less noise, and each reading also arrives later.
+- Why does my daily candle look different on another site? The other site may cut the day at a different hour or use prices from a different exchange.
+
+---
+
+# What backtesting is, and what it cannot tell you
+
+URL: https://backflippedstudios.com/crypto-ta/guides/what-is-backtesting-crypto/
+
+Backtesting means applying a fixed trading rule to past price data and adding up what would have happened. It shows how the rule behaved on that stretch of history, including how often it traded and how deep its losses went. It cannot show how the rule will do next, because past results do not predict future ones.
+
+## How a backtest works
+
+A backtest needs three things: price history, a rule with no room for judgement, and assumptions about how orders are filled. The rule might be "buy when RSI crosses below 30, sell when it crosses above 70". A program walks through the candles from oldest to newest, checks the rule at each one and records a pretend trade whenever it fires.
+At the end it reports the result, usually next to buy and hold, which is what you would have had by buying at the start and doing nothing. A rule that made 20% looks different once you see that the coin itself rose 60% over the same candles.
+
+## The numbers a backtest reports
+
+- Return: the percentage gained or lost over the whole test
+- Buy and hold: the return from simply holding over the same candles
+- Number of trades: how often the rule fired. A result built on three trades says very little.
+- Max drawdown: the largest fall from a peak in the account's value to a later low. A rule that ended up 30% may have been down 50% on the way.
+- Win rate: the share of trades that closed at a gain. A high win rate can still lose money if the losses are bigger than the wins.
+
+## Assumptions that change the result
+
+Small choices inside a test move the result a lot.
+- Fill price: a rule judged on a candle's close cannot also trade at that close. A fair test fills at the next candle's open.
+- Fees: every buy and sell costs something. A rule that trades often can lose its whole gain to fees.
+- Slippage: real orders in a fast market fill at worse prices than a chart suggests. Many tests ignore this.
+- Position size: putting the whole balance into every trade gives different results from risking a fixed part.
+Before trusting a number, find out which of these the test included.
+
+## Why a good backtest proves little
+
+A test covers one stretch of history. A rule that buys dips looks clever through a long rally and terrible through a long decline, and crypto has had both. Change the coin, the time period or the start date and the ranking of strategies often flips.
+Testing many rules and keeping the best one is a trap of its own, called overfitting. Given enough tries, some rule will fit the past by luck. There is also survivorship bias: a test on today's top coins leaves out the coins that collapsed and dropped off the list. Past results do not predict future results.
+
+## What backtesting is good for
+
+A backtest is better at showing a rule's weaknesses than at proving its strengths. It shows how often the rule trades, how long it sits in losing positions and how it behaves in a sideways market. Seeing each trade marked on the chart teaches more than the final percentage does.
+It is also a way to learn what an indicator does. Watching where a moving average crossover fires on real candles makes its lag easy to see. Treat the output as a description of the past and as education. It is neither advice nor a forecast.
+
+## Trying a backtest without code
+
+Backtests are usually run with code or desktop software. Crypto-TA is a phone charting app that can backtest a crypto strategy with one tap. It runs six preset rules, based on RSI, moving average and MACD crosses and Bollinger Bands, against the candles on your chart and ranks them next to buy and hold.
+Rules are judged on the close and fill at the next open, and the current version lets you set a fee per trade. Slippage is not modeled, the rules cannot be edited, and the results describe past prices only.
+
+## Common questions
+
+- How much history does a backtest need? More trades and more varied market conditions make a result less likely to be luck. A test with a handful of trades, or one that only covers a rally, tells you very little.
+- What is the difference between backtesting and paper trading? Backtesting replays a rule on past data in seconds. Paper trading follows a rule in real time with pretend money, so it is slow but cannot peek at the future.
+- Why does a strategy beat buy and hold on one coin and lose on another? Each coin's history is different. A rule that suits one price path often fails on another, which is a sign the result came from that path more than from the rule.
+- Can a backtest include trading fees? Yes, and it should. Fees are charged on every buy and sell, so they matter most for rules that trade often.
+
+---
+
+# Moving average crossovers: what they are and how they are tested
+
+URL: https://backflippedstudios.com/crypto-ta/guides/moving-average-crossover-explained/
+
+A moving average crossover happens when a short-period average of price crosses a longer-period one. The short average rising above the long one means recent prices are higher than the longer-run average, and a cross below means the reverse. It is a simple, late summary of a move that has already begun, and testing it on past candles shows how late.
+
+## What a crossover is
+
+Put two moving averages on a chart, one fast and one slow, for example 9 and 26 periods. The fast line follows price closely. The slow line trails behind. When price has been rising for a while, the fast line climbs above the slow one. When it has been falling, the fast line drops below.
+The cross itself is the candle where the order of the two lines flips. A crossover rule turns this into instructions: buy when the fast line crosses above, sell when it crosses back below. The averages can be simple or exponential, and the type changes how quickly they cross.
+
+## Golden cross and death cross
+
+A golden cross is the name for the 50-period average crossing above the 200-period average, normally on a daily chart. A death cross is the 50 crossing below the 200. Headlines about Bitcoin often mention them.
+The names sound decisive, yet these are the slowest crossovers in common use. A 200-day average takes months to turn, so by the time the lines cross, the price has usually moved a long way from its low or its high. Some crosses have been followed by long trends and others by quick reversals. Either way, the cross itself is a record of past prices.
+
+## Why crossovers lag and whipsaw
+
+Both lines are averages of past closes, so a cross can only appear after price has already turned. Shorter periods cut the delay and add false alarms. Longer periods do the opposite.
+The bigger problem is a sideways market. When price drifts in a range, the two lines sit close together and cross back and forth. Each cross triggers a trade, and each trade is closed at a small loss a few candles later. This is called a whipsaw. Crypto adds sudden spikes that can drag a fast average across a slow one for a few candles and then back.
+
+## How a crossover rule is tested, step by step
+
+A backtest of a crossover follows the same steps every time.
+- Calculate both averages for every candle in the history.
+- Skip the first candles, until the slow average has a full window behind it.
+- At each candle's close, check whether the fast line has crossed the slow one.
+- If it crossed up and no position is open, buy at the next candle's open. If it crossed down while holding, sell at the next open.
+- Take a fee off every buy and sell.
+- At the end, compare the result with buying and holding over the same candles.
+Filling at the next open matters. A test that trades at the same close that produced the signal uses a price nobody could have acted on.
+
+## What the test usually shows
+
+Results depend heavily on the stretch of history. Through a long, steady trend a crossover rule tends to stay in for most of the move. Through a choppy range it trades often and loses a little each time, and fees make that worse.
+Look at the number of trades and the largest drawdown as well as the return, and at how the rule compares with buy and hold. Then change the coin or the time period and run it again. If the result swings widely, it depended on one price path. Past results do not predict future ones. For more on these numbers, see what backtesting can and cannot show.
+
+## Testing a crossover on your phone
+
+Crypto-TA has a strategy backtest for crypto charts with three crossover presets: SMA 9/26, EMA 12/26, and SMA 9/26 with a 5% stop loss. They follow the steps above on the candles loaded on your chart, and Show trades on chart marks every entry and exit so you can see the whipsaws.
+The periods are fixed. The app's own SMA and EMA lines go up to 50 periods, so the 50/200 golden cross cannot be drawn or tested in it. Backtest results cover past prices only and do not predict future ones.
+
+## Common questions
+
+- Is a golden cross bullish? It shows that the 50-period average has risen above the 200-period average, which means prices over the last 50 candles were higher than over the last 200. It does not guarantee the rise continues.
+- Which moving averages are used for crossovers? Common pairs are 9 and 26, 12 and 26, 20 and 50, and 50 and 200. Shorter pairs cross more often and reverse more often.
+- Does a death cross mean the price will crash? No. It means the 50-period average has fallen below the 200-period one after a decline that has already happened. What follows has varied.
+- Should a crossover use SMA or EMA? EMAs cross sooner and give more false crosses. SMAs cross later and less often. Neither has been shown to be reliably better.
+
+---
+
+# How to calculate pivot points for a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-calculate-crypto-pivot-points/
+
+A pivot point is the average of the previous period's high, low and close: P = (high + low + close) / 3. Support and resistance levels are then worked out from P and the previous range. In crypto the tricky part is deciding where the previous day ends, since the market never closes.
+
+## The classic pivot point formulas
+
+Take the high (H), low (L) and close (C) of the period that just ended, usually the previous day.
+- P = (H + L + C) / 3
+- R1 = 2 × P − L
+- S1 = 2 × P − H
+- R2 = P + (H − L)
+- S2 = P − (H − L)
+- R3 = H + 2 × (P − L)
+- S3 = L − 2 × (H − P)
+R stands for resistance, above the pivot. S stands for support, below it. The levels stay fixed for the whole of the current period and are recalculated when the next one begins.
+
+## A worked example
+
+Say Bitcoin's previous day had a high of 62,000, a low of 58,000 and a close of 60,500.
+- P = (62,000 + 58,000 + 60,500) / 3 = 60,166.67
+- R1 = 2 × 60,166.67 − 58,000 = 62,333.33
+- S1 = 2 × 60,166.67 − 62,000 = 58,333.33
+- R2 = 60,166.67 + 4,000 = 64,166.67
+- S2 = 60,166.67 − 4,000 = 56,166.67
+The wider yesterday's range, the further apart today's levels sit. After a quiet day they bunch together. After a wild one they spread out, sometimes beyond any price the coin reaches.
+
+## Which close counts on a 24/7 market
+
+Stock and futures traders use the session's official high, low and close. Crypto has no session, so "the previous day" depends on where you cut it. The common choice is the UTC day, from midnight to midnight. A chart that cuts the day at another hour gets a different high, low and close, and so different pivots.
+The exchange matters too. Highs and lows are the tips of wicks, and wicks differ from one exchange to another. Two honest charts can show pivot levels for the same coin that are a little apart.
+
+## Daily, weekly and other variants
+
+Daily pivots, from the previous day, are usually drawn on short time periods. Weekly pivots, from the previous week's high, low and close, suit longer charts. Monthly pivots exist as well.
+Other formulas use the same inputs. Fibonacci pivots keep the same P and place levels at 0.382, 0.618 and 1.0 times the previous range above and below it. DeMark pivots give extra weight to the high, the low or the close, depending on whether the previous period closed above or below its open, and produce one resistance and one support.
+
+## What pivot levels can and cannot tell you
+
+Pivot levels are arithmetic on yesterday's prices. They are fixed in advance, which makes them easy to share, and some traders watch them for that reason. Price sometimes pauses near one and sometimes runs straight through.
+A simple reading is that price above P is trading above the previous period's average, and price below P is under it. Beyond that, the levels are reference lines. Nothing makes a market respect them, and a level that held once may not hold again.
+
+## Letting an app draw them
+
+You can do the sums by hand each day, or let a chart do them. Crypto-TA is a crypto pivot points app that calculates classic, DeMark and Fibonacci levels and draws them across the candles. It uses the previous UTC day on charts shorter than 2 hours and the previous week on the 2-hour chart and longer, and you cannot switch between the two yourself. A long-press shows each level's value, which you can check against your own calculation.
+
+## Step by step
+
+1. Find the previous period's high, low and close Use the previous UTC day for daily pivots or the previous week for weekly ones, from the exchange you follow.
+2. Calculate the pivot Add the high, the low and the close, then divide by 3.
+3. Calculate R1 and S1 R1 is twice the pivot minus the low. S1 is twice the pivot minus the high.
+4. Calculate R2 and S2 Add the high-to-low range to the pivot for R2 and subtract it for S2.
+5. Start again when the period ends The levels hold for the current day or week, then are recalculated from the new high, low and close.
+
+## Common questions
+
+- What is the difference between a pivot point and support and resistance? A pivot point is one specific formula that produces levels. Support and resistance are general terms for any price area where a market has stalled before.
+- Are pivot points accurate in crypto? They are exact as arithmetic, but whether price reacts to them varies from day to day.
+- Why are my pivot points different from another site's? The other site may cut the day at a different hour, use a different exchange's prices or use weekly instead of daily data.
+- What are Camarilla and Woodie pivots? They are other pivot formulas built from the same previous-period prices, with different weights and multipliers.
+
+---
+
+# How crypto price alerts work and why they can be late
+
+URL: https://backflippedstudios.com/crypto-ta/guides/why-crypto-price-alerts-are-late/
+
+A price alert is a repeated check: something compares the latest price with your level and sends a notification once it is crossed. That check runs either on a company's server or on your own phone, on a schedule. Alerts arrive late when the check runs rarely, when the phone holds back background work, or when the price source differs from the one you watch.
+
+## Two ways an alert can be built
+
+Server-side alerts. Your level is stored on the provider's servers. They watch prices continuously and send a push notification through Apple or Google when your level is hit. These can be fast, and they work when the app is closed. They need your device, and often an account, to be registered with the provider.
+On-device alerts. Your level stays on your phone. The app wakes up now and then, fetches the price and shows a local notification if the level was crossed. Nothing about you is stored elsewhere, but the phone's operating system decides how often the app may wake.
+
+## Why an alert arrives late
+
+- The check interval. A price that crosses your level just after a check waits for the next one.
+- Background limits. Android runs repeating background jobs no more often than about every 15 minutes, and delays them further to save battery. iOS decides for itself when an app may run in the background.
+- Battery saver and no signal. Low power modes and a missing connection both pause checks.
+- Notification settings. A focus mode or a muted app can hide an alert that did fire.
+- Push delivery. Even server alerts pass through a push service, which is usually quick but not guaranteed.
+
+## The price in the alert may not be your exchange's price
+
+Crypto has no single price. Each exchange has its own, and data sites publish an average across many. An alert set at 60,000 on an averaged price can fire a little before or after your exchange prints 60,000, or not at all if only one exchange touched it. The guide on why prices differ between exchanges explains the gaps.
+Find out which price your alert app uses, and in which currency. A dollar alert on a coin you watch against BTC measures something different.
+
+## Spikes that come and go between checks
+
+Crypto trades around the clock and can move several percent in minutes. A wick that crosses your level and comes back before the next check leaves nothing to detect. A scheduled check only sees the price at the moment it runs.
+This is the main trade-off with on-device alerts. They need no account and share nothing, and a short spike at 3 a.m. may pass unseen. Server-side alerts that watch every trade catch more of these, and can still be delayed on the way to your phone.
+
+## How to make alerts more dependable
+
+- Allow notifications for the app, and let it through any focus mode you use overnight.
+- Turn off battery restrictions for the app if your phone has them.
+- Set the level slightly before the price you care about, to leave room for delay.
+- Open the app now and then. Many apps check more often while they are on screen.
+- Use a second source for anything that matters.
+An alert only tells you something. It does not act for you, and no app can promise that it arrives on time.
+
+## How one on-device alert app does it
+
+Crypto-TA is a crypto price alert app with no account, and it uses the on-device approach. Alerts are saved on your phone. While the app is open it checks them about once a minute. In the background, Android schedules a check roughly every 15 minutes while the phone is online, and iOS runs checks when it chooses.
+Alerts are set in US dollars, are checked against CoinGecko prices and fire once. A short spike between checks can be missed, so treat them as a convenience.
+
+## Common questions
+
+- Why did my price alert not go off at all? The most common causes are notifications switched off, a battery setting that stopped background checks, or a spike that reversed before the next check.
+- Are price alerts real time? Rarely. Server-side alerts can be close to real time. Alerts checked on the phone follow a schedule and can lag by minutes or more.
+- Do price alerts work when the app is closed? Server-side ones do. On-device ones rely on background checks that the operating system allows, which are less frequent and can be paused.
+- Can I rely on a price alert for something time-critical? No. Any alert can be late or missed. Treat alerts as a convenience and keep a second way of checking.
+
+---
+
+# What market cap rank means in crypto
+
+URL: https://backflippedstudios.com/crypto-ta/guides/what-market-cap-rank-means/
+
+Market cap is a coin's price multiplied by its circulating supply, the number of coins available to trade. Market cap rank is the coin's position when all coins are sorted by that figure, so rank 1 is the largest. It measures size on paper and says nothing certain about quality, safety or how easy the coin is to sell.
+
+## How market cap is calculated
+
+Market cap = price × circulating supply. A coin priced at $2 with 50 billion coins in circulation has a market cap of $100 billion. A coin priced at $3,000 with 120 million coins has a market cap of $360 billion.
+This is why the price of a single coin tells you little. A low unit price mostly reflects how many units the total is split into, and a $2 coin can be a very large one. Comparing market caps puts coins with very different unit prices on one scale.
+
+## What the rank number means
+
+Data sites sort every coin they track by market cap and number the list. Bitcoin has long held rank 1. Lower down, positions change constantly, because every price move changes every market cap.
+A coin can climb the ranking without its price rising, if the coins above it fall more. Its rank can also change when a site revises its supply figure. A rank is a position relative to other coins at one moment, and it carries no judgement about the coin.
+
+## Circulating, total and max supply
+
+- Circulating supply: coins that exist and can be traded now. This is the figure used for market cap.
+- Total supply: all coins that exist, including ones that are locked or held back.
+- Max supply: the most that will ever exist, if the coin has a cap. Bitcoin's is 21 million.
+Multiplying the price by the larger supply gives the fully diluted valuation. When only a small part of a coin's supply circulates, its market cap can look modest while far more coins wait to be released. Circulating supply is an estimate, and data sites do not always agree on it.
+
+## What market cap does not tell you
+
+Market cap is the latest price applied to every coin, including coins that have not moved in years. Nobody paid that total in, and nobody could take it out. If holders tried to sell a large share, the price would fall long before they finished.
+For a thinly traded coin, a few small trades at a high price can produce a large market cap, which is why trading volume is worth reading alongside it. The ranking also mixes different things. Stablecoins and wrapped versions of other coins sit in the same list as everything else.
+
+## How people use the ranking
+
+The ranking is mainly a way to sort a very long list. Large-cap coins near the top generally have more trading and a longer history. Small-cap coins further down generally move more sharply in both directions. These are tendencies, and plenty of coins break them.
+A top 100 or top 250 cut-off is a filter for attention. Coins enter and leave such lists all the time, and a place on one is no recommendation.
+
+## Seeing rank and market cap on a phone
+
+Crypto-TA has a crypto market cap list on its Markets tab: the top 250 coins, largest first, using CoinGecko's figures. Each row shows the market cap in short form, the price, the 24-hour change and a 7-day trend line. Long-press a coin for a card with its rank, market cap, 24-hour volume and supply.
+The supply on that card is the total supply when the data includes one, so price times that number can come out higher than the market cap shown.
+
+## Common questions
+
+- Is a higher market cap rank better? A higher rank means a larger market cap and nothing else. Large coins have failed and small ones have grown, so rank is no measure of quality.
+- Why does the same coin have a different rank on two sites? Sites use different supply estimates, different price sources and sometimes different rules about which coins to list.
+- Does a low price mean a coin has more room to grow? No. The price per coin depends on how many coins exist. A coin at one cent with a huge supply can already have a large market cap.
+- How often does market cap rank change? Continuously, since it follows prices. Near the top the order is fairly stable from day to day. Further down, coins swap places often.
+
+---
+
+# Why crypto prices differ between exchanges and apps
+
+URL: https://backflippedstudios.com/crypto-ta/guides/why-crypto-prices-differ-between-exchanges/
+
+There is no official price for Bitcoin or any other coin. Every exchange has its own order book, and its price is simply the last trade made there. Traders who buy on one exchange and sell on another keep the prices close, while fees, delays and different quote currencies stop them from matching exactly.
+
+## Each exchange is its own market
+
+A stock usually has a primary listing and an official closing price. A coin trades on many separate exchanges at once, around the clock. On each one, buyers and sellers post orders, and the price you see is the most recent trade between them.
+A large order on one exchange moves the price there first. Other exchanges follow within moments as traders react, and for a short time the prices differ. Busy exchanges with deep order books stay close together. Small ones with few orders drift further and move in bigger jumps.
+
+## What keeps prices close, and what stops them matching
+
+If Bitcoin is cheaper on one exchange than on another, a trader can buy on the first and sell on the second. This is called arbitrage, and it pulls the two prices together.
+It does not close the gap completely. Trading fees, withdrawal fees and the time it takes to move coins or money all eat into the profit, so small gaps are left alone. When markets move fast or an exchange pauses withdrawals, gaps can widen. Local rules that make it hard to move money in or out of a country can keep a price difference in place for a long time.
+
+## USD, USDT and USDC are different pairs
+
+Many charts that look like dollar prices are quoted in a stablecoin. BTC/USD, BTC/USDT and BTC/USDC are three separate markets with three prices. A stablecoin aims to be worth one dollar and usually trades very close to it, and that small difference carries into the pair.
+Pairs quoted in another coin, such as ETH/BTC, are separate markets again. The guide on charts priced in BTC explains how to read them.
+
+## What price trackers show
+
+Sites and apps that list one price per coin usually combine many exchanges into an average, often weighted by trading volume. That number is useful as a summary, and nobody trades at it. It can sit between exchange prices, and it updates on the tracker's own schedule.
+So three screens can show three prices at once: the exchange where you trade, a chart app that uses another exchange, and a tracker's average. All three can be right.
+
+## What this does to charts and indicators
+
+The differences are largest at the extremes. During a sudden move, one exchange may print a long wick that others never reach. Highs and lows therefore vary between charts more than closes do.
+Anything built from those prices varies too. Pivot points use the previous high and low. An alert level may be touched on one exchange and missed on another. Indicators based on closes, such as moving averages and RSI, usually agree closely. Volume differs most of all, because each exchange only counts its own trades. When you compare two charts, check the source and the pair first.
+
+## Check which source your chart uses
+
+A good chart names its data source. Crypto-TA, a candlestick chart app for crypto, shows the source at the top right of the chart. When Coinbase lists the pair, the candles and the live price come from Coinbase. Otherwise the chart is built from CoinGecko data.
+Its Markets list and price alerts use CoinGecko prices, so they can differ slightly from a Coinbase chart of the same coin. Either source can be delayed or briefly unavailable, so don't rely on the app as your only source of prices.
+
+## Common questions
+
+- Which Bitcoin price is the real one? None is more real than the others. The price that matters to you is the one on the exchange where you actually trade.
+- How big is the difference usually? Between large exchanges it is usually very small. It grows during fast moves and on small or regional exchanges.
+- Why does my chart app show a different price from my exchange? The app probably uses another exchange or an average of several, and it may refresh less often.
+- Do daily candles close at the same time on every exchange? Most use midnight UTC, but not all. A different cut-off gives a different daily open, high, low and close.
+
+---
+
+# BTC pair vs USD pair: reading a chart priced in Bitcoin
+
+URL: https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/
+
+A USD pair shows how many dollars one coin costs. A BTC pair, such as ETH/BTC, shows how many bitcoin one coin costs, so it rises only when the coin does better than Bitcoin and falls when it does worse. The two charts of the same coin can point in opposite directions and both be correct.
+
+## How a trading pair is written
+
+A pair has two parts. The first is the base, the thing being priced. The second is the quote, the unit it is priced in. ETH/USD at 3,000 means one ether costs 3,000 dollars. ETH/BTC at 0.05 means one ether costs 0.05 bitcoin.
+Prices in BTC are often small decimals, because most coins are worth far less than one bitcoin. Very small values are sometimes given in satoshis. One satoshi is 0.00000001 BTC, a hundred-millionth of a bitcoin.
+
+## What a BTC pair chart shows
+
+A BTC pair is a ratio of two dollar prices: ETH/BTC equals ETH/USD divided by BTC/USD. The chart moves when either side moves.
+- ETH up 5% in dollars while BTC is up 10%: ETH/BTC falls about 4.5%.
+- ETH down 10% while BTC is down 20%: ETH/BTC rises 12.5%.
+- Both up 8%: ETH/BTC is flat.
+So a rising BTC pair means the coin is outperforming Bitcoin. It does not mean the coin is gaining in dollars. In the second example the BTC chart goes up while the holder has lost money in dollar terms.
+
+## Why people look at BTC pairs
+
+Most coins tend to move with Bitcoin. When Bitcoin jumps, a dollar chart of almost any coin jumps too, which makes it hard to see what the coin did by itself. Pricing the coin in BTC takes Bitcoin's move out of the picture. What is left is the coin's strength relative to Bitcoin.
+Someone who measures their holdings in bitcoin uses the BTC pair as their main chart, because it answers their question directly: would holding this coin have left them with more bitcoin, or less. ETH pairs work the same way, with ether as the yardstick.
+
+## Indicators on a BTC pair
+
+Indicators do not care what the quote currency is. RSI, moving averages and Bollinger Bands are calculated from the pair's own candles, so on ETH/BTC they describe the ratio. An RSI above 70 on the BTC pair says the coin has been gaining on Bitcoin strongly. The same coin's dollar RSI can be at 40 at that moment.
+Values in price units, such as MACD, will be tiny on a BTC pair because the prices are tiny. That is normal and does not mean the indicator is broken.
+
+## Where BTC pair charts mislead
+
+Many coins trade mostly against dollars or stablecoins, and their BTC markets are thin or missing. Candles from a thin market have odd wicks and stretches with no trades. Some charts get around this by calculating a BTC price from two dollar prices, which gives a smooth line that no one actually traded.
+A BTC pair also hides the market's overall direction. A coin can hold steady against Bitcoin while both lose half their dollar value. Read the BTC pair for relative strength and the USD pair for what a holding is worth, and check which exchange or data source the candles come from.
+
+## Switching a chart between USD, BTC and ETH
+
+Crypto-TA is a crypto candlestick chart app with a Priced in control in its coin picker. Tap the pair name at the top of the chart, choose a coin, and pick USD, BTC or ETH. Your indicators stay on, so you can compare the same setup on both versions of the chart.
+The source of the candles is named at the top right of the chart. The Markets list and price alerts are in US dollars only.
+
+## Common questions
+
+- Is it better to watch the BTC pair or the USD pair? They answer different questions. The USD pair shows what the coin is worth in dollars. The BTC pair shows whether it is doing better or worse than Bitcoin.
+- Why is ETH/BTC falling when ETH is going up? Because Bitcoin is going up faster. The pair falls whenever ether gains less, or loses more, than Bitcoin over the same time.
+- What does Bitcoin dominance have to do with BTC pairs? Bitcoin dominance is Bitcoin's share of the total crypto market cap. When many coins fall against BTC at once, dominance tends to rise.
+- Can every coin be charted against BTC? Not always from real trades. Smaller coins often have no active BTC market, and a chart may show a calculated ratio instead.
+
+---
+
+# How to read the Ichimoku cloud on a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/
+
+The Ichimoku cloud is five lines drawn from the midpoints of recent highs and lows, plus the closing price shifted back in time. Two of the lines are drawn ahead of the latest candle, and the space between them is the cloud. Price above the cloud is read as an uptrend and price below it as a downtrend, with the usual delay of anything built from past prices.
+
+## The five lines
+
+- Conversion line (Tenkan-sen): the midpoint of the highest high and lowest low of the last 9 candles
+- Base line (Kijun-sen): the same midpoint over the last 26 candles
+- Leading span A (Senkou A): the average of the conversion and base lines, drawn 26 candles ahead
+- Leading span B (Senkou B): the midpoint of the last 52 candles, drawn 26 candles ahead
+- Lagging span (Chikou): the close, drawn 26 candles back
+A midpoint here is (highest high + lowest low) / 2. Unlike a moving average, it only changes when a new high or low enters or leaves the window, so the lines often run flat.
+
+## How to read the cloud
+
+The cloud is the band between leading span A and leading span B. The usual reading is simple. Price above the cloud means the market has been trending up. Price below means it has been trending down. Price inside the cloud means no clear trend.
+A thick cloud shows that the short and long midpoints are far apart, which happens after a strong move. A thin cloud shows they are close. Many charts color the cloud green when span A is above span B and red when it is below. Where the two spans cross, the cloud twists.
+
+## The conversion and base lines
+
+These two behave like a fast and a slow moving average. The conversion line stays near the price. The base line is slower and is often treated as a middle reference for the last 26 candles. When the conversion line crosses above the base line, recent trading has been higher than the longer window. A cross below says the opposite.
+Like any moving average crossover, this arrives after the move has started and flips back and forth in a sideways market. Readers who use it usually also check where price sits relative to the cloud.
+
+## Why two lines sit in the future
+
+The leading spans are drawn 26 candles to the right of the latest candle. This looks like a forecast and is not one. Every value in the cloud is calculated from candles that have already closed, then moved along the time axis. The cloud ahead of price shows where today's midpoints will be plotted, whatever the price does in the meantime.
+The lagging span goes the other way. It is today's close drawn 26 candles back, so you can compare the current price with the candles of that time.
+
+## Settings for a market that never closes
+
+The standard settings are 9, 26 and 52, with a shift of 26. They are often explained as a week and a half, a month and two months of a six-day trading week. Crypto trades seven days a week, so some traders switch to 10, 30, 60 or to 20, 60, 120. Many others keep the defaults, which is what most published charts use.
+No setting has been shown to be better. Changing the numbers changes when the lines turn and how wide the cloud is. Whatever you pick, the indicator needs a lot of history. The 52-candle span cannot be drawn until 52 candles exist.
+
+## Ichimoku on a phone chart
+
+Crypto-TA includes Ichimoku Cloud in the Trend group of its crypto chart indicators. It draws the five lines on the candles in separate colors you can change, with the two leading spans placed ahead of the latest candle. The space between the spans is not shaded.
+The four periods start at 9, 26, 52 and 26. The first two and the shift go up to 50 and the leading period up to 70, so 10, 30, 60 fits and 20, 60, 120 does not. A chart needs at least 52 candles before the lines appear.
+
+## Common questions
+
+- Is the Ichimoku cloud good for crypto? It is widely used on crypto charts and gives a lot of information at a glance. Like other trend tools it lags, and it is hard to read in sideways markets.
+- What does a cloud twist mean? Leading span A and leading span B have crossed, so the short and long midpoints have swapped order. It marks a change that has already happened in the underlying prices.
+- Which time frame suits Ichimoku? It is most often shown on 4-hour, daily and weekly charts. On very short periods the lines react to noise.
+- Does the cloud act as support and resistance? Some traders treat the cloud's edges as areas to watch. They are calculated from past highs and lows, and price is free to ignore them.
+
+---
+
+# How to read volume on a crypto chart
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/
+
+Volume is the amount of a coin that changed hands during a candle, drawn as a bar under the price. Tall bars mean heavy trading in that period and short bars mean light trading. On a crypto chart the bars normally count trades on one exchange only, which is the first thing to know before reading anything into them.
+
+## What a volume bar shows
+
+Each bar lines up with the candle above it and shows how much was traded while that candle formed. The bar's color usually copies the candle: green if the candle closed at or above its open, red if it closed lower. The color says nothing about who was buying or selling. Every trade has a buyer and a seller.
+Check the unit. Some charts count coins, so 1,200 on a Bitcoin chart means 1,200 BTC. Others convert to dollars. The 24 hourly bars of a day add up to that day's bar on the daily chart.
+
+## Reading volume with price
+
+Volume is read as a measure of participation. A large price move on high volume involved a lot of trading. The same move on low volume involved little, and thin markets move easily in both directions.
+Compare a bar with its neighbours and with the same hour on other days. Its absolute size means little alone. A common observation is that volume swells during sharp moves and fades while price drifts. That describes activity. It does not tell you whether a move will continue, and plenty of high-volume moves reverse.
+
+## Chart volume and 24h volume are different numbers
+
+The 24h volume on a market list is usually a rolling total in dollars, across many exchanges, over the last 24 hours. The bars on a chart usually come from a single exchange and a single pair. The two will not match, and they are not meant to.
+Because crypto trades around the clock, a 24-hour total has no fixed start. It rolls forward continuously, so it can change even while trading is steady, as a busy hour from yesterday drops out of the window.
+
+## On Balance Volume and other volume indicators
+
+Volume indicators combine the bars with price.
+- On Balance Volume (OBV) is a running total. It adds a candle's volume when the close is higher than the previous close and subtracts it when the close is lower. Only its direction matters. The number itself depends on where the chart's history starts.
+- Chaikin Money Flow weights each candle's volume by where the close sits between the high and the low, then averages over a period such as 20 candles.
+- Accumulation/Distribution keeps a running total of the same weighted volume.
+All three inherit whatever is wrong with the volume data underneath.
+
+## Where crypto volume misleads
+
+Volume is specific to each exchange. A quiet bar on your chart may be a busy period elsewhere. Totals across all exchanges are estimates, and reported volume on some venues has been inflated by wash trading, where the same party trades with itself.
+Data sources also differ in what they provide. Some supply true per-candle volume. Others supply only a rolling 24-hour figure, and a chart built from that shows smooth bars that do not belong to single candles. Knowing where a chart's data comes from matters more for volume than for price.
+
+## Volume on a phone chart
+
+In Crypto-TA, Volume Bars is one of the indicators you can add to a crypto chart, in the Volume group with On Balance Volume, Chaikin Money Flow and Accumulation/Distribution. Bars are colored by candle direction, and a long-press shows the exact volume of a candle.
+When the chart's source is Coinbase, the bars are that exchange's volume for the pair. When the source is CoinGecko, each bar is a rolling 24-hour volume, so read the bars and the indicators built on them with care. The Markets tab shows a coin's 24h volume in dollars on its details card.
+
+## Common questions
+
+- What is a good 24h volume for a coin? There is no threshold. Higher volume generally means it is easier to trade without moving the price, so compare it with the coin's market cap and with its own usual level.
+- Does high volume mean the price will go up? No. Volume counts trades, and every trade has both a buyer and a seller. High volume appears in rallies and in sell-offs.
+- Why is the volume on my chart lower than on a price tracker? Your chart probably shows one exchange and one pair. Trackers add up many exchanges and pairs.
+- Is OBV different on different charts? Yes. Its value depends on the first candle of the loaded history and on the exchange's volume, so compare its direction and ignore the number.

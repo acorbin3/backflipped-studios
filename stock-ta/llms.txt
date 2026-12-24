@@ -1,0 +1,116 @@
+# Stock-TA
+
+> Stock charts with 57 technical indicators, strategy backtests and price alerts.
+
+Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no account and no in-app purchases. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045)
+- [Google Play](https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta)
+
+## Features
+
+- [Stock-TA overview](https://backflippedstudios.com/stock-ta/): Stock-TA draws candlestick charts for US stocks with 57 indicators, six preset backtests and price alerts. Free on iPhone and Android, no account.
+- [A stock chart app with 57 technical indicators](https://backflippedstudios.com/stock-ta/stock-chart-technical-indicators/): Put RSI, MACD, Bollinger Bands and 54 other indicators on any US stock chart, each with its own settings and colors. Free app, no account needed.
+- [Backtest a trading strategy on a stock's past prices](https://backflippedstudios.com/stock-ta/backtest-trading-strategy-stocks/): Test six common strategies, from RSI 30/70 to a MACD cross, on any US stock's past prices and compare them with buy and hold. Free phone app.
+- [A stock price alert app with no sign-up](https://backflippedstudios.com/stock-ta/stock-price-alert-app/): Get a notification when a US stock goes above or below your price. Set it in two taps, no account. Alerts can arrive a few minutes after the move.
+- [An app that lists the most active US stocks](https://backflippedstudios.com/stock-ta/most-active-stocks-app/): See up to 100 of the most active US stocks with price, today's change and a 5-day trend line. Star favorites, open a chart in one tap. Free app.
+- [A candlestick chart app for US stocks](https://backflippedstudios.com/stock-ta/stock-candlestick-chart-app/): Candlestick charts for US stocks, funds and indexes in nine time periods from 1 minute to 1 month. Pan, zoom, crosshair. Free, no account.
+- [A stock chart app without an account](https://backflippedstudios.com/stock-ta/stock-app-no-account/): Stock-TA shows stock charts, indicators and price alerts with no sign-up and no ads. Your favorites and alerts stay on your phone.
+
+## Guides
+
+- [How to read a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-a-stock-chart/): What the axes, candles, volume bars and time periods on a stock chart mean, and the order to read them in.
+- [How to read candlestick patterns](https://backflippedstudios.com/stock-ta/guides/how-to-read-candlestick-patterns/): How a candle is built, five common patterns such as the doji and hammer, and why context matters more than shape.
+- [What RSI tells you on a stock chart](https://backflippedstudios.com/stock-ta/guides/what-is-rsi-in-stocks/): What the Relative Strength Index measures, how the 14-period formula works, and why overbought and oversold are weaker words than they sound.
+- [How to read MACD on a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-macd/): What the MACD line, signal line and histogram show, how the 12, 26 and 9 settings work, and where MACD misleads.
+- [Bollinger Bands explained](https://backflippedstudios.com/stock-ta/guides/bollinger-bands-explained/): How the three Bollinger Bands lines are calculated, what squeezes and band touches mean, and how earnings gaps distort them.
+- [The 50-day and 200-day moving averages explained](https://backflippedstudios.com/stock-ta/guides/50-day-200-day-moving-average/): What the 50-day and 200-day moving averages are, how they are calculated, why they lag and their weekly-chart equivalents.
+- [Golden cross vs death cross](https://backflippedstudios.com/stock-ta/guides/golden-cross-vs-death-cross/): What golden and death crosses are, why they arrive late, how faster crossovers compare and how to check one against past prices.
+- [How to read volume on a stock chart](https://backflippedstudios.com/stock-ta/guides/how-to-read-stock-volume/): What volume bars count, how to judge high volume, and how OBV, Money Flow Index and Chaikin Money Flow are built.
+- [What ATR (average true range) means on a stock chart](https://backflippedstudios.com/stock-ta/guides/what-is-average-true-range/): What average true range measures, the true range formula that counts gaps, how to read an ATR value and where it misleads.
+- [What backtesting a trading strategy means](https://backflippedstudios.com/stock-ta/guides/what-is-backtesting/): How a backtest works, the numbers it reports, why results can look better than reality and why they do not carry forward.
+- [Daily vs weekly stock charts](https://backflippedstudios.com/stock-ta/guides/daily-vs-weekly-stock-charts/): What daily, weekly and intraday candles cover, what each chart hides, and how indicators change with the time frame.
+- [Why stocks gap up or down at the open](https://backflippedstudios.com/stock-ta/guides/why-stocks-gap-at-the-open/): Why a stock can open far from its last close, how charts show it, whether gaps fill and what they do to indicators.
+- [Why stock quotes are delayed](https://backflippedstudios.com/stock-ta/guides/why-stock-quotes-are-delayed/): Why free stock prices are often 15 minutes old, how to tell if a quote is delayed and when the delay matters.
+- [How stock price alerts work](https://backflippedstudios.com/stock-ta/guides/how-stock-price-alerts-work/): What a stock price alert is made of, where the checking happens, why alerts arrive late and how they differ from orders.
+- [What most active stocks are](https://backflippedstudios.com/stock-ta/guides/what-are-most-active-stocks/): How most active lists are ranked, why stocks land on them, how they differ from gainers and losers and what they leave out.
+
+## Candlestick patterns
+
+- [Candlestick patterns, drawn and defined](https://backflippedstudios.com/stock-ta/candlestick-patterns/): Thirty candlestick patterns drawn from numbers, with exact definitions and their limits.
+- [Doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/doji/): Open and close almost equal, so the body is a line. Read as a session that ended in a tie.
+- [Dragonfly doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/dragonfly-doji/): Open, close and high nearly equal with a long lower wick: a T shape. Read as sellers losing the session late.
+- [Gravestone doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/gravestone-doji/): Open, close and low nearly equal with a long upper wick: an upside-down T. Read as a failed push higher.
+- [Long-legged doji candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/long-legged-doji/): A doji with long wicks above and below. A wide-ranging session that closed where it opened.
+- [Spinning top candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/spinning-top/): Small body in the middle with a longer wick on each side. Read as a pause with no clear winner.
+- [Marubozu candlestick](https://backflippedstudios.com/stock-ta/candlestick-patterns/marubozu/): A long body with no wicks. One side controlled the session from open to close.
+- [Hammer candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/hammer/): Small body on top, long lower wick, after a decline. Read as buyers stepping in late in the session.
+- [Inverted hammer candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/inverted-hammer/): Small body at the bottom, long upper wick, after a decline. Read as a first push by buyers.
+- [Hanging man candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/hanging-man/): A hammer shape after an advance. Read as a warning that sellers appeared during the session.
+- [Shooting star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/shooting-star/): Small body at the bottom, long upper wick, after an advance. Read as a rally that was sold.
+- [Bullish engulfing candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bullish-engulfing/): A down candle, then a larger up candle whose body covers it. Read as buyers taking over after a decline.
+- [Bearish engulfing candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bearish-engulfing/): An up candle, then a larger down candle whose body covers it. Read as sellers taking over after an advance.
+- [Piercing line candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/piercing-line/): A long down candle, then an up candle that opens lower and closes past the first body's midpoint.
+- [Dark cloud cover candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/dark-cloud-cover/): A long up candle, then a down candle that opens higher and closes below the first body's midpoint.
+- [Bullish harami candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bullish-harami/): A long down candle, then a small candle inside its body. Read as selling pressure fading.
+- [Bearish harami candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/bearish-harami/): A long up candle, then a small candle inside its body. Read as buying pressure fading.
+- [Harami cross candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/harami-cross/): A long candle followed by a doji inside its body. Read as momentum stopping abruptly.
+- [Tweezer top candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/tweezer-top/): Two candles in a row with matching highs after an advance. Read as a ceiling tested twice.
+- [Tweezer bottom candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/tweezer-bottom/): Two candles in a row with matching lows after a decline. Read as a floor tested twice.
+- [Morning star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/morning-star/): Long down candle, small candle below it, long up candle. Read as a decline pausing and turning.
+- [Evening star candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/evening-star/): Long up candle, small candle above it, long down candle. Read as an advance stalling and turning.
+- [Three white soldiers candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-white-soldiers/): Three long up candles in a row, each opening inside the last body and closing near its high.
+- [Three black crows candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-black-crows/): Three long down candles in a row, each opening inside the last body and closing near its low.
+- [Three inside up candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-inside-up/): A bullish harami followed by a third up candle that closes higher. Read as a confirmed stall and turn.
+- [Three inside down candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-inside-down/): A bearish harami followed by a third down candle that closes lower. Read as a stall that gave way.
+- [Three outside up candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-outside-up/): A bullish engulfing pair, then a third up candle with a higher close.
+- [Three outside down candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/three-outside-down/): A bearish engulfing pair, then a third down candle with a lower close.
+- [Rising three methods candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/rising-three-methods/): Long up candle, three small candles inside its range, long up candle to a new high close.
+- [Falling three methods candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/falling-three-methods/): Long down candle, three small candles inside its range, long down candle to a new low close.
+- [Abandoned baby candlestick pattern](https://backflippedstudios.com/stock-ta/candlestick-patterns/abandoned-baby/): A doji left alone by a gap on each side, wicks included. A strict and rare three-candle pattern.
+
+## Chart patterns
+
+- [Chart patterns, drawn and defined](https://backflippedstudios.com/stock-ta/chart-patterns/): Fourteen classic chart patterns drawn from plotted points, with their rules and limits.
+- [Head and shoulders chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/head-and-shoulders/): Three peaks with the middle one highest, and a neckline under the troughs. Read as an advance losing its footing.
+- [Inverse head and shoulders chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/inverse-head-and-shoulders/): Three lows with the middle one deepest, and a neckline over the peaks. Read as a decline running out.
+- [Double top chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/double-top/): Two peaks at about the same price with a trough between: an M shape. Read as a ceiling that held twice.
+- [Double bottom chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/double-bottom/): Two lows at about the same price with a peak between: a W shape. Read as a floor that held twice.
+- [Triple top chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/triple-top/): Three peaks at about the same price. Read as resistance that held three times before support gave way.
+- [Triple bottom chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/triple-bottom/): Three lows at about the same price. Read as support that held three times before resistance gave way.
+- [Ascending triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/ascending-triangle/): A flat line across the highs and a rising line under the lows. Read as buyers pressing against a fixed ceiling.
+- [Descending triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/descending-triangle/): A flat line under the lows and a falling line across the highs. Read as sellers pressing on a fixed floor.
+- [Symmetrical triangle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/symmetrical-triangle/): Lower highs and higher lows squeezing toward a point. Read as balance, with no built-in direction.
+- [Bull flag chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/bull-flag/): A sharp rise, then a small downward-sloping channel. Read as a brief rest in a strong advance.
+- [Bear flag chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/bear-flag/): A sharp drop, then a small upward-sloping channel. Read as a weak bounce inside a decline.
+- [Cup and handle chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/cup-and-handle/): A rounded U back to an old high, then a small dip near the rim. Read as sellers at a prior high being absorbed.
+- [Rising wedge chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/rising-wedge/): Two rising lines that converge, the lower one steeper. Read as an advance making less headway each time.
+- [Falling wedge chart pattern](https://backflippedstudios.com/stock-ta/chart-patterns/falling-wedge/): Two falling lines that converge, the upper one steeper. Read as a decline making less headway each time.
+
+## Stock calculators
+
+- [Stock calculators with the formulas shown](https://backflippedstudios.com/stock-ta/stock-calculators/): Nine stock calculators, each with its formula and a worked example.
+- [Stock percentage gain and loss calculator](https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/): Percent and dollar change between a buy price and a sell or current price.
+- [Stock average price calculator](https://backflippedstudios.com/stock-ta/stock-calculators/stock-average-price-calculator/): Average cost per share across several purchases, with total shares and total cost.
+- [CAGR calculator](https://backflippedstudios.com/stock-ta/stock-calculators/cagr-calculator/): Compound annual growth rate from a starting value, an ending value and a number of years.
+- [Pivot point calculator](https://backflippedstudios.com/stock-ta/stock-calculators/pivot-point-calculator/): Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.
+- [Moving average calculator (SMA and EMA)](https://backflippedstudios.com/stock-ta/stock-calculators/moving-average-calculator/): Simple and exponential moving averages from a pasted list of closing prices.
+- [Break-even calculator: the gain needed to recover a loss](https://backflippedstudios.com/stock-ta/stock-calculators/break-even-calculator/): The percentage gain needed to get back to even after a loss, with a full table.
+- [Risk-reward ratio calculator](https://backflippedstudios.com/stock-ta/stock-calculators/risk-reward-calculator/): Risk-reward ratio and break-even win rate from an entry, a stop and a target price.
+- [Dividend yield calculator](https://backflippedstudios.com/stock-ta/stock-calculators/dividend-yield-calculator/): Dividend yield and yearly income from a dividend, its frequency and a share price.
+- [Fibonacci retracement calculator](https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/): The 23.6 to 78.6 percent retracement levels between a swing low and a swing high.
+
+## Common questions
+
+- Is Stock-TA free? Yes. It is free to download, shows no ads and has no in-app purchases or subscription.
+- Are the stock prices real time? Don't count on it. The app refreshes the price about every 15 seconds while a chart is open, but the data comes from a third-party provider and may be delayed, often by 15 minutes or more.
+- Which stocks can I chart? US stocks, funds and indexes, priced in US dollars. Search by company name or ticker, for example AAPL or MSFT.
+- Can I buy or sell stocks in Stock-TA? No. Stock-TA is a charting and information tool. It does not connect to a brokerage, place orders or give financial advice.
+- Do I need to create an account? No. The app has no sign-in. Your settings, favorites and alerts are saved on your device.
+- Does it work on tablets? Yes, on iPad and Android tablets, in portrait or landscape. On a wide screen the market list sits beside the chart.
+
+## Optional
+
+- [Full text of every page](https://backflippedstudios.com/stock-ta/llms-full.txt)

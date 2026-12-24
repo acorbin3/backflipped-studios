@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Piano: Play a Free Online Piano Keyboard</title>
+<meta name="description" content="A free online piano you can play by tap, mouse or computer keyboard. Note names on the keys, three octaves, octave shift, nothing to install.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/piano-pals/virtual-piano/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Piano Pals">
+<meta property="og:title" content="Virtual Piano: Play a Free Online Piano Keyboard">
+<meta property="og:description" content="A free online piano you can play by tap, mouse or computer keyboard. Note names on the keys, three octaves, octave shift, nothing to install.">
+<meta property="og:url" content="https://backflippedstudios.com/piano-pals/virtual-piano/">
+<meta property="og:image" content="https://backflippedstudios.com/piano-pals/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2a1f6b">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "@id": "https://backflippedstudios.com/piano-pals/virtual-piano/", "url": "https://backflippedstudios.com/piano-pals/virtual-piano/", "name": "Virtual piano: play piano online", "description": "A free online piano you can play by tap, mouse or computer keyboard. Note names on the keys, three octaves, octave shift, nothing to install.", "inLanguage": "en", "isPartOf": {"@id": "https://backflippedstudios.com/piano-pals/#website"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Piano Pals", "item": "https://backflippedstudios.com/piano-pals/"}, {"@type": "ListItem", "position": 2, "name": "Virtual piano", "item": "https://backflippedstudios.com/piano-pals/virtual-piano/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I play the virtual piano with my computer keyboard?", "acceptedAnswer": {"@type": "Answer", "text": "The letters A, S, D, F, G, H and J play the white keys from C to B, and W, E, T, Y and U play the black keys between them. Z and X move down or up an octave."}}, {"@type": "Question", "name": "Why is there no sound?", "acceptedAnswer": {"@type": "Answer", "text": "Browsers only allow sound after you tap or click, so press a key on the piano first. Also check that the device is not muted and the volume is up."}}, {"@type": "Question", "name": "Can I learn piano on a virtual piano?", "acceptedAnswer": {"@type": "Answer", "text": "It is useful for learning where the notes are and trying short tunes. Playing with both hands and getting used to the feel of the keys needs a real keyboard."}}, {"@type": "Question", "name": "Which key is Middle C?", "acceptedAnswer": {"@type": "Answer", "text": "The C whose label is underlined. On a real piano it is the C nearest the center of the keyboard, just left of a group of two black keys."}}]}</script>
+<style>
+.x-vp{position:relative;display:flex;height:clamp(170px,34vw,240px);touch-action:none;-webkit-user-select:none;user-select:none;
+  border-radius:0 0 10px 10px;outline-offset:4px}
+.x-vp:focus-visible{outline:3px solid var(--link)}
+.x-wk{position:relative;flex:1 1 0;min-width:0;background:#fff;border:1.5px solid #1a1340;border-radius:0 0 7px 7px;margin-right:-1.5px;
+  display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 0 8px;color:#1a1340;font-weight:800;
+  font-size:.9rem;line-height:1.15;cursor:pointer;font-family:var(--body)}
+.x-bk{position:absolute;z-index:2;top:-1.5px;right:-32%;width:64%;height:62%;background:#1a1340;border:1.5px solid #1a1340;
+  border-radius:0 0 5px 5px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 0 6px;
+  color:#fff;font-size:.68rem;cursor:pointer}
+.x-wk.x-dn{background:var(--accent)}
+.x-bk.x-dn{background:#ff8a5c}
+.x-wk.x-mc>.x-n{text-decoration:underline;text-underline-offset:3px}
+.x-wk.x-off,.x-bk.x-off{opacity:.35;cursor:default}
+.x-oct button:disabled{opacity:.45;cursor:default}
+.x-kc{font-weight:700;opacity:.75;font-size:.72rem;text-transform:uppercase;display:none}
+.x-vpt.x-showk .x-kc{display:block}
+.x-vpt.x-hide .x-n{visibility:hidden}
+.x-bk .x-kc{opacity:.9}
+.x-chk{display:flex !important;grid-template-columns:none;align-items:center;gap:8px;cursor:pointer}
+.x-chk input{width:20px;height:20px;padding:0;accent-color:var(--accent)}
+.x-oct{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.x-oct output{font-size:1rem;min-width:6.5em;text-align:center}
+.x-o3{display:none}
+@media (max-width:899px){.x-o1{display:none}.x-o3{display:flex}}
+@media (max-width:559px){.x-o2{display:none}.x-bk{font-size:.62rem}.x-oct{flex:1 1 100%;flex-wrap:nowrap;justify-content:space-between}
+.x-oct output{min-width:0;font-size:.95rem}.x-oct .btn{padding:9px 11px}}
+@media (min-width:900px){.x-o3{display:flex}}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../"><img src="../assets/icon-96.png" alt="" width="36" height="36"><span>Piano Pals</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../#faq">FAQ</a>
+    <a href="../guides/">Guides</a><a href="../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get notified</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Piano Pals</a> <span aria-hidden="true">/</span> Virtual piano</nav>
+  <div class="fhero">
+    <p class="eyebrow">Piano Pals</p>
+    <h1>Virtual piano: play piano online</h1>
+    <p class="lede">Tap, click or type to play this online piano. Note names are printed on the keys, Middle C is underlined, and the octave buttons move the keyboard up and down the piano. Sound starts when you press a key.</p>
+  </div>
+  <div class="article wide"><article class="prose xbody"><h2>Play the piano</h2>
+<div class="tool x-vpt">
+  <div class="row">
+    <label class="x-chk"><input type="checkbox" id="x-names" checked> Show note names</label>
+    <label class="x-chk"><input type="checkbox" id="x-keys"> Show computer keys</label>
+    <span class="x-oct"><button class="btn primary small" type="button" id="x-down">Octave down</button>
+    <output id="x-range" aria-live="polite">C3 to C6</output>
+    <button class="btn primary small" type="button" id="x-up">Octave up</button></span>
+  </div>
+  <div class="x-vp" id="x-vp" tabindex="0" role="group" aria-label="Piano keyboard. Tap or click a key, or use the letter keys from A to the apostrophe key. Z and X change the octave."><div class="x-wk x-o1" data-i="0"><span class="x-bk x-o1" data-i="1"><span class="x-kc"></span><span class="x-n">C♯</span></span><span class="x-kc"></span><span class="x-n">C</span></div><div class="x-wk x-o1" data-i="2"><span class="x-bk x-o1" data-i="3"><span class="x-kc"></span><span class="x-n">D♯</span></span><span class="x-kc"></span><span class="x-n">D</span></div><div class="x-wk x-o1" data-i="4"><span class="x-kc"></span><span class="x-n">E</span></div><div class="x-wk x-o1" data-i="5"><span class="x-bk x-o1" data-i="6"><span class="x-kc"></span><span class="x-n">F♯</span></span><span class="x-kc"></span><span class="x-n">F</span></div><div class="x-wk x-o1" data-i="7"><span class="x-bk x-o1" data-i="8"><span class="x-kc"></span><span class="x-n">G♯</span></span><span class="x-kc"></span><span class="x-n">G</span></div><div class="x-wk x-o1" data-i="9"><span class="x-bk x-o1" data-i="10"><span class="x-kc"></span><span class="x-n">A♯</span></span><span class="x-kc"></span><span class="x-n">A</span></div><div class="x-wk x-o1" data-i="11"><span class="x-kc"></span><span class="x-n">B</span></div><div class="x-wk " data-i="12"><span class="x-bk " data-i="13"><span class="x-kc"></span><span class="x-n">C♯</span></span><span class="x-kc"></span><span class="x-n">C</span></div><div class="x-wk " data-i="14"><span class="x-bk " data-i="15"><span class="x-kc"></span><span class="x-n">D♯</span></span><span class="x-kc"></span><span class="x-n">D</span></div><div class="x-wk " data-i="16"><span class="x-kc"></span><span class="x-n">E</span></div><div class="x-wk " data-i="17"><span class="x-bk " data-i="18"><span class="x-kc"></span><span class="x-n">F♯</span></span><span class="x-kc"></span><span class="x-n">F</span></div><div class="x-wk " data-i="19"><span class="x-bk " data-i="20"><span class="x-kc"></span><span class="x-n">G♯</span></span><span class="x-kc"></span><span class="x-n">G</span></div><div class="x-wk " data-i="21"><span class="x-bk " data-i="22"><span class="x-kc"></span><span class="x-n">A♯</span></span><span class="x-kc"></span><span class="x-n">A</span></div><div class="x-wk " data-i="23"><span class="x-kc"></span><span class="x-n">B</span></div><div class="x-wk " data-i="24"><span class="x-bk " data-i="25"><span class="x-kc"></span><span class="x-n">C♯</span></span><span class="x-kc"></span><span class="x-n">C</span></div><div class="x-wk " data-i="26"><span class="x-bk " data-i="27"><span class="x-kc"></span><span class="x-n">D♯</span></span><span class="x-kc"></span><span class="x-n">D</span></div><div class="x-wk " data-i="28"><span class="x-kc"></span><span class="x-n">E</span></div><div class="x-wk x-o2" data-i="29"><span class="x-bk x-o2" data-i="30"><span class="x-kc"></span><span class="x-n">F♯</span></span><span class="x-kc"></span><span class="x-n">F</span></div><div class="x-wk x-o2" data-i="31"><span class="x-bk x-o2" data-i="32"><span class="x-kc"></span><span class="x-n">G♯</span></span><span class="x-kc"></span><span class="x-n">G</span></div><div class="x-wk x-o2" data-i="33"><span class="x-bk x-o2" data-i="34"><span class="x-kc"></span><span class="x-n">A♯</span></span><span class="x-kc"></span><span class="x-n">A</span></div><div class="x-wk x-o2" data-i="35"><span class="x-kc"></span><span class="x-n">B</span></div><div class="x-wk x-o2" data-i="36"><span class="x-kc"></span><span class="x-n">C</span></div></div>
+  <p>Tap or click a key to play it. You can hold several keys at once and slide from key to key. The underlined C is Middle C.</p>
+</div>
+<h2>Play with your computer keyboard</h2>
+<p>The middle row of letters plays the white keys and the row above plays the black keys, laid out like a piano. The <strong>A</strong> key plays Middle C until you change the octave. Press <strong>Z</strong> for an octave lower and <strong>X</strong> for an octave higher. Tick "Show computer keys" to print the letters on the piano.</p>
+<div class="scroll"><table class="data"><thead><tr><th scope="col">Computer key</th><th scope="col">Note</th><th scope="col">Key color</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>C</td><td>White</td></tr><tr><td><strong>W</strong></td><td>C sharp (D flat)</td><td>Black</td></tr><tr><td><strong>S</strong></td><td>D</td><td>White</td></tr><tr><td><strong>E</strong></td><td>D sharp (E flat)</td><td>Black</td></tr><tr><td><strong>D</strong></td><td>E</td><td>White</td></tr><tr><td><strong>F</strong></td><td>F</td><td>White</td></tr><tr><td><strong>T</strong></td><td>F sharp (G flat)</td><td>Black</td></tr><tr><td><strong>G</strong></td><td>G</td><td>White</td></tr><tr><td><strong>Y</strong></td><td>G sharp (A flat)</td><td>Black</td></tr><tr><td><strong>H</strong></td><td>A</td><td>White</td></tr><tr><td><strong>U</strong></td><td>A sharp (B flat)</td><td>Black</td></tr><tr><td><strong>J</strong></td><td>B</td><td>White</td></tr><tr><td><strong>K</strong></td><td>C</td><td>White</td></tr><tr><td><strong>O</strong></td><td>C sharp (D flat)</td><td>Black</td></tr><tr><td><strong>L</strong></td><td>D</td><td>White</td></tr><tr><td><strong>P</strong></td><td>D sharp (E flat)</td><td>Black</td></tr><tr><td><strong>;</strong></td><td>E</td><td>White</td></tr><tr><td><strong>&#x27;</strong></td><td>F</td><td>White</td></tr></tbody></table></div>
+<h2>A first tune to try</h2>
+<p>Hot Cross Buns uses three keys next to each other: E, D and C. Find Middle C, the underlined C, and play:</p>
+<p><strong>E D C, E D C, C C C C D D D D, E D C</strong></p>
+<p>The eight notes in the middle go twice as fast as the rest. More tunes with letter notes are in <a href="../guides/easy-first-piano-songs/">easy first piano songs</a>.</p>
+<h2>What to try next</h2>
+<ul>
+<li>Find a note by its black-key group with the <a href="../piano-notes/">piano notes chart</a>.</li>
+<li>Press C, E and G together for your first chord, then look up others in <a href="../piano-chords/">piano chords</a>.</li>
+<li>Play the white keys from one C to the next for the C major scale, then see the rest in <a href="../piano-scales/">piano scales</a>.</li>
+</ul>
+<h2>How this online piano works</h2>
+<p>The sound is made in your browser when you press a key. It is a simple tone that fades like a plucked note, so it does not sound like a real piano. Every key is at the correct pitch, with the A above Middle C at 440 Hz. Nothing is recorded, the microphone is not used, and no sign-up is needed.</p>
+<p>The piano shows three octaves on a wide screen, two on a tablet and about an octave and a half on a phone. The octave buttons move the whole keyboard up or down, from C1 near the bottom of a piano to C8, its highest key.</p>
+<p>A screen piano is good for finding notes and trying a tune. Learning to play takes real keys under the fingers. Piano Pals is made for that: your child plays a real piano or keyboard and the phone listens.</p></article></div>
+  
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do I play the virtual piano with my computer keyboard?</h3><p>The letters A, S, D, F, G, H and J play the white keys from C to B, and W, E, T, Y and U play the black keys between them. Z and X move down or up an octave.</p></div><div class="qa"><h3>Why is there no sound?</h3><p>Browsers only allow sound after you tap or click, so press a key on the piano first. Also check that the device is not muted and the volume is up.</p></div><div class="qa"><h3>Can I learn piano on a virtual piano?</h3><p>It is useful for learning where the notes are and trying short tunes. Playing with both hands and getting used to the feel of the keys needs a real keyboard.</p></div><div class="qa"><h3>Which key is Middle C?</h3><p>The C whose label is underlined. On a real piano it is the C nearest the center of the keyboard, just left of a group of two black keys.</p></div></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Piano Pals is coming soon</h2><p>A piano practice app for kids that listens to a real piano.</p></div>
+    <div><div class="cta-row"><a class="btn invert" href="mailto:hello@backflippedstudios.com?subject=Tell%20me%20when%20Piano%20Pals%20launches"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 5h14v10H3zM3 6l7 5 7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Email me when it launches</span></a></div><p class="note">Piano Pals is not released yet and its price has not been announced.</p></div>
+  </div>
+</section>
+</main>
+<script>
+var XV=(function(){
+  var KEYS="awsedftgyhujkolp;'";
+  var NAMES=["C","C\u266f","D","D\u266f","E","F","F\u266f","G","G\u266f","A","A\u266f","B"];
+  function freq(m){return 440*Math.pow(2,(m-69)/12);}
+  function keyIndex(ch,start){var k=KEYS.indexOf(String(ch).toLowerCase());return k<0||String(ch).length!==1?-1:start+k;}
+  function name(m){return NAMES[((m%12)+12)%12]+(Math.floor(m/12)-1);}
+  /* key 0 sounds note `base`. first and last are the lowest and highest keys on screen. */
+  function canShift(base,first,last,dir){return dir<0?base+first>24:base+last<108;}
+  function inRange(m){return m>=21&&m<=108;}
+  var START=12;                      /* the computer key A plays key 12, which is Middle C before any octave shift */
+  var api={freq:freq,keyIndex:keyIndex,name:name,canShift:canShift,inRange:inRange,START:START};
+  if(typeof document==="undefined")return api;
+  var vp=document.getElementById("x-vp");if(!vp)return api;
+  var tool=vp.closest(".x-vpt"),els=vp.querySelectorAll("[data-i]"),byI={},i;
+  for(i=0;i<els.length;i++)byI[+els[i].getAttribute("data-i")]=els[i];
+  function visible(el){return el.offsetParent!==null;}
+  function firstI(){for(var k=0;k<=36;k++)if(byI[k]&&visible(byI[k]))return k;return 0;}
+  function lastI(){for(var k=36;k>=0;k--)if(byI[k]&&visible(byI[k]))return k;return 36;}
+  var base=48;                       /* key 0 is C3, so key 12 is Middle C */
+  var ctx=null,bus=null,voices={};
+  function ac(){
+    if(!ctx){var A=window.AudioContext||window.webkitAudioContext;if(!A)return null;
+      ctx=new A();bus=ctx.createDynamicsCompressor();bus.connect(ctx.destination);}
+    if(ctx.state==="suspended")ctx.resume();
+    return ctx;
+  }
+  function on(id,k){
+    var el=byI[k];if(!el||!visible(el)||!inRange(base+k))return;
+    off(id);
+    var c=ac(),m=base+k,v={k:k};
+    if(c){
+      var t=c.currentTime,g=c.createGain(),o=c.createOscillator(),o2=c.createOscillator(),g2=c.createGain();
+      o.type="triangle";o.frequency.value=freq(m);o2.type="sine";o2.frequency.value=freq(m)*2;g2.gain.value=0.25;
+      g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.3,t+0.01);
+      g.gain.setTargetAtTime(0.0001,t+0.02,0.7);
+      o.connect(g);o2.connect(g2);g2.connect(g);g.connect(bus);o.start(t);o2.start(t);
+      v.g=g;v.o=[o,o2];
+    }
+    voices[id]=v;el.classList.add("x-dn");
+  }
+  function off(id){
+    var v=voices[id];if(!v)return;
+    delete voices[id];
+    var still=false,j;for(j in voices)if(voices[j].k===v.k)still=true;
+    if(!still&&byI[v.k])byI[v.k].classList.remove("x-dn");
+    if(v.g&&ctx){var t=ctx.currentTime;
+      /* a phone starts the sound engine when the first tap ends, so let that first note ring instead of cutting it */
+      if(ctx.state!=="running"){v.o[0].stop(t+3);v.o[1].stop(t+3);return;}
+      v.g.gain.cancelScheduledValues(t);v.g.gain.setTargetAtTime(0.0001,t,0.07);
+      v.o[0].stop(t+0.5);v.o[1].stop(t+0.5);}
+  }
+  function allOff(){for(var j in voices)off(j);}
+  function keyAt(ev){
+    var el=document.elementFromPoint(ev.clientX,ev.clientY);
+    el=el&&el.closest?el.closest("[data-i]"):null;
+    return el&&vp.contains(el)?+el.getAttribute("data-i"):-1;
+  }
+  function paint(){
+    var a=firstI(),b=lastI(),k,el,n;
+    for(k=0;k<=36;k++){el=byI[k];if(!el)continue;
+      n=el.querySelector(":scope > .x-n");if(n)n.textContent=(base+k)%12===0?name(base+k):NAMES[(base+k)%12];
+      el.classList.toggle("x-mc",base+k===60);
+      el.classList.toggle("x-off",!inRange(base+k));
+      n=el.querySelector(":scope > .x-kc");if(n){var q=k-START;n.textContent=q>=0&&q<KEYS.length?KEYS.charAt(q):"";}
+    }
+    document.getElementById("x-range").textContent=name(base+a)+" to "+name(Math.min(108,base+b));
+    document.getElementById("x-down").disabled=!canShift(base,a,b,-1);
+    document.getElementById("x-up").disabled=!canShift(base,a,b,1);
+  }
+  function shift(d){
+    if(!canShift(base,firstI(),lastI(),d))return;
+    allOff();base+=12*d;paint();
+  }
+  vp.addEventListener("pointerdown",function(ev){
+    var k=keyAt(ev);if(k<0)return;
+    ev.preventDefault();
+    if(vp.setPointerCapture){try{vp.setPointerCapture(ev.pointerId);}catch(x){}}
+    on("p"+ev.pointerId,k);
+  });
+  vp.addEventListener("pointermove",function(ev){
+    var id="p"+ev.pointerId,v=voices[id];if(!v)return;
+    var k=keyAt(ev);
+    if(k>=0&&k!==v.k)on(id,k);
+  });
+  function up(ev){off("p"+ev.pointerId);}
+  ["pointerup","touchend","click"].forEach(function(t){tool.addEventListener(t,ac);});
+  vp.addEventListener("pointerup",up);vp.addEventListener("pointercancel",up);
+  vp.addEventListener("contextmenu",function(ev){ev.preventDefault();});
+  document.addEventListener("keydown",function(ev){
+    if(ev.metaKey||ev.ctrlKey||ev.altKey)return;
+    var tg=ev.target,tn=tg&&tg.tagName;
+    if(tn==="INPUT"&&tg.type!=="checkbox"||tn==="SELECT"||tn==="TEXTAREA")return;
+    var ch=ev.key;
+    if(ch==="z"||ch==="Z"){shift(-1);return;}
+    if(ch==="x"||ch==="X"){shift(1);return;}
+    var k=keyIndex(ch,START);if(k<0)return;
+    ev.preventDefault();
+    if(ev.repeat||voices["k"+ch.toLowerCase()])return;
+    on("k"+ch.toLowerCase(),k);
+  });
+  document.addEventListener("keyup",function(ev){off("k"+String(ev.key).toLowerCase());});
+  window.addEventListener("blur",allOff);
+  window.addEventListener("resize",function(){allOff();paint();});
+  document.getElementById("x-down").addEventListener("click",function(){shift(-1);});
+  document.getElementById("x-up").addEventListener("click",function(){shift(1);});
+  document.getElementById("x-names").addEventListener("change",function(){tool.classList.toggle("x-hide",!this.checked);});
+  document.getElementById("x-keys").addEventListener("change",function(){tool.classList.toggle("x-showk",this.checked);});
+  paint();
+  return api;
+})();
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Piano Pals</h2><ul><li><a href="../">Overview</a></li><li><a href="../piano-app-that-listens/">Listens to your piano</a></li><li><a href="../wait-mode-piano-app/">Wait mode songs</a></li><li><a href="../first-piano-lessons-for-kids/">First lessons</a></li><li><a href="../piano-note-flashcards/">Note flashcards</a></li><li><a href="../import-midi-piano-practice/">Add your own songs</a></li><li><a href="../piano-note-identifier/">Magic Ears</a></li><li><a href="../guides/">Guides</a></li><li><a href="../piano-chords/">Piano chords</a></li><li><a href="../piano-scales/">Piano scales</a></li><li><a href="../piano-notes/">Piano notes</a></li><li><a href="../virtual-piano/">Virtual piano</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/piano-pals/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/piano-pals/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/piano-pals/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/stock-ta/">Stock-TA</a><span>Stock charts with 57 technical indicators, strategy backtests and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+</body>
+</html>

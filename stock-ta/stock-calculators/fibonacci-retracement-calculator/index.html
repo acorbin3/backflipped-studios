@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fibonacci retracement calculator for stock prices</title>
+<meta name="description" content="Enter a swing low and a swing high to get the 23.6%, 38.2%, 50%, 61.8% and 78.6% retracement levels for a rise or a fall, with the formula.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="author" content="Backflipped Studios">
+<link rel="canonical" href="https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Stock-TA">
+<meta property="og:title" content="Fibonacci retracement calculator for stock prices">
+<meta property="og:description" content="Enter a swing low and a swing high to get the 23.6%, 38.2%, 50%, 61.8% and 78.6% retracement levels for a rise or a fall, with the formula.">
+<meta property="og:url" content="https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/">
+<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" type="image/png" href="../../assets/icon.png">
+<link rel="apple-touch-icon" href="../../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/", "url": "https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/", "name": "Fibonacci retracement calculator", "description": "Enter a swing low and a swing high to get the 23.6%, 38.2%, 50%, 61.8% and 78.6% retracement levels for a rise or a fall, with the formula.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stock-TA", "item": "https://backflippedstudios.com/stock-ta/"}, {"@type": "ListItem", "position": 2, "name": "Stock calculators", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/"}, {"@type": "ListItem", "position": 3, "name": "Fibonacci retracement calculator", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/fibonacci-retracement-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate a Fibonacci retracement level?", "acceptedAnswer": {"@type": "Answer", "text": "Take the range between the swing high and the swing low and multiply it by the ratio. After a rise, subtract the result from the high. After a fall, add it to the low."}}, {"@type": "Question", "name": "What are the Fibonacci retracement levels?", "acceptedAnswer": {"@type": "Answer", "text": "The usual set is 23.6, 38.2, 50, 61.8 and 78.6 percent. Some charts leave out 78.6 or add others."}}, {"@type": "Question", "name": "Is 50 percent a Fibonacci number?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is the midpoint of the move and is included by convention alongside the true Fibonacci ratios."}}, {"@type": "Question", "name": "Which swing high and low should I use?", "acceptedAnswer": {"@type": "Answer", "text": "There is no rule. It is a judgment call, and the levels change completely with the points chosen. That is one of the main limits of the method."}}]}</script>
+<style>
+.x-fig{margin:0;display:grid;gap:8px}
+.x-cs,.x-cp{width:100%;height:auto;display:block}
+.x-bg{fill:var(--surface);stroke:var(--line)}
+.x-band{fill:var(--tint)}
+.x-grid{stroke:var(--line);stroke-width:1}
+.x-ax{fill:var(--muted);font:500 12px var(--body)}
+.x-lab{fill:var(--ink);font:700 12.5px var(--body)}
+.x-up{fill:var(--surface);stroke:#3ddc97;stroke-width:2}
+.x-dn{fill:#ff6b6b;stroke:#ff6b6b;stroke-width:2}
+.x-wu{stroke:#3ddc97;stroke-width:2}
+.x-wd{stroke:#ff6b6b;stroke-width:2}
+.x-in .x-up{fill:var(--tint)}
+.x-lead{opacity:.62}
+.x-key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.x-key svg{width:.8em;height:1.3em;display:inline-block}
+.x-keys{display:grid;gap:4px}
+@media(max-width:480px){.x-idx{font-size:.84rem}.x-idx td,.x-idx th{padding:8px 6px}}
+.x-price{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.x-dot{fill:var(--ink)}
+.x-pl{stroke:var(--link);stroke-width:2;stroke-dasharray:6 4;fill:none}
+.x-pt{fill:var(--link);font:700 12px var(--body)}
+.x-facts li{font-size:.96rem}
+.x-formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;background:var(--surface);
+border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);overflow-x:auto;line-height:1.7}
+.x-formula span{display:block;padding-left:1.6em;text-indent:-1.6em}
+.x-idx td:first-child a{font-weight:700}
+.x-hint{color:var(--muted);font-size:.9rem;margin:0}
+.x-fig figcaption{margin-top:0}
+
+.x-calc .row label{flex:1 1 9.5rem;min-width:0}
+.x-calc input,.x-calc select,.x-calc textarea{width:100%}
+.x-calc textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1.5px solid var(--strong);background:var(--surface);
+color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
+.x-sub{color:var(--soft);font-size:.98rem;margin:0}
+.x-lot{border:1.5px solid var(--strong);border-radius:12px;padding:6px 12px 12px;margin:0;min-width:0}
+.x-lot legend{font-weight:700;color:var(--ink);padding:0 6px;font-size:.92rem}
+.x-rows{display:grid;gap:12px}
+.x-num td,.x-num th{text-align:right;font-variant-numeric:tabular-nums}
+.x-num th:first-child,.x-num td:first-child{text-align:left}
+.x-tight{font-size:.84rem}
+.x-tight td,.x-tight th{padding:8px 6px}
+</style></head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Stock-TA</span></a>
+  <nav class="main" aria-label="Main">
+    <a href="../../#features">Features</a>
+    <a href="../../#faq">FAQ</a>
+    <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
+    <a class="btn primary small js-get" href="#get">Get the app</a>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock-TA</a> <span aria-hidden="true">/</span> <a href="../">Stock calculators</a></nav>
+  <div class="fhero">
+    <p class="eyebrow">Stock calculators</p>
+    <h1>Fibonacci retracement calculator</h1>
+    <p class="lede">Fibonacci retracement levels divide the distance between a swing low and a swing high by fixed ratios: 23.6, 38.2, 50, 61.8 and 78.6 percent. For a rise from $40 to $60, the 61.8 percent retracement is 60 minus 20 times 0.618, or $47.64. Enter any low and high below to get every level.</p>
+    
+  </div>
+  <div class="article wide">
+    <article class="prose xbody">
+<h2>Fibonacci retracement calculator</h2>
+<div class="tool x-calc">
+  <div class="row"><label for="fb-low">Swing low ($) <input id="fb-low" type="text" inputmode="decimal" autocomplete="off" value="40"></label><label for="fb-high">Swing high ($) <input id="fb-high" type="text" inputmode="decimal" autocomplete="off" value="60"></label></div>
+  <div class="scroll"><table class="data x-num"><thead><tr><th scope="col">Retracement</th><th scope="col">After a rise (measured down from the high)</th><th scope="col">After a fall (measured up from the low)</th></tr></thead><tbody id="fb-tbl"><tr><th scope="row">23.6%</th><td>55.28</td><td>44.72</td></tr><tr><th scope="row">38.2%</th><td>52.36</td><td>47.64</td></tr><tr><th scope="row">50.0%</th><td>50.00</td><td>50.00</td></tr><tr><th scope="row">61.8%</th><td>47.64</td><td>52.36</td></tr><tr><th scope="row">78.6%</th><td>44.28</td><td>55.72</td></tr></tbody></table></div>
+  <p class="x-sub" id="fb-msg" aria-live="polite">The move from 40.00 to 60.00 covers 20.00.</p>
+</div>
+<h2>The formula</h2>
+<p class="x-formula"><span>range = swing high &minus; swing low</span><span>level after a rise = swing high &minus; range &times; ratio</span><span>level after a fall = swing low + range &times; ratio</span></p>
+<p>The ratios used are 0.236, 0.382, 0.5, 0.618 and 0.786. A retracement is a move back against the swing, so after a rise the levels are counted down from the high, and after a fall they are counted up from the low.</p>
+<h2>Worked example</h2>
+<p>A stock rises from a low of $40 to a high of $60 and then starts to pull back. The range is 20.</p>
+<ul>
+<li>23.6 percent: 60 &minus; 20 &times; 0.236 = 55.28</li>
+<li>38.2 percent: 60 &minus; 20 &times; 0.382 = 52.36</li>
+<li>50 percent: 60 &minus; 20 &times; 0.5 = 50.00</li>
+<li>61.8 percent: 60 &minus; 20 &times; 0.618 = 47.64</li>
+<li>78.6 percent: 60 &minus; 20 &times; 0.786 = 44.28</li>
+</ul>
+<h2>Where the ratios come from</h2>
+<p>In the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13, 21 and so on) each number divided by the next one settles toward 0.618. The other levels are built from that figure: 0.618 squared is about 0.382, 0.618 cubed is about 0.236, and the square root of 0.618 is about 0.786. The 50 percent level has nothing to do with the sequence and is included by tradition as the halfway point.</p>
+<h2>Where retracement levels mislead</h2>
+<p>The levels depend entirely on which low and which high you pick, and two people looking at the same chart often choose different swings. With five levels between any two points, the price is always fairly close to one of them, so a turn near a level is easy to find afterwards. Chart readers treat the levels as places to watch. Nothing requires the price to pause or turn at any of them, and no level has a guaranteed effect.</p>
+<p>For levels calculated from a single period's high, low and close, see the <a href="../pivot-point-calculator/">pivot point calculator</a>. To put a retracement in percentage terms from your own entry price, use the <a href="../percentage-gain-loss-calculator/">percentage gain and loss calculator</a>. Swing highs and lows are easier to spot once you know the larger shapes, such as a <a href="../../chart-patterns/double-top/">double top</a> or a <a href="../../chart-patterns/bull-flag/">bull flag</a>.</p>
+</article>
+  <aside class="side late"><div class="sidebox"><p><strong>Stock-TA</strong></p><p>Stock charts with 57 technical indicators, strategy backtests and price alerts.</p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-fibonacci-retracement-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div></aside>
+  </div>
+</div>
+<section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do you calculate a Fibonacci retracement level?</h3><p>Take the range between the swing high and the swing low and multiply it by the ratio. After a rise, subtract the result from the high. After a fall, add it to the low.</p></div><div class="qa"><h3>What are the Fibonacci retracement levels?</h3><p>The usual set is 23.6, 38.2, 50, 61.8 and 78.6 percent. Some charts leave out 78.6 or add others.</p></div><div class="qa"><h3>Is 50 percent a Fibonacci number?</h3><p>No. It is the midpoint of the move and is included by convention alongside the true Fibonacci ratios.</p></div><div class="qa"><h3>Which swing high and low should I use?</h3><p>There is no rule. It is a judgment call, and the levels change completely with the points chosen. That is one of the main limits of the method.</p></div></div></section>
+<section class="wrap noprint"><h2>More stock calculators</h2><div class="rels"><a class="rel" href="../../stock-calculators/pivot-point-calculator/"><strong>Pivot points</strong><span>Classic, Fibonacci, Woodie and Camarilla pivot levels from a prior high, low and close.</span></a><a class="rel" href="../../stock-calculators/moving-average-calculator/"><strong>SMA and EMA</strong><span>Simple and exponential moving averages from a pasted list of closing prices.</span></a><a class="rel" href="../../stock-calculators/risk-reward-calculator/"><strong>Risk-reward ratio</strong><span>Risk-reward ratio and break-even win rate from an entry, a stop and a target price.</span></a><a class="rel" href="../../stock-calculators/percentage-gain-loss-calculator/"><strong>Percentage gain or loss</strong><span>Percent and dollar change between a buy price and a sell or current price.</span></a><a class="rel" href="../../stock-calculators/stock-average-price-calculator/"><strong>Average price</strong><span>Average cost per share across several purchases, with total shares and total cost.</span></a><a class="rel" href="../../stock-calculators/cagr-calculator/"><strong>CAGR</strong><span>Compound annual growth rate from a starting value, an ending value and a number of years.</span></a><a class="rel" href="../"><strong>Stock calculators</strong><span>Nine stock calculators, each with its formula and a worked example.</span></a></div></section>
+<section class="wrap" id="get">
+  <div class="band">
+    <div><h2>Get Stock-TA</h2><p>Stock charts with 57 technical indicators, strategy backtests and price alerts.</p></div>
+    <div><div class="cta-row"><a class="btn invert store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn invert store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-fibonacci-retracement-calculator-bottom" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div>
+  </div>
+</section>
+</main>
+<script>
+function num(s){s=String(s==null?"":s).replace(/[\s,$%]/g,"");return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN;}
+function fmt(v,d){if(!isFinite(v))return"n/a";if(d==null)d=2;var s=Math.abs(v).toFixed(d),p=s.split(".");p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,",");return(v<0&&parseFloat(s)!==0?"-":"")+p.join(".");}
+function money(v){return(v<0&&Math.abs(v)>=0.005?"-":"")+"$"+fmt(Math.abs(v),2);}
+function pct(v,d){return fmt(v,d==null?2:d)+"%";}
+function count(v){return fmt(v,v%1?2:0);}
+function pctChange(a,b){return(b-a)/a*100;}
+function avgCost(lots){var sh=0,cost=0,i;for(i=0;i<lots.length;i++){sh+=lots[i][0];cost+=lots[i][0]*lots[i][1];}return sh>0?{shares:sh,cost:cost,avg:cost/sh}:null;}
+function cagr(start,end,years){return Math.pow(end/start,1/years)-1;}
+function pivots(h,l,c,o){var r=h-l,p=(h+l+c)/3,w=(h+l+2*(o==null?c:o))/4,m=r*1.1;return{
+classic:{P:p,R1:2*p-l,S1:2*p-h,R2:p+r,S2:p-r,R3:h+2*(p-l),S3:l-2*(h-p)},
+fibonacci:{P:p,R1:p+0.382*r,S1:p-0.382*r,R2:p+0.618*r,S2:p-0.618*r,R3:p+r,S3:p-r},
+woodie:{P:w,R1:2*w-l,S1:2*w-h,R2:w+r,S2:w-r},
+camarilla:{P:p,R1:c+m/12,S1:c-m/12,R2:c+m/6,S2:c-m/6,R3:c+m/4,S3:c-m/4,R4:c+m/2,S4:c-m/2}};}
+function sma(v,n){var out=[],s=0,i;for(i=0;i<v.length;i++){s+=v[i];if(i>=n)s-=v[i-n];out.push(i>=n-1?s/n:null);}return out;}
+function ema(v,n){var out=[],k=2/(n+1),s=0,prev=null,i;for(i=0;i<v.length;i++){if(i<n-1){s+=v[i];out.push(null);}else if(i===n-1){s+=v[i];prev=s/n;out.push(prev);}else{prev=v[i]*k+prev*(1-k);out.push(prev);}}return out;}
+function parseList(t){var raw=String(t).replace(/\$/g,"").split(/[^0-9.\-]+/),v=[],bad=0,i,x;for(i=0;i<raw.length;i++){if(raw[i]==="")continue;x=num(raw[i]);if(isNaN(x)||x<0)bad++;else v.push(x);}return{values:v,bad:bad};}
+function breakEven(loss){return loss/(100-loss)*100;}
+function riskReward(entry,stop,target){var risk=Math.abs(entry-stop),reward=Math.abs(target-entry);if(!(risk>0)||!(reward>0)||(stop<entry)!==(target>entry))return null;return{side:stop<entry?"long":"short",risk:risk,reward:reward,ratio:reward/risk,breakeven:risk/(risk+reward)*100};}
+function divYield(perPayment,perYear,price){var annual=perPayment*perYear;return{annual:annual,yield:annual/price*100};}
+function fibLevels(low,high){var r=high-low;return[0.236,0.382,0.5,0.618,0.786].map(function(q){return{ratio:q,afterRise:high-r*q,afterFall:low+r*q};});}
+
+function el(id){return document.getElementById(id);}
+function val(id){return num(el(id).value);}
+function show(id,text){el(id).textContent=text;}
+function wire(ids,fn){ids.forEach(function(id){el(id).addEventListener("input",fn);el(id).addEventListener("change",fn);});fn();}
+
+wire(["fb-low","fb-high"],function(){var lo=val("fb-low"),hi=val("fb-high"),tb=el("fb-tbl"),t="";
+if(!(lo>0)||!(hi>0)||!(hi>lo)){show("fb-msg","Enter a swing low and a swing high, with the high above the low.");tb.innerHTML="";return;}
+fibLevels(lo,hi).forEach(function(x){t+="<tr><th scope='row'>"+(x.ratio*100).toFixed(1)+"%</th><td>"+fmt(x.afterRise,2)+"</td><td>"+fmt(x.afterFall,2)+"</td></tr>";});
+tb.innerHTML=t;show("fb-msg","The move from "+fmt(lo,2)+" to "+fmt(hi,2)+" covers "+fmt(hi-lo,2)+".");});
+</script><footer class="foot">
+  <div class="wrap cols">
+    <div><h2>Stock-TA</h2><ul><li><a href="../../">Overview</a></li><li><a href="../../stock-chart-technical-indicators/">Technical indicators</a></li><li><a href="../../backtest-trading-strategy-stocks/">Strategy backtests</a></li><li><a href="../../stock-price-alert-app/">Price alerts</a></li><li><a href="../../most-active-stocks-app/">Market overview</a></li><li><a href="../../stock-candlestick-chart-app/">Candlestick charts</a></li><li><a href="../../stock-app-no-account/">No account needed</a></li><li><a href="../../guides/">Guides</a></li><li><a href="../../candlestick-patterns/">Candlestick patterns</a></li><li><a href="../../chart-patterns/">Chart patterns</a></li><li><a href="../../stock-calculators/">Stock calculators</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="https://backflippedstudios.com/stock-ta/support.html">Help and support</a></li><li><a href="https://backflippedstudios.com/stock-ta/privacy.html">Privacy Policy</a></li><li><a href="https://backflippedstudios.com/stock-ta/terms.html">Terms</a></li><li><a href="mailto:hello@backflippedstudios.com">hello@backflippedstudios.com</a></li></ul></div>
+    <div class="more"><h2>More apps from Backflipped Studios</h2><ul><li><a href="https://backflippedstudios.com/talk-about-the-day/">Talk About The Day</a><span>A voice journal for parents: record your family&#x27;s days and hear them again.</span></li><li><a href="https://backflippedstudios.com/plan-my-plate/">PlanMyPlate</a><span>Plan the week&#x27;s dinners and get the grocery list written for you.</span></li><li><a href="https://backflippedstudios.com/mantel/">Mantel</a><span>Photograph your kids&#x27; art and projects, saved with their age and grade.</span></li><li><a href="https://backflippedstudios.com/color-by-numbers/">Color by Numbers</a><span>Tap-to-color pictures for ages 2 to 5, with no reading and no ads.</span></li><li><a href="https://backflippedstudios.com/crypto-ta/">Crypto-TA</a><span>Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts.</span></li><li><a href="https://backflippedstudios.com/timer-reminder/">Timer Reminder</a><span>Repeating reminders for medication, water or anything else, at an interval you choose.</span></li><li><a href="https://backflippedstudios.com/piano-pals/">Piano Pals</a><span>A piano practice app for kids that listens to a real piano.</span></li></ul></div>
+  </div>
+  <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
+</footer>
+<script>(function(){var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+</body>
+</html>

@@ -1,0 +1,1047 @@
+# Mantel
+
+> Photograph your kids' art and projects, saved with their age and grade.
+
+Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.capture_kids_projects)
+
+## Features
+
+- [Mantel overview](https://backflippedstudios.com/mantel/): Photograph your kids' drawings, models and school projects. Mantel adds their age and grade. Free on Android, saved on your phone. iPhone coming soon.
+- [Photograph your kids' artwork before you throw it away](https://backflippedstudios.com/mantel/photograph-kids-artwork/): Take a photo of each drawing before it leaves the fridge. Mantel saves it with your kid's name, age and grade in a few taps. Free on Android.
+- [Organize your kids' artwork by age and grade](https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/): Add each kid's birthday once. Mantel labels every drawing and project with their age and school grade on that date. Free on Android.
+- [Save your kids' school projects when you can't keep the real thing](https://backflippedstudios.com/mantel/save-kids-school-projects/): The diorama can't live on the counter forever. Photograph it from every side and keep the story, the kid and the grade with it. Free on Android.
+- [Share your kids' artwork with grandparents](https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/): Send a project's photos and a ready-made caption to grandparents by text or email. They don't need the app or an account. Free on Android.
+- [A private app for your kids' artwork, with no account needed](https://backflippedstudios.com/mantel/private-kids-artwork-app/): Mantel keeps your kids' artwork photos on your phone. No account and no ads. See exactly what is stored on the device and what is collected.
+- [Back up your kids' artwork photos so a lost phone doesn't lose them](https://backflippedstudios.com/mantel/back-up-kids-artwork-photos/): Mantel Cloud backs up your kids' projects and photos to your account for $5.99 a month or $29.99 a year, so a lost phone doesn't take them too.
+
+## Guides
+
+- [Kids' artwork storage ideas for a pile that keeps growing](https://backflippedstudios.com/mantel/guides/kids-artwork-storage-ideas/): Where drawings can go: a landing tray, a rotating display, one keep box per kid, a photo, a second use, or the recycling.
+- [How to take good photos of your kids' artwork with a phone](https://backflippedstudios.com/mantel/guides/take-good-photos-of-kids-artwork/): Light, angle, shadows and glare: how to get a clear, straight photo of a drawing or painting with any phone.
+- [Which kids' artwork to keep and which to let go](https://backflippedstudios.com/mantel/guides/which-kids-artwork-to-keep/): Simple tests for sorting a stack of drawings: what is worth keeping on paper, what can go, and what to photograph.
+- [How to organize kids' school papers by year](https://backflippedstudios.com/mantel/guides/organize-school-papers-by-year/): A file box per child with a folder per grade, an inbox for the school year, and a short list of what to keep.
+- [What to write on the back of your kids' artwork](https://backflippedstudios.com/mantel/guides/what-to-write-on-kids-artwork/): The four details to record on every drawing, how to write them without damage, and how to label photos of artwork.
+- [How to photograph a 3D school project before it falls apart](https://backflippedstudios.com/mantel/guides/photograph-3d-school-projects/): Background, light and a shot list for dioramas, models, sculptures and science fair boards that can't be kept.
+- [How to get your kids' artwork to grandparents who live far away](https://backflippedstudios.com/mantel/guides/kids-art-for-long-distance-grandparents/): Mailing originals compared with sending photos, how to mail artwork so it arrives flat, and a rhythm you can keep up.
+- [What to do with your kids' schoolwork at the end of the year](https://backflippedstudios.com/mantel/guides/end-of-school-year-paper-sorting/): A one-hour end-of-year sort: gather everything, make four piles, pick the keepers, photograph the rest and file by grade.
+- [Is it safe to post your kids' artwork online?](https://backflippedstudios.com/mantel/guides/posting-kids-artwork-online-safely/): What a drawing and its photo can reveal, how public posts compare with private messages, and habits that keep details out.
+- [Where to store photos of your kids' artwork so you don't lose them](https://backflippedstudios.com/mantel/guides/where-to-store-photos-of-kids-artwork/): Phone, cloud, drive and prints compared, plus the three-copies rule and the difference between a sync and a backup.
+- [How to digitize a box of old kids' artwork](https://backflippedstudios.com/mantel/guides/digitize-old-kids-artwork/): A workflow for a backlog: sort by child and year, date the pieces, choose scanner or phone, label as you go.
+- [How to throw away kids' artwork without the guilt](https://backflippedstudios.com/mantel/guides/throw-away-kids-artwork-without-guilt/): Choose what stays first, involve your kid, make a record, and recycle the rest where it won't be found.
+- [What grade is a child in at each age in the US?](https://backflippedstudios.com/mantel/guides/what-grade-by-age/): The usual US grade for every age from preschool to 12th, how cutoff dates work, and how to find the grade for a past date.
+
+## Grade by age
+
+- [Grade by age calculator: what grade is my child in?](https://backflippedstudios.com/mantel/grade-by-age/): A birth date in, the usual US grade, kindergarten year and graduating class out, for any school year and five cutoff dates.
+- [What grade is a 4-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/4-year-old/): A 4-year-old is usually in preschool or pre-K. A table by birth month shows which.
+- [What grade is a 5-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/5-year-old/): A 5-year-old is usually in pre-K or kindergarten. A table by birth month shows which.
+- [What grade is a 6-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/6-year-old/): A 6-year-old is usually in kindergarten or 1st grade. A table by birth month shows which.
+- [What grade is a 7-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/7-year-old/): A 7-year-old is usually in 1st or 2nd grade. A table by birth month shows which.
+- [What grade is an 8-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/8-year-old/): An 8-year-old is usually in 2nd or 3rd grade. A table by birth month shows which.
+- [What grade is a 9-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/9-year-old/): A 9-year-old is usually in 3rd or 4th grade. A table by birth month shows which.
+- [What grade is a 10-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/10-year-old/): A 10-year-old is usually in 4th or 5th grade. A table by birth month shows which.
+- [What grade is an 11-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/11-year-old/): An 11-year-old is usually in 5th or 6th grade. A table by birth month shows which.
+- [What grade is a 12-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/12-year-old/): A 12-year-old is usually in 6th or 7th grade. A table by birth month shows which.
+- [What grade is a 13-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/13-year-old/): A 13-year-old is usually in 7th or 8th grade. A table by birth month shows which.
+- [What grade is a 14-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/14-year-old/): A 14-year-old is usually in 8th or 9th grade. A table by birth month shows which.
+- [What grade is a 15-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/15-year-old/): A 15-year-old is usually in 9th or 10th grade. A table by birth month shows which.
+- [What grade is a 16-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/16-year-old/): A 16-year-old is usually in 10th or 11th grade. A table by birth month shows which.
+- [What grade is a 17-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/17-year-old/): A 17-year-old is usually in 11th or 12th grade. A table by birth month shows which.
+- [What grade is an 18-year-old in?](https://backflippedstudios.com/mantel/grade-by-age/18-year-old/): An 18-year-old is usually in 12th grade or has finished high school. A table by birth month shows which.
+- [Born in 2022: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2022/): Born in 2022: usually in preschool or pre-K in 2026-27. By birth month, with graduating class.
+- [Born in 2021: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2021/): Born in 2021: usually in pre-K or kindergarten in 2026-27. By birth month, with graduating class.
+- [Born in 2020: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2020/): Born in 2020: usually in kindergarten or 1st grade in 2026-27. By birth month, with graduating class.
+- [Born in 2019: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2019/): Born in 2019: usually in 1st or 2nd grade in 2026-27. By birth month, with graduating class.
+- [Born in 2018: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2018/): Born in 2018: usually in 2nd or 3rd grade in 2026-27. By birth month, with graduating class.
+- [Born in 2017: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2017/): Born in 2017: usually in 3rd or 4th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2016: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2016/): Born in 2016: usually in 4th or 5th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2015: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2015/): Born in 2015: usually in 5th or 6th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2014: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2014/): Born in 2014: usually in 6th or 7th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2013: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2013/): Born in 2013: usually in 7th or 8th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2012: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2012/): Born in 2012: usually in 8th or 9th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2011: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2011/): Born in 2011: usually in 9th or 10th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2010: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2010/): Born in 2010: usually in 10th or 11th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2009: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2009/): Born in 2009: usually in 11th or 12th grade in 2026-27. By birth month, with graduating class.
+- [Born in 2008: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2008/): Born in 2008: usually in 12th grade or finished high school in 2026-27. By birth month, with graduating class.
+- [Born in 2007: what grade are they in for 2026-27?](https://backflippedstudios.com/mantel/grade-by-age/born-in-2007/): Born in 2007: usually out of high school, class of 2025 or 2026, in 2026-27. By birth month, with graduating class.
+
+## School grades
+
+- [US school grades by age: the 2026-27 chart](https://backflippedstudios.com/mantel/grades/): Every grade from preschool to 12th with usual ages, 2026-27 birth dates, graduating class and the England equivalent.
+- [How old are kids in preschool and pre-K?](https://backflippedstudios.com/mantel/grades/preschool-and-pre-k/): Pre-K: age 4 turning 5. Preschool: age 3 turning 4. 2026-27 birth dates, kindergarten year and graduating class.
+- [How old are kids in kindergarten?](https://backflippedstudios.com/mantel/grades/kindergarten/): Ages 5 to 6. In 2026-27: born 2020 to 2021, class of 2039. Year 1 in England.
+- [How old are kids in 1st grade?](https://backflippedstudios.com/mantel/grades/1st-grade/): Ages 6 to 7. In 2026-27: born 2019 to 2020, class of 2038. Year 2 in England.
+- [How old are kids in 2nd grade?](https://backflippedstudios.com/mantel/grades/2nd-grade/): Ages 7 to 8. In 2026-27: born 2018 to 2019, class of 2037. Year 3 in England.
+- [How old are kids in 3rd grade?](https://backflippedstudios.com/mantel/grades/3rd-grade/): Ages 8 to 9. In 2026-27: born 2017 to 2018, class of 2036. Year 4 in England.
+- [How old are kids in 4th grade?](https://backflippedstudios.com/mantel/grades/4th-grade/): Ages 9 to 10. In 2026-27: born 2016 to 2017, class of 2035. Year 5 in England.
+- [How old are kids in 5th grade?](https://backflippedstudios.com/mantel/grades/5th-grade/): Ages 10 to 11. In 2026-27: born 2015 to 2016, class of 2034. Year 6 in England.
+- [How old are kids in 6th grade?](https://backflippedstudios.com/mantel/grades/6th-grade/): Ages 11 to 12. In 2026-27: born 2014 to 2015, class of 2033. Year 7 in England.
+- [How old are kids in 7th grade?](https://backflippedstudios.com/mantel/grades/7th-grade/): Ages 12 to 13. In 2026-27: born 2013 to 2014, class of 2032. Year 8 in England.
+- [How old are kids in 8th grade?](https://backflippedstudios.com/mantel/grades/8th-grade/): Ages 13 to 14. In 2026-27: born 2012 to 2013, class of 2031. Year 9 in England.
+- [How old are kids in 9th grade?](https://backflippedstudios.com/mantel/grades/9th-grade/): Ages 14 to 15. In 2026-27: born 2011 to 2012, class of 2030. Year 10 in England.
+- [How old are kids in 10th grade?](https://backflippedstudios.com/mantel/grades/10th-grade/): Ages 15 to 16. In 2026-27: born 2010 to 2011, class of 2029. Year 11 in England.
+- [How old are kids in 11th grade?](https://backflippedstudios.com/mantel/grades/11th-grade/): Ages 16 to 17. In 2026-27: born 2009 to 2010, class of 2028. Year 12 in England.
+- [How old are kids in 12th grade?](https://backflippedstudios.com/mantel/grades/12th-grade/): Ages 17 to 18. In 2026-27: born 2008 to 2009, class of 2027. Year 13 in England.
+
+## Graduating classes
+
+- [Graduating class by grade: which class of is my child?](https://backflippedstudios.com/mantel/class-of/): Which graduating class each grade belongs to in 2026-27, with typical birth dates and kindergarten years.
+- [Class of 2027: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2027/): In 12th grade for 2026-27. Born 2008 to 2009, kindergarten in fall 2014, graduation in spring 2027.
+- [Class of 2028: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2028/): In 11th grade for 2026-27. Born 2009 to 2010, kindergarten in fall 2015, graduation in spring 2028.
+- [Class of 2029: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2029/): In 10th grade for 2026-27. Born 2010 to 2011, kindergarten in fall 2016, graduation in spring 2029.
+- [Class of 2030: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2030/): In 9th grade for 2026-27. Born 2011 to 2012, kindergarten in fall 2017, graduation in spring 2030.
+- [Class of 2031: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2031/): In 8th grade for 2026-27. Born 2012 to 2013, kindergarten in fall 2018, graduation in spring 2031.
+- [Class of 2032: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2032/): In 7th grade for 2026-27. Born 2013 to 2014, kindergarten in fall 2019, graduation in spring 2032.
+- [Class of 2033: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2033/): In 6th grade for 2026-27. Born 2014 to 2015, kindergarten in fall 2020, graduation in spring 2033.
+- [Class of 2034: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2034/): In 5th grade for 2026-27. Born 2015 to 2016, kindergarten in fall 2021, graduation in spring 2034.
+- [Class of 2035: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2035/): In 4th grade for 2026-27. Born 2016 to 2017, kindergarten in fall 2022, graduation in spring 2035.
+- [Class of 2036: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2036/): In 3rd grade for 2026-27. Born 2017 to 2018, kindergarten in fall 2023, graduation in spring 2036.
+- [Class of 2037: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2037/): In 2nd grade for 2026-27. Born 2018 to 2019, kindergarten in fall 2024, graduation in spring 2037.
+- [Class of 2038: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2038/): In 1st grade for 2026-27. Born 2019 to 2020, kindergarten in fall 2025, graduation in spring 2038.
+- [Class of 2039: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2039/): In kindergarten for 2026-27. Born 2020 to 2021, kindergarten in fall 2026, graduation in spring 2039.
+- [Class of 2040: what grade are they in now?](https://backflippedstudios.com/mantel/class-of/2040/): In pre-K for 2026-27. Born 2021 to 2022, kindergarten in fall 2027, graduation in spring 2040.
+
+## School signs
+
+- [Free printable first day of school signs](https://backflippedstudios.com/mantel/school-signs/): Printable first day of school signs for every grade, a last day sign and an all about me sheet. One page each.
+- [First day of preschool sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-preschool-sign/): One page to print, with lines for age, what they love and favorite toy.
+- [First day of pre-K sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-pre-k-sign/): One page to print, with lines for age, favorite color and what they want to be.
+- [First day of kindergarten sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-kindergarten-sign/): One page to print, with lines for age, teacher, what they want to be and the graduating class.
+- [First day of 1st grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-1st-grade-sign/): One page to print, with lines for age, teacher and what they love to do.
+- [First day of 2nd grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-2nd-grade-sign/): One page to print, with lines for teacher, favorite book and what they want to learn.
+- [First day of 3rd grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-3rd-grade-sign/): One page to print, with lines for teacher, favorite subject and what they want to be.
+- [First day of 4th grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-4th-grade-sign/): One page to print, with lines for teacher, what they are good at and a plan for the year.
+- [First day of 5th grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-5th-grade-sign/): One page to print, with lines for teacher, favorite thing about school and a goal for the year.
+- [First day of 6th grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-6th-grade-sign/): One page to print, with lines for favorite subject and what they do after school.
+- [First day of 7th grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-7th-grade-sign/): One page to print, with lines for something new to try and favorite thing to do.
+- [First day of 8th grade sign to print](https://backflippedstudios.com/mantel/school-signs/first-day-of-8th-grade-sign/): One page to print, with lines for favorite subject and a goal before high school.
+- [First day of 9th grade sign to print (freshman year)](https://backflippedstudios.com/mantel/school-signs/first-day-of-9th-grade-sign/): One page to print, with lines for a plan for the year, plans after high school and the graduating class.
+- [First day of 10th grade sign to print (sophomore year)](https://backflippedstudios.com/mantel/school-signs/first-day-of-10th-grade-sign/): One page to print, with lines for favorite class, a plan for the year and the graduating class.
+- [First day of 11th grade sign to print (junior year)](https://backflippedstudios.com/mantel/school-signs/first-day-of-11th-grade-sign/): One page to print, with lines for a plan for the year, plans after high school and the graduating class.
+- [First day of 12th grade sign to print (senior year)](https://backflippedstudios.com/mantel/school-signs/first-day-of-12th-grade-sign/): One page to print, with lines for a favorite memory, plans after graduation and the graduating class.
+- [Last day of school sign to print](https://backflippedstudios.com/mantel/school-signs/last-day-of-school-sign/): A one-page last day of school sign for any grade, with four fill-in lines about the year and the summer.
+- [All about me printable interview sheet](https://backflippedstudios.com/mantel/school-signs/all-about-me-printable/): A one-page fill-in interview: age, height, favorites, best friend, what I want to be, a self-portrait box and a signature.
+
+## Common questions
+
+- Is Mantel free? Yes. The app is free with no limit on projects. Mantel Cloud, the optional backup, costs $5.99 a month or $29.99 a year in the US.
+- Is Mantel available for iPhone? Not yet. Mantel is on Google Play for Android now, and the iPhone version is coming soon.
+- Do I need an account? No. You can use the whole free app without one. You only need an account if you turn on cloud backup.
+- Where are my photos stored? On the free plan they are stored on your phone only. With Mantel Cloud they are also saved to your account so you can restore them on a new phone.
+- What happens if I lose my phone? On the free plan the projects are gone, because they only existed on that phone. With Mantel Cloud you sign in on the new phone and they download again.
+- Do my kids get accounts? No. Mantel is for parents. You enter a kid's name and birthday yourself, and you can change or delete them at any time.
+
+---
+
+# Photograph your kids' artwork before you throw it away
+
+URL: https://backflippedstudios.com/mantel/photograph-kids-artwork/
+
+The pile of drawings can't all stay. Mantel is an app for photographing each piece before it goes in the recycling. Take the photo, give it a title, tap whose it is, and it's saved with the date, their age and their grade. It's free on Google Play now, and the iPhone version is coming soon.
+
+## How saving a drawing works in Mantel
+
+Open Mantel and tap Camera. After you take the photo, one sheet asks for a title and shows a chip for each of your kids. If you only have one kid, or you were already looking at one kid's projects, that kid is picked for you. The sheet shows a line such as "Age 7 · 2nd grade" so you can see what will be saved. Tap Save and the drawing is in.
+If you leave the title alone, Mantel names the project with today's date. You can rename it later.
+
+## Getting through a whole pile
+
+The save sheet has a Take another button. Use it when one piece needs more than one shot, such as the front and inside of a card, so the photos land in the same project.
+If you already photographed things with your phone's normal camera, tap the gallery button on the home screen and pick the photos you want. They go into one project with the same title field and kid chips. For a stack of unrelated drawings, save them one at a time so each gets its own title.
+
+## What gets saved with each photo
+
+Every project keeps a title, the date, who made it, their age on that date and their school grade. You can add a description and tags such as art, school or lego. Years later the photo still tells you it was Maya's, she was seven, and it was second grade.
+Read how Mantel works out age and grade for the details.
+
+## Where the photos are stored
+
+On the free plan the photos are stored inside the app on your phone. Nothing is sent to a server, and you don't need an account. It also means the photos exist only on that phone. If the phone is lost or you delete the app, they are gone.
+Mantel Cloud is the optional paid backup that covers that. The privacy page lists exactly what stays on the phone.
+
+## Step by step
+
+1. Tap Camera It's the button at the bottom of the home screen.
+2. Take the photo Lay the drawing flat in good light and shoot. Tap Take another if the piece needs a second photo.
+3. Title it and tap the kid Type a name for the piece and tap the chip for whoever made it. Their age and grade appear on the sheet.
+4. Save The project is on your home screen, and the paper is yours to keep or recycle.
+
+## Common questions
+
+- Is it OK to throw away kids' artwork after taking a photo? That's up to you. A common approach is to keep a few favorites on paper and photograph the rest, so there is still a record of each one.
+- Can I add photos I already took? Yes. Tap the gallery button on the home screen and pick one or more photos from your phone.
+- Is there a limit on how many drawings I can save? No. The free app has no limit on projects. On the free plan the photos use storage space on your phone.
+- Does Mantel crop or straighten the photo? No. Mantel saves the photo as you took it. Lay the drawing flat and fill the frame for the best result.
+- Can I save videos? No. Mantel saves photos only.
+
+---
+
+# Organize your kids' artwork by age and grade
+
+URL: https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/
+
+Mantel labels each piece of artwork with who made it, how old they were and what grade they were in. You add each kid's birthday once, and the app works out the rest from the date of the project. It's a free app on Google Play now, and the iPhone version is coming soon.
+
+## How Mantel works out age and grade
+
+Open the menu, choose Kids and add each child with a name and a birthday. The birthday is optional, but it is what makes the labels work. When you save a project and tap a kid's chip, Mantel calculates their age on the project's date and the grade they were in that school year.
+Grades follow the usual US pattern: a child who turns five by September 1 starts kindergarten that fall, and the school year starts in August. The labels run from Preschool and Pre-K up to 12th grade.
+
+## If your kid started school early or late
+
+The birthday rule won't fit every child. On the kid's profile there is a Grade this school year field. Set it once to the grade they are really in, and Mantel uses that for the projects you save from then on. You can also change the age or grade on a single project when you edit it.
+If you'd rather not enter a birthday, set the grade by hand and leave the birthday empty. Projects will show the grade without an age.
+
+## Adding old artwork with the right age
+
+You may have a box of drawings from past years. To add one, open the menu and choose New project. Set the project date to when it was made and pick the kid. Mantel fills in the age and grade for that date, so a painting from two summers ago is labeled with the age they were then. Add the photo once the project is created.
+If you change the date on a project that is already saved, the age updates. Check the grade in the same form and correct it if needed.
+
+## Finding one kid's work later
+
+Above the project grid is a row of chips: one for each kid and one for each tag you have used, such as #art or #lego. Tap a kid to see only their projects, tap a tag to see one activity, or use both together. Projects are listed newest first, and each card shows the kid's name, age and grade under the title.
+The Memories screen brings a project back around its anniversary, so you see what they were making a year ago, or three.
+
+## Common questions
+
+- Do I have to enter my child's birthday? No, it's optional. Without it you can still tag projects with the kid's name and set a grade yourself.
+- Does it work for more than one kid? Yes. Add each kid on the Kids screen and tap the right chip when you save a project. The home screen filters by kid.
+- Can I filter artwork by year? There is no year filter. Projects are listed by date, newest first, with the age and grade on each card, and you can filter by kid or by tag.
+- Do the grade labels work outside the US? The labels are US-style grades such as Kindergarten and 1st grade. You can change or clear the grade on any project, but you can't rename the labels.
+- What happens to the projects if I remove a kid? The projects are kept. They are no longer linked to a profile, and you can tag them with a kid again from the project screen.
+
+---
+
+# Save your kids' school projects when you can't keep the real thing
+
+URL: https://backflippedstudios.com/mantel/save-kids-school-projects/
+
+A science fair volcano or a cardboard castle won't fit in a keepsake box. Mantel lets you keep it as a project: several photos together, with a title, the story behind it, who made it and what grade they were in. The app is free on Google Play now, and the iPhone version is coming soon.
+
+## One project, as many photos as it needs
+
+In Mantel a project can be a single photo or a whole set. For a model, you might take the front, the back and a close-up of the part they were proudest of. After each shot, tap Take another and the photos are saved together under one title.
+You can add more later. Open the project, tap Add photo, and either take a picture or choose one or more from your gallery. Tap any photo to see it full screen.
+
+## Write down the story while you remember it
+
+Each project has a description field for what it is and how it came about. A line or two is enough: what it was made of, what the assignment was, what went wrong the night before it was due. A photo can't hold that part, and you will have forgotten it in five years.
+You can also add tags, separated by commas, such as science, school or lego. Tags become filter chips on the home screen, so all the science projects are one tap away.
+
+## Start a project before it is finished
+
+Some projects take weeks. Open the menu and choose New project to create one with its details first and no photos yet. Add photos as the build goes along, then a last one when it is done.
+This also suits things that have to come apart, such as a lego build that needs to go back in the bin by Friday. Photograph it while it is standing and the project keeps every photo with the date.
+
+## Which kid made it, and in which grade
+
+Tap the kid's chip when you save and Mantel fills in their age and school grade for that date. If you saved in a hurry without choosing anyone, the project screen shows a Who made it? chip that tags a kid in one tap.
+The page on organizing by age and grade explains how the labels are worked out. When the project is saved, you can send it to family from the same screen.
+
+## Common questions
+
+- How many photos can one project have? Mantel doesn't set a limit. On the free plan the photos use storage space on your phone.
+- Can I add photos to a project later? Yes. Open the project and tap Add photo to take a picture or choose one or more from your gallery.
+- Can I tag two kids on one project? No. A project is linked to one kid. For a joint effort, pick one and name the other in the description.
+- Can I save school papers and worksheets too? Yes. Anything you can photograph can be a project, so a report card or a spelling test works the same way as a drawing.
+
+---
+
+# Share your kids' artwork with grandparents
+
+URL: https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/
+
+Mantel sends a project's photos to grandparents through the apps they already use, such as text messages or email. A caption with the title, your kid's name, age and grade goes along with it. They don't need to install anything. Mantel is free on Google Play now, and the iPhone version is coming soon.
+
+## How sharing a project works
+
+Open a project and tap the share icon at the top. Your phone's own share sheet opens with every photo in the project attached. Pick your messaging app, your email, or any other app on your phone that accepts photos, choose who it goes to, and send.
+To send a single photo, tap it to open it full screen and use the share icon there.
+
+## The caption Mantel writes for you
+
+Mantel adds a short caption built from the project's details. It looks like this:
+- Rainbow house, by Maya (age 7, 2nd grade)
+- Nov 21, 2026
+- The house Maya wants to live in when she grows up.
+The first line has the title, the kid's name, their age and grade. The date and your description follow. Most messaging and email apps put the caption in the message, where you can edit it before sending. A few apps take only the photos.
+
+## What grandparents need
+
+Nothing new. They get ordinary photos in a text or an email, the same as any other picture you send them. There is no app to install and no account to create. They can save the photos or reply in the same conversation.
+That makes it a fit for relatives who use a phone for calls and messages and not much else.
+
+## Is there a shared family album?
+
+No. Mantel has no feed or shared album, and no way to invite other people into your projects. Nothing you save is visible to anyone else. A project leaves your phone only when you choose it and send it.
+Sharing works the same on the free plan. The app doesn't upload the photos anywhere to share them; your messaging or email app does the sending. See what Mantel stores and where.
+
+## Step by step
+
+1. Open the project Tap its card on the home screen.
+2. Tap the share icon It's at the top of the project screen, next to edit and delete.
+3. Pick an app and a person Choose text, email or another app from your phone's share sheet, then choose the grandparent or the family group.
+4. Send The photos go out with the caption. Edit the caption first if you want to add a note.
+
+## Common questions
+
+- Do grandparents need to download Mantel? No. They receive normal photos by text, email or whichever app you send with.
+- Can I send to a family group chat? Yes. Pick your messaging app in the share sheet and choose the group, the same way you would share any photo.
+- Does sharing work on the free plan? Yes. Sharing uses your phone's share sheet and doesn't need an account or Mantel Cloud.
+- Can grandparents see everything I've saved? No. They see only what you send them. Mantel has no shared album or feed.
+
+---
+
+# A private app for your kids' artwork, with no account needed
+
+URL: https://backflippedstudios.com/mantel/private-kids-artwork-app/
+
+Mantel is an app for saving photos of your kids' artwork that works without an account. On the free plan the photos, titles and kid profiles are stored on your phone and are never sent to us. There are no ads. It's free on Google Play now, and the iPhone version is coming soon.
+
+## What stays on your phone
+
+On the free plan, and when you use the app without an account, everything you add is saved on your device only. That covers the photos, titles, descriptions, tags and dates of your projects, and the kid profiles with a name, an optional birthday, age and school grade. We never receive any of it.
+The data is protected by your phone's own security, such as its screen lock. The free plan has no limit on projects.
+
+## What the app does collect
+
+Mantel collects usage statistics and crash reports so bugs can be found and fixed. The statistics cover which screens and features are used, rough counts such as how many projects you have (in ranges), your device model and the OS and app version. They never include your photos, your project text or your kids' names.
+The app asks for camera and photo library access only to take or pick the photos you save. It doesn't access your location, contacts or microphone, it doesn't track you across other companies' apps, and your data is not sold or shared for advertising.
+
+## The trade-off of storing on your phone
+
+Keeping everything on the device means there is only one copy. If you delete the app or lose the phone, free-plan projects are gone, and they can't be moved to a new phone. The home screen says this plainly with a "Not backed up" notice.
+If that worries you, Mantel Cloud is an optional subscription that also saves your projects to your own account. It is off unless you turn it on.
+
+## Made for parents, with nothing public
+
+Mantel is for parents and other adults. Children don't get accounts, and what you enter about a child stays under your control. The app has no feed and no profiles, so nothing you save is visible to other users. A photo leaves the app only when you share it yourself.
+To wipe everything, open the menu, choose Account & privacy and tap Erase all data. If you have an account, the same screen has Delete account, which removes the account and its cloud data.
+
+## Common questions
+
+- Do I have to create an account? No. The whole free app works without one. An account is only needed if you turn on Mantel Cloud backup.
+- Can anyone else see my kids' photos? No. There is no feed or public profile, and on the free plan the photos stay on your phone unless you share them yourself.
+- Does Mantel show ads or sell data? No. The app shows no ads, and personal information is not sold, rented or shared for advertising.
+- Is it really free? Yes. The free app has no limit on projects. The only paid part is the optional Mantel Cloud backup.
+- How do I delete everything? Open the menu, choose Account & privacy and tap Erase all data, or Delete account if you signed in.
+
+---
+
+# Back up your kids' artwork photos so a lost phone doesn't lose them
+
+URL: https://backflippedstudios.com/mantel/back-up-kids-artwork-photos/
+
+Mantel Cloud is the optional backup for the Mantel app. It saves your kids' projects and photos to your account, so you can get them back on a new phone by signing in. It costs $5.99 a month or $29.99 a year in the US. The app itself is free on Google Play, with the iPhone version coming soon.
+
+## What Mantel Cloud backs up
+
+Mantel Cloud saves every project to your account: the photos, titles, descriptions, tags and dates, along with your kid profiles. When you subscribe, the app backs up what is already on your phone. After that, everything you add is backed up automatically.
+If a backup is interrupted, the home screen tells you how many projects are still only on the phone and shows a Back up button to finish the job.
+
+## Getting your projects onto a new phone
+
+Install Mantel on the new phone and sign in with the same account. Your projects download automatically.
+This only works for projects that were backed up. Free-plan projects can't be moved, because they only ever existed on the old phone. If you are about to switch phones and you have been using the free plan, turn on Mantel Cloud and let the backup finish while you still have the old phone.
+
+## What it costs and how to cancel
+
+Mantel Cloud is $5.99 a month or $29.99 a year in the US. Prices in other countries vary. It is a subscription through Google Play that renews automatically until you cancel, which you do in Google Play under Payments & subscriptions. Deleting the app or your account does not cancel it.
+Backup is tied to an account, so the app asks you to create one or sign in before you subscribe. The projects already on your phone move over to that account.
+
+## What happens if you stop paying
+
+Everything on your phone stays on your phone. New projects are saved on the device only, the same as the free plan. What you already backed up is kept for your account, so it is there if you subscribe again. You can remove it at any time by deleting your account.
+You don't need Mantel Cloud to use the app. The free plan has no limit on projects and keeps everything on your phone.
+
+## Common questions
+
+- How much does Mantel Cloud cost? $5.99 a month or $29.99 a year in the US. Prices in other countries vary.
+- Do I need Mantel Cloud to use the app? No. The app is free with no limit on projects. Mantel Cloud only adds backup to your account.
+- Is the backup encrypted? Yes. Data sent to the cloud is encrypted in transit and at rest, and each account can read only its own data.
+- Can I back up without an account? No. Backup is tied to an account so you can sign in and restore it. Creating one moves the projects on your phone over to it.
+- What happens to my photos if I cancel? The copies on your phone stay there. What was already backed up is kept for your account in case you subscribe again.
+
+---
+
+# Kids' artwork storage ideas for a pile that keeps growing
+
+URL: https://backflippedstudios.com/mantel/guides/kids-artwork-storage-ideas/
+
+The pile shrinks when every piece has one of a few places to go: on display for a while, into a small keep box, into a photo, off to a relative, or into the recycling. Set a limit for each place and sort a little every week.
+
+## Give new artwork one landing spot
+
+Pick one tray, basket or drawer where every drawing goes when it comes through the door. This keeps paper off the counters, and you sort one stack instead of handling each sheet five times. A shallow tray works better than a deep bin, because it fills up fast and tells you it's time to sort.
+Keep a pencil in the tray. Write the name and the date on the back of each piece as it arrives, while you still know both.
+
+## Display a few pieces and rotate them
+
+Give artwork a fixed amount of wall: a wire with clips, a cork board, the fridge door, or a few frames that open from the front. The number of slots is the limit. When a new piece goes up, an old one comes down and moves on to the keep box, a photo or the recycling.
+Let your kid choose what goes up. Hang the display away from direct sun if you can. Construction paper and marker ink fade quickly in bright light, so a piece you plan to keep shouldn't spend months in a sunny window.
+
+## Keep one box or portfolio per kid
+
+For the originals you want to keep, use one flat container per child that is bigger than the largest paper they use. An art portfolio, an under-bed box or a clean pizza box all work. When it is full, something has to come out before something new goes in.
+- Store paper flat. Thick paint cracks and flakes when a sheet is rolled or folded.
+- Keep the box in a lived-in room. Attics, basements and garages get damp and hot, and paper warps there.
+- Leave out anything made with pasta, cereal or other food, because it attracts pests.
+- Let glue and paint dry fully before stacking, or the sheets stick together.
+
+## Photograph what you can't keep
+
+A photo takes no shelf space, so you can keep a record of far more than a box will hold. It is also the only realistic way to keep large paintings, clay models and anything built from cardboard. Good light and a straight angle make most of the difference; see how to take good photos of kids' artwork.
+Your phone's camera and one album per child is enough to start. If you'd like the details saved for you, Mantel is an app made to photograph kids' artwork before it's thrown away, and it stores each photo with the child's name, age and grade.
+
+## Give some pieces a second use
+
+Artwork doesn't have to be stored to be valued. Large paintings make wrapping paper for family presents. A drawing folded in half is a birthday card. Strips cut from a painting become bookmarks. A few pieces can be mailed to grandparents, aunts and uncles, who see far less of it than you do.
+Ask the artist first. Some kids are delighted to see a painting turned into wrapping paper, and some are not.
+
+## Sort for ten minutes a week
+
+Storage only works if the pile is sorted regularly. Once a week, or whenever the tray is full, give each piece one decision: display, keep box, photograph, reuse or recycle. Sort with your kid when you can, and keep the session short so nobody dreads it.
+If choosing is the hard part, the guide on which kids' artwork to keep has a short set of tests you can apply to each piece.
+
+## Common questions
+
+- How much kids' artwork should I keep? There is no right number. A common limit is whatever fits in one box or folder per child per year.
+- Can kids' artwork go in the recycling? Plain paper and cardboard usually can. Pieces covered in glitter, foam, plastic or heavy glue often can't, so check your local recycling rules.
+- How do I store oversized paintings? Keep them flat in a large portfolio or between two sheets of cardboard under a bed. If there's no room for that, photograph them.
+- What about 3D crafts and models? Give them a shelf for a set time, photograph them from a few sides, then let them go. Most are too fragile to store for years.
+
+---
+
+# How to take good photos of your kids' artwork with a phone
+
+URL: https://backflippedstudios.com/mantel/guides/take-good-photos-of-kids-artwork/
+
+Lay the piece flat near a window, out of direct sun, and hold the phone directly above it so the edges of the paper line up with the edges of the screen. Bright, indirect daylight and a square-on angle fix most problems, including glare, shadows and skewed corners.
+
+## Use bright, indirect light
+
+Put the artwork near a window where daylight comes in but the sun doesn't fall directly on the paper. An overcast day is ideal. Outdoors, open shade works well. Direct sun gives hard shadows and washes out colors.
+Turn off the flash. It puts a bright spot in the middle of the picture, and wax crayon and glossy paint make it worse. Turn off the room lamps as well if you can. Lamp light is usually more yellow than daylight, and mixing the two gives the photo a color cast that is hard to remove.
+
+## Hold the phone flat and square to the paper
+
+Lay the piece on the floor or a table and hold the phone directly above it, parallel to the paper. If the phone is tilted, the rectangle of the page turns into a trapezoid, with one edge wider than the other. Move until the edges of the paper run parallel to the edges of your screen.
+Leave a thin border of background around the piece so you can crop later. A plain floor, a sheet or a large piece of poster board makes a good background. Wipe the lens, tap the screen on the artwork to focus, and hold still as you press the shutter.
+
+## Keep your shadow out of the picture
+
+When you lean over a drawing, you and your phone can block the light. Stand so the window is to one side of the artwork instead of behind you. If a shadow still falls across the paper, turn the piece or move to the opposite side.
+Holding the phone a little higher also helps. The piece gets smaller in the frame, but the shadow of your hands moves out of it, and you can crop the extra background afterwards.
+
+## Stop glare on shiny pieces
+
+Glare is a reflection of a light source. Glitter, glossy paint, metallic marker, laminated sheets and heavy wax crayon all bounce light straight back at the camera. Editing won't remove it, so fix it before you shoot.
+- Move the piece further from the window, or turn it, until the bright patch disappears from your screen.
+- Check for a ceiling light reflecting from above and switch it off.
+- For work in a frame, take it out from behind the glass if that is easy. If it isn't, shoot from a slight angle and accept a little skew.
+
+## Curled, oversized and textured pieces
+
+Paper that has been rolled will not lie flat. Press it under a few heavy books overnight, or hold the corners down with coins and crop them out later.
+For a painting too big to shoot from above, tape it to a wall or door with removable tape. Stand back and hold the phone level with the middle of the piece.
+Collage and anything with raised parts looks better with light from one side, which shows the texture. Models and sculptures need a different approach, covered in how to photograph a 3D school project.
+
+## Check the photo before the paper goes
+
+Zoom in on the photo straight away. Check that all four corners are in, any writing is readable and the colors look right. Retaking it now takes ten seconds. Once the paper is in the recycling there is no second chance.
+Then record whose it is and when it was made. The guide on what to write on kids' artwork lists the details worth saving. Some apps save them with the picture. Mantel, for example, lets you photograph kids' artwork before throwing it away and adds the child's age and grade.
+
+## Step by step
+
+1. Lay it flat near a window Choose a spot with bright daylight where the sun isn't shining directly on the paper.
+2. Turn off the flash and the lamps Daylight alone gives even light and true colors.
+3. Hold the phone directly above Keep it parallel to the paper and line up the edges of the page with the edges of the screen.
+4. Look for shadows and glare Move yourself or turn the piece until both are gone from the screen.
+5. Shoot, then zoom in to check Make sure the corners are in and the writing is readable before the paper goes anywhere.
+
+## Common questions
+
+- Is it better to scan or photograph kids' artwork? A flatbed scanner gives very even results for flat pieces that fit on the glass. A phone is faster and copes with large, bumpy or 3D work.
+- What time of day is best for photographing artwork? Any time the room is bright and the sun isn't falling straight on the piece. A window that faces away from the sun gives steady light for most of the day.
+- Should my child hold the artwork in the photo? It's worth one extra shot, because it shows the size of the piece and the kid at that age. Take the flat photo as well so the artwork itself is clear.
+- Do I need a special camera? No. Any recent phone camera is enough in good light.
+
+---
+
+# Which kids' artwork to keep and which to let go
+
+URL: https://backflippedstudios.com/mantel/guides/which-kids-artwork-to-keep/
+
+Keep the pieces that show who your kid was at that age: their own ideas, their own handwriting, the things they were proud of. Let go of worksheets, coloring pages and crafts where every child in the class made the same thing. A photo covers anything in between.
+
+## What is usually worth keeping
+
+- Self-portraits and family drawings. They show how your kid saw themselves and the people around them.
+- Firsts. The first time they wrote their name, the first drawing of a person with arms and legs.
+- Anything with their handwriting. Invented spelling and backwards letters are gone within a couple of years.
+- Their own ideas. A piece they thought up and made without instructions.
+- The one they talked about for days. Their pride is a good enough reason.
+- One piece from each obsession. The dinosaur year, the horse year, the year of maps.
+
+## What can usually go
+
+- Coloring pages and printed worksheets.
+- Template crafts, where the teacher cut the shapes and every child's version looks the same.
+- Duplicates. If there are ten rainbows from the same week, keep one.
+- Practice scribbles and half-finished pages in bulk.
+- Pieces made with food or loose glitter, which will not last in a box.
+- Anything neither of you can remember making or receiving.
+Letting these go is easier when you have already picked the keepers. You are clearing what is left, and the good ones are safe.
+
+## Set a limit before you sort
+
+Without a limit, every piece gets judged on its own, and almost every piece is a little bit special. A limit makes you compare pieces with each other, which is a much easier question.
+Pick a container or a number. One folder per school year works. So does roughly one piece a month. If the folder is full and a better piece arrives, the weakest one comes out. More ways to set up the containers are in kids' artwork storage ideas.
+
+## Ask the one who made it
+
+Kids often value different pieces than adults do. The careful painting you love may mean nothing to them, while a scribbled treasure map means a great deal. Let them pick a few favorites for the box or the wall, and add your own picks alongside theirs.
+Ask about a small group at a time, such as which two of these six, instead of holding up each piece and asking if it can go. If the conversation is the hard part, read how to throw away kids' artwork without guilt.
+
+## Photograph the in-between pile
+
+Keeping a piece on paper and keeping a record of it are two different things. Most of the maybes only need the second. A photo costs no space, so the bar for a photo can be much lower than the bar for the box.
+Any camera will do, as long as you note the name and date somewhere. Mantel can save a photo of each piece before you throw it away, labeled with your kid's age and grade, which leaves the paper pile for the true keepers.
+
+## Put the hard ones aside and look again later
+
+Some pieces you can't decide on. Put them in an envelope, write the date on it, and stop thinking about them. If your kid asks for one in the meantime, take it out and keep it.
+Open the envelope at the end of the school year, when you have the whole year's work to compare against. A few months of distance usually makes the choice obvious, and a piece nobody missed is easy to release.
+
+## Common questions
+
+- Is it bad to throw away my child's artwork? No. A kid who makes a lot produces more than any house can hold, and a small chosen set gets looked at far more than a full attic does.
+- Should I keep artwork from daycare and preschool? Keep a few that mark a change, such as the first drawing of a person. Those years produce the most paper, so photograph a sample of the rest.
+- What if my partner wants to keep everything? Agree on the size of the container first. Then each of you gets a share of the space to fill with your own picks.
+- Should I keep schoolwork as well as art? A small sample is enough for most families: a piece of writing from the start of the year and one from the end shows more than a full workbook.
+
+---
+
+# How to organize kids' school papers by year
+
+URL: https://backflippedstudios.com/mantel/guides/organize-school-papers-by-year/
+
+Use one file box per child with a folder for each grade, from preschool to 12th. During the year, papers collect in an inbox. A couple of times a year you pick the keepers and move them into that grade's folder, and the rest is photographed or recycled.
+
+## Set up one box per child
+
+Buy a lidded file box that takes hanging folders, one for each child. Label a folder for every year: preschool, pre-K, kindergarten, then 1st to 12th grade. That is fifteen folders, which leaves room for only a thin stack in each. The tight fit is useful, because it forces a choice every year.
+As each school year starts, write the year, the school and the teacher's name on that folder's tab or inside its cover. One box per child also means each kid can take theirs when they leave home.
+
+## Use an inbox during the year
+
+Put one tray per child near the place backpacks get emptied. Finished work, art and certificates go in the tray as they come home. Nobody has to decide anything on a busy weekday. A paper tray or a magazine file is big enough, and if it overflows before the term ends, sort early.
+Keep papers that need action somewhere else. Permission slips, forms to sign and anything with a deadline should never go in the tray, where they get buried under spelling tests.
+
+## What to keep from each grade
+
+- The report cards.
+- A piece of writing from the start of the year and one from the end.
+- A self-portrait or one favorite drawing.
+- The class photo and the school portrait.
+- One project or piece of work they were proud of.
+- Certificates, awards and a kind note from a teacher.
+That is about ten sheets a year. The daily worksheets, spelling lists and newsletters can go once the term is over. For help choosing between art pieces, see which kids' artwork to keep.
+
+## Keep official records in a separate file
+
+Some papers are records more than keepsakes. Report cards, test results, enrolment forms and any special education plans may be asked for when a child changes schools or needs support later. Keep the originals with your household paperwork, where you would look for a birth certificate, and put a copy or a photo in the memory box if you want it there too. The memory box is for looking back. The records file is for the day a school office asks for something, so it should be complete and easy to find.
+
+## Photograph what won't fit in a folder
+
+Posters, models, thick workbooks and paintings on large paper don't belong in a file box. Take a photo, and for a workbook photograph the cover and a few pages. Keep the photos sorted by child and grade, the same way as the paper.
+If you use Mantel for the photos, you add each kid's birthday once and the app will label each piece with their age and grade for the project's date. Projects are listed newest first with the grade on each card.
+
+## Sort twice a year
+
+Empty each inbox at the winter break and again in the first week of summer. Choose the keepers, write the date on the back in pencil, and drop them in the folder for that grade. The summer sort is the bigger of the two, and what to do with schoolwork at the end of the year walks through it step by step. Twice a year is enough for most families. If the trays overflow sooner, add a quick sort at spring break.
+
+## Common questions
+
+- Is a binder better than a file box? A binder with sheet protectors is nicer to flip through, but it is slower to fill and awkward for odd sizes. A file box is quicker, which matters if you want to keep the habit.
+- How long should I keep graded homework and tests? Many parents keep them until the report card for that term arrives, in case there is a question about a grade. After that, keep a sample and recycle the rest.
+- What if I'm starting with years of unsorted papers? Sort by child first, then by grade, using dates, teachers' names and handwriting as clues. A rough sort into the right year is good enough.
+- Can siblings share a box? It's better to give each child their own. The papers stay easy to tell apart, and each box can leave home with its owner.
+
+---
+
+# What to write on the back of your kids' artwork
+
+URL: https://backflippedstudios.com/mantel/guides/what-to-write-on-kids-artwork/
+
+Write their first name, the date and their age, in pencil, in a bottom corner on the back. If there's room, add what they said it is, in their own words. Those are the details you won't be able to work out later.
+
+## The four details that matter
+
+- Name. With more than one child in the house, unsigned drawings become impossible to tell apart within a few years.
+- Date. The month and year is enough.
+- Age. For children under five, write years and months, such as 3 years 8 months, because their drawings change a lot within a year.
+- What it is, in their words. "Daddy on a horse eating soup" is worth more than the drawing alone, and nobody will remember it by next month.
+
+## Extra details worth a few seconds
+
+For schoolwork, add the grade and the teacher's name. For anything made on a special day, note the occasion or the place: made at Grandma's, for Father's Day, on the first day of school. If someone helped, say who did which part.
+You don't need all of this on every sheet. A name, a date and an age on everything, and a longer note on the pieces you already know are keepers, is a habit you can keep up.
+
+## How to write on it without damaging it
+
+Use a soft pencil and light pressure, on the back, in a bottom corner. A ballpoint pressed hard leaves a dent you can see from the front, and marker ink can bleed through thin paper.
+- Wait until paint and glue are dry before turning a piece over.
+- Don't rely on sticky notes. They fall off in storage.
+- Ask before writing on the front. It is their picture.
+- For a model or sculpture, tie on a paper tag, or write the details on a card and place it beside the piece when you photograph it.
+
+## Write it the day it comes home
+
+A week later you won't remember which child drew it, never mind what it was meant to be. Keep a pencil where the artwork lands and label each piece as it arrives.
+To get the description, ask your kid to tell you about the picture and write down what they say, word for word. Their own phrasing is the part worth having. For a child too young to explain, note what you saw instead: what they used and how they went about it.
+
+## Labeling photos of artwork
+
+If the paper is going to be recycled, a note on the back disappears with it. Put the details where the photo can carry them. You can write them on a slip of paper that sits in the frame, rename the photo file, or keep an album for each child and year. For the photo itself, see how to take good photos of kids' artwork.
+An app can do the sums for you. In Mantel you enter each kid's birthday once, and it works out their age and grade for each piece from the date.
+
+## Working out the age on older pieces
+
+For a drawing from a past year, subtract the birth year from the year it was made. If the piece was made before their birthday that year, take one off. A child born in April 2019 was 6 in February 2026 and 7 in June 2026.
+If you only know the school year, write the grade. The guide on what grade a child is in at each age shows how to convert between the two.
+
+## Common questions
+
+- What if my child doesn't want me to write on their art? Write the details on a separate slip of paper and keep it with the piece, or take a photo and record them there.
+- Can I use permanent marker on the back? It can bleed through thin paper and show on the front. Pencil is the safer choice.
+- Do I need the exact date? No. The month and year is enough for most pieces. If all you know is the school year, write the grade.
+- How do I label something two kids made together? Write both names and both ages. If you can, add who did which part.
+
+---
+
+# How to photograph a 3D school project before it falls apart
+
+URL: https://backflippedstudios.com/mantel/guides/photograph-3d-school-projects/
+
+Photograph it at home before it travels to school, on a plain background, with window light coming from one side. Take one shot from the front at the model's own height, a few from other angles, close-ups of the best details, and one with the kid who made it.
+
+## Photograph it before it leaves the house
+
+A model is at its best the evening it is finished. After that it rides a bus, sits in a classroom and gets carried home again. Glue lets go, small parts fall off and cardboard sags.
+Take the photos as soon as the last piece is dry. If the project comes home in good shape with a ribbon or a grade on it, you can add one more photo then.
+
+## Set up a plain background
+
+Clear a table and push it against a wall. Take a large sheet of poster board, or an ironed bedsheet, and let it curve from the table up the wall behind the project. The curve hides the line where the table meets the wall, so the model seems to sit in empty space.
+Pick a background that contrasts with the project. White suits most things. A dark model, or one made of white paper and cotton balls, shows up better against a mid-colored sheet.
+
+## Light it from the side
+
+Flat artwork needs even light. A 3D project needs some shadow, because shadow is what shows its shape. Put the table near a window so daylight comes from one side, and keep direct sun off the model.
+If one side looks too dark, stand a white board or a sheet of paper on that side to bounce some light back. Leave the flash off. It flattens the shape and throws a hard shadow on the background. For drawings and paintings, use the method in how to take good photos of kids' artwork.
+
+## The shots to take
+
+- Front, straight on. Crouch so the phone is at the model's own height.
+- Three-quarter views. One from each side, slightly above.
+- From above, if the layout matters, as it does for a map or the floor of a diorama.
+- Close-ups. Tiny figures, hand-written labels, the detail they spent an hour on.
+- With the maker. Holding it or standing beside it, which also shows how big it was.
+For a science fair board, photograph the whole display, then each panel square-on and close enough that the text can be read.
+
+## Keep the story with the photos
+
+Write down what the assignment was, what it is made of, how long it took and what went wrong along the way. Add the grade and the teacher. In a few years that paragraph will matter as much as the pictures.
+A note on your phone or the back of a print will do. If you want it all in one place, Mantel is built to save kids' school projects as a set of photos with a title, a description and the kid's age and grade.
+
+## What to do with the real thing
+
+Agree an end date when the project comes home, such as the end of the month on the hallway shelf. When the date arrives, keep one small part if anything stands out: the title card, a figure, the ribbon. The rest can go, and the photos remain. Take a big model apart before it goes in the bin, and save reusable parts such as figures and craft supplies for the next project. Other ways to handle bulky pieces are in kids' artwork storage ideas.
+
+## Step by step
+
+1. Clear a table by a window You want daylight from one side and no direct sun on the model.
+2. Curve a plain sheet behind it Poster board or a bedsheet running from the table up the wall hides the background.
+3. Shoot the front at model height Crouch down so the phone is level with the middle of the project.
+4. Go around it Take the three-quarter views, a shot from above and close-ups of the details.
+5. Add the maker One photo with your kid holding it or standing beside it.
+6. Write down the story Note the assignment, the materials and the grade while everyone remembers.
+
+## Common questions
+
+- Should I take a video as well? A short video suits projects that move, light up or erupt. Take still photos too, because they are easier to look through later.
+- How do I photograph a project inside a box or behind glass? Turn off lights that reflect in the glass and shoot from a slight angle. For a shoebox diorama, light the inside by turning the open side towards the window.
+- What about clay and playdough sculptures? Photograph them while they are fresh. Playdough dries and cracks, and air-dry clay breaks easily.
+- How long should we keep the model itself? As long as someone enjoys looking at it and you have the space. Setting an end date on the day it comes home makes the goodbye easier.
+
+---
+
+# How to get your kids' artwork to grandparents who live far away
+
+URL: https://backflippedstudios.com/mantel/guides/kids-art-for-long-distance-grandparents/
+
+Send a photo the day a piece is made, and mail a few originals a few times a year. The photo keeps grandparents up to date with no effort on their side. The envelope gives them something to hold and put on the fridge.
+
+## Photo or original: when each one works
+
+A photo arrives in seconds and costs nothing. It works for models and sculptures that could never be mailed, and you still have the original afterwards.
+An original is the real thing, with the pencil dents and the glue. It takes days to arrive, costs a stamp, and once it is sent you no longer have it. Most families end up doing both: photos often, and a small envelope of originals now and then. Photograph anything you mail before it goes.
+
+## How to mail artwork so it arrives flat
+
+- Use a large flat envelope so nothing has to be folded.
+- Put the artwork between two pieces of thin cardboard. A cut-up cereal box works.
+- Let paint and glue dry completely first.
+- Write "Do not bend" on the front.
+- Leave out anything thick, rigid or shedding glitter. A stiff or lumpy envelope can cost more than a normal letter, so ask at the post office if you're unsure.
+Before you seal it, write your kid's name, age and the date on the back of each piece. See what to write on kids' artwork for what else is worth adding.
+
+## Make the photo worth receiving
+
+One clear photo with one line of explanation beats ten photos with none. Say what the piece is, how old your kid is now and anything they said about it. Send it through whatever the grandparent already reads, whether that is text messages, email or a family group chat. Tips for the picture itself are in how to take good photos of kids' artwork.
+If typing the caption each time is what stops you, Mantel writes it for you when you share your kids' artwork with grandparents from the app.
+
+## Let your kid do the showing
+
+On a video call, have your kid hold the piece up to the camera and explain it. Grandparents get to ask questions, and the artist gets an audience. Keep a few recent pieces near where you make calls so there is always something to show.
+Kids can also make things for a grandparent on purpose: a birthday card, a drawing of the last visit, a picture of the two of them. Pieces made for one particular person are the ones most worth mailing.
+
+## Pick a rhythm you can keep
+
+Good intentions fade when sharing depends on remembering. Tie it to something that already happens. Send a photo whenever a piece goes up on your display at home. Keep a folder marked with the grandparent's name, drop a piece in when one seems right for them, and mail the folder at the end of each school term or with a birthday card.
+Send a handful of chosen pieces each time instead of everything from the month.
+
+## Common questions
+
+- Is a shared photo album better than texting? A shared album keeps everything in one place, but relatives have to set it up and remember to look. A text or an email arrives where they already are.
+- What can grandparents do with the artwork they receive? Put it on the fridge, frame a favorite or keep a folder. They don't have to keep every piece either.
+- Can I turn a drawing into a gift? Many photo printing services can put a photo of a drawing on a card, a calendar or a mug. Start with a sharp, well-lit photo taken square-on.
+- What if the grandparents don't use a smartphone? Mail originals, or print a few photos and put them in with a letter. Email works too if they read it on a computer.
+
+---
+
+# What to do with your kids' schoolwork at the end of the year
+
+URL: https://backflippedstudios.com/mantel/guides/end-of-school-year-paper-sorting/
+
+Sort it once, in the first week of summer, in under an hour per child. Make four piles: keep on paper, photograph then recycle, recycle now, and school records. Finish by labeling the keepers with the grade and putting them with the other years.
+
+## Gather everything in one place first
+
+Empty the backpack, the folder the teacher sent home on the last day, the desk and locker bags, the fridge door and the tray where papers have been collecting. Check the car. Put it all on the floor or a big table, one child at a time.
+Seeing the whole year at once makes choosing easier. Twelve spelling tests in a row look like what they are, and the three pieces that stand out are obvious.
+
+## Sort into four piles
+
+- Keep on paper. A small pile: the best writing, a favorite drawing, anything with a teacher's note.
+- Photograph, then recycle. Good work that doesn't need to exist on paper, and anything too big for a folder.
+- Recycle now. Worksheets, spelling lists, newsletters and notices about events that have passed.
+- School records. The final report card, test results and anything you have to return or hand over next year.
+Half-used notebooks, pencils and folders make a fifth pile for the supply drawer.
+
+## Choose the keepers together
+
+Ask your kid for their top five from the year, then add your own. Good candidates are a piece of writing from September next to one from May, the project they worked on longest, and anything that shows what they were obsessed with this year. Aim for a pile thin enough to fit in one folder.
+If the keep pile is still thick, the tests in which kids' artwork to keep work for schoolwork too.
+
+## Photograph the second pile
+
+Do the whole pile in one session, by a window, with each piece flat on the floor. For a workbook or journal, photograph the cover, a page from the start and a page from the end.
+Keep the photos somewhere they stay labeled with the child and the grade. Mantel is one option: it lets you save kids' school projects as photos with a title, the kid's age and their grade, and a project can hold several photos.
+
+## Label and file what's left
+
+Write the name, the grade and the school year in pencil on the back of each keeper. Put them in that grade's folder and note the teacher and the school on the folder itself. If you don't have a system yet, how to organize kids' school papers by year describes a simple one. Add the class photo and a copy of the final report card, so the folder covers the whole year. The records pile goes with your household paperwork.
+
+## Finish the job the same day
+
+Take the recycling out before anyone has second thoughts. Empty the backpack completely, check its pockets for library books and forgotten forms, wipe it and hang it up for the next school year. Put the supplies away and write down what will need replacing.
+The aim is a clear table by the end of the hour. A half-sorted pile left on the counter tends to stay there until the next school year starts.
+
+## Step by step
+
+1. Empty every bag and folder Put one child's whole year on the floor or a table.
+2. Make four piles Keep on paper, photograph then recycle, recycle now, and school records.
+3. Pick the keepers Your kid chooses a top five and you add yours.
+4. Photograph the second pile Shoot everything in one session by a window, then recycle it.
+5. Label and file Name, grade and year on the back, then into that grade's folder.
+6. Take out the recycling Do it the same day and put the backpack away empty.
+
+## Common questions
+
+- Should I keep old workbooks and notebooks? Usually only a few pages. Photograph the cover and a page from the start and the end, or tear out the best pages and recycle the rest.
+- When is the best time to sort? Within a week or two of the last day of school. After that, nobody remembers what things were or why they mattered.
+- What if I have several years of unsorted papers? Do the current year first while it is fresh. Then take one older year at a time, on separate days.
+- My child wants to keep everything. What then? Give them their own box of a fixed size and let them decide what fills it. When it is full, something has to come out to make room.
+
+---
+
+# Is it safe to post your kids' artwork online?
+
+URL: https://backflippedstudios.com/mantel/guides/posting-kids-artwork-online-safely/
+
+A drawing on its own gives little away. The risk comes from what travels with it: a full name on the paper, a school name on a worksheet, a location saved in the photo, or an account that anyone can see. Check those four things, or send the picture privately to the people you had in mind.
+
+## What a piece of artwork can reveal
+
+- A full name. Kids sign their work, and teachers often add a surname.
+- The school. Worksheets and certificates carry the school's name or logo, the teacher's name and the class.
+- Age and birthday. "I am 6" or a birthday card puts a date of birth within reach.
+- Home details. A practice letter with your address on it, or a family portrait with everyone's names.
+- A face. If your kid is holding the piece, the post is a photo of your child as well.
+None of these is a problem in a text to Grandma. Together, on a public page, they describe one child quite precisely.
+
+## Check the photo as well as the paper
+
+Phones can save the place a photo was taken inside the photo file, if location is turned on for the camera. Some apps and sites remove that information when you post, and some leave it in. If you share artwork often, turning off location for the camera in your phone's settings is the simplest fix.
+Look at the background too. Mail on the table, a school sweatshirt on a chair and the view from your window all say something. A photo of the piece flat on a plain surface avoids this; see how to take good photos of kids' artwork.
+
+## Public post, private group or direct message
+
+A public post can be seen, saved and shared by anyone. Deleting it later removes it from your page but does nothing about copies other people made.
+A private account or group limits the audience to people you approved. It depends on the platform's settings staying as you set them, and on everyone on your list.
+A direct message or email goes only to the people you choose. They can forward it, but it starts with a far smaller audience.
+If the aim is for family to see the work, a message usually does the job with the least exposure.
+
+## Habits that take a few seconds
+
+- Crop out or cover the surname and the school name before posting.
+- Use a first name or a nickname in the caption.
+- Leave the school, the teacher and your town out of the text.
+- Check who can see the post before you publish it.
+- Ask your kid if they are happy for it to be shared. It is their work, and older children often have a view.
+- If other children's work or names are in the shot, crop to your own child's piece.
+
+## Keeping the collection itself private
+
+Where you store the photos matters as much as where you post them. For any app or service, check whether it needs an account, whether your photos are uploaded, whether other users can see them and what the company collects about you.
+Mantel is a private app for kids' artwork that works without an account. On the free plan the photos and your kids' details stay on your phone. The app does collect usage statistics and crash reports, which don't include your photos, your project text or your kids' names. The trade-off of keeping photos on one device is covered in where to store photos of kids' artwork.
+
+## Common questions
+
+- Can a stranger do anything with a photo of a drawing? A drawing with no name, school or location on it tells a stranger very little. The details attached to it are what to remove.
+- Does deleting a post remove the picture from the internet? It removes it from your account. Copies that other people saved or shared are out of your hands.
+- Is it OK to post artwork from my child's classroom wall? Other children's names and work may be in the picture. Crop to your own child's piece and follow the school's rules on sharing photos.
+- Is a private account safe enough? It is much more limited than a public one. It still relies on the platform and on every person you have approved, so the same habits are worth keeping.
+
+---
+
+# Where to store photos of your kids' artwork so you don't lose them
+
+URL: https://backflippedstudios.com/mantel/guides/where-to-store-photos-of-kids-artwork/
+
+Keep them in at least two places that can't fail together: your phone plus a cloud backup, or your phone plus a computer or an external drive. A photo that exists only on one phone can be lost with that phone, and by then the paper has usually been recycled.
+
+## Why one copy isn't enough
+
+Once the paper is gone, the photo is the original. Phones get dropped, stolen, left on trains and traded in. A phone that won't switch on takes everything stored only on it. Phone storage also fills up, and clearing space in a hurry is when photos get deleted by mistake.
+The fix is boring and reliable: make sure every photo exists in more than one place, and that the second place gets its copy without you having to remember.
+
+## The options, compared
+
+- Phone only. Free, private and needs no setup. It is a single copy.
+- Your phone's automatic cloud photo backup. Copies new photos without any effort. It needs an account, storage may cost money once the free amount is used, and the photos sit on a company's servers.
+- A computer or an external drive. You control it and pay once. You have to remember to do it, and a drive in the same house shares the risk of fire or theft.
+- Prints or a photo book. Readable in thirty years with no password. It costs money per page, so it suits a chosen few.
+
+## A simple rule: three copies, two kinds, one elsewhere
+
+A common rule for anything you can't replace is to keep three copies, on two different kinds of storage, with one of them somewhere other than your home. For a family that could be the phone, an automatic cloud backup, and an external drive you update at the end of each school year.
+Two copies is already far better than one. If you only do one thing, turn on an automatic backup, because a backup that depends on memory stops happening.
+
+## Check whether your cloud copy is a sync or a backup
+
+Many photo services sync: the phone and the cloud mirror each other. Delete a photo on the phone to free up space and it is deleted from the cloud as well, often after a short time in a trash folder. Find out how yours behaves before you clear anything.
+Don't count on copies you sent to relatives either. Many messaging apps shrink photos when they send them, so the version in a chat is a poor substitute for the original.
+
+## Keep the details with the photos
+
+A photo of a drawing with no name, age or date loses most of its meaning. Albums and captions you made in one photo app don't always come along when the files are copied somewhere else, so check that your second copy carries the labels too. Naming folders by child and year is crude but survives any move. The details worth recording are listed in what to write on kids' artwork.
+
+## If the photos live inside an app
+
+Photos kept inside an app are only as safe as that app's storage. Check whether they stay on the phone or go to an account, and what happens when you change phones.
+Mantel's free plan keeps projects on your phone only, so the phone is the single copy. Photos you brought in from your gallery are still in your gallery too, but the titles, ages and grades you added in Mantel are not. The optional Mantel Cloud subscription exists to back up kids' artwork photos and their details to your account. Storing photos online has privacy trade-offs of its own, covered in is it safe to post kids' artwork online.
+
+## Common questions
+
+- How often should I back up? Automatically, if you can. If you copy photos by hand, tie it to a date you won't miss, such as the end of each school term.
+- Is a USB stick good enough? As an extra copy, yes. They are easy to lose and easy to damage, so never make one the only copy.
+- What happens to the photos when I get a new phone? Photos in your phone's gallery usually move when you transfer or restore from a backup. Photos held inside individual apps may not, so check each app before you wipe the old phone.
+- Should I print the photos as well? A small book of each year's favorites is a backup that needs no account, and kids tend to pick it up and look through it.
+
+---
+
+# How to digitize a box of old kids' artwork
+
+URL: https://backflippedstudios.com/mantel/guides/digitize-old-kids-artwork/
+
+Sort the box by child and rough year first, then photograph or scan one year at a time. A phone camera is fast enough for a big backlog and copes with large or bumpy pieces, while a flatbed scanner gives a cleaner result for the flat favorites. Record the name and age with each image as you go.
+
+## Sort before you shoot
+
+Tip the box out and make one pile per child. Then split each pile into rough years or grades. Don't aim for exact dates yet. You only need groups you can work through one at a time. Put models and anything fragile to one side for a separate session.
+Thin each pile as you go. Coloring pages, worksheets and duplicates can go straight to the recycling, so you spend your time on pieces someone will want to see again.
+
+## Work out when each piece was made
+
+Old artwork is rarely dated, but there are clues:
+- A date, a grade or a teacher's name written on it.
+- The folder or envelope it was stored in.
+- Holiday themes, which give you the month.
+- How the name is written. Capital letters, reversed letters and cursive belong to different years.
+- Photos on your phone from that time that show the piece on the fridge.
+A grade is good enough. Most children are five when kindergarten starts and a year older for each grade after it, so 2nd grade means about seven.
+
+## Scanner or phone camera
+
+A flatbed scanner gives even light, true colors and a perfectly flat image. Most home scanners take paper up to about letter or A4 size, and placing, scanning and removing each piece is slow for a big pile. Flaking paint and loose glitter will end up on the glass.
+A phone camera takes any size, handles collage and 3D work, and needs only a few seconds per piece. The result depends on your light and on holding the phone straight, which is covered in how to take good photos of kids' artwork.
+Document-scanning modes on phones are built for text. They may crop into a drawing or bleach the paper to pure white, so check the result before you trust them with a whole pile.
+
+## Set up a batch station
+
+Choose a spot on the floor by a window and leave it set up. Each piece goes down in the same place, you shoot, and it moves to a done pile. Turn every piece the same way up so the photos don't need rotating later. A second person passing pieces and reading out the details doubles the speed.
+Do one child's year per sitting. Short sessions get finished, and each one ends with a complete group you can label in one go.
+
+## Attach the details as you go
+
+Label each group before starting the next, while the pile is still in front of you. Without an app, make an album or folder per child and year and add a caption to the pieces with a story.
+In Mantel, open the menu and choose New project for a piece from a past year. Set the project date to when it was made and pick the kid. The app fills in the age and grade they were on that date, and then you add the photo. The feature page on organizing kids' artwork by age explains how the labels are worked out.
+
+## Decide what happens to the paper
+
+Before anything is recycled, check the images and make sure a second copy exists somewhere other than your phone. The options are compared in where to store photos of kids' artwork.
+Then keep a small set of originals flat in one box per child, stored in a dry room inside the house, and let the rest go. Anything you would be sad to see only on a screen belongs in the box.
+
+## Step by step
+
+1. Sort by child and year Make one pile per kid, then split each into rough years or grades.
+2. Thin the piles Recycle worksheets, coloring pages and duplicates before you photograph anything.
+3. Set up by a window Pick one spot on the floor with good daylight and keep it for the whole job.
+4. Shoot one year per sitting Photograph or scan the group, then label it before starting the next.
+5. Add name, date and age Put the details in an album, a caption or an app while the pile is in front of you.
+6. Back up, then recycle Make sure a second copy exists before the paper goes.
+
+## Common questions
+
+- How long does it take? The shooting is quick. Sorting and labeling take most of the time, which is why one year per sitting works better than a single marathon.
+- What resolution should I scan at? 300 dpi is the usual setting for a print at the original size. Use 600 dpi if you plan to enlarge a piece.
+- Should I pay a service to do it? Some services will photograph a box you mail to them, for a fee. You still have to supply the names and dates, and the originals spend time in the mail.
+- Can I recycle the originals afterwards? Yes, once you have checked the images and have them in two places. Keep on paper the few you would miss holding.
+
+---
+
+# How to throw away kids' artwork without the guilt
+
+URL: https://backflippedstudios.com/mantel/guides/throw-away-kids-artwork-without-guilt/
+
+Decide what stays before you decide what goes, involve your kid in the choice, and make a record of the rest. With the favorites safe and a photo of the others, recycling the paper becomes a much smaller decision.
+
+## Why it feels bad
+
+Each drawing is tied to a day and an age, so putting it in the bin can feel like throwing away the day. There is also the fear of being caught, and the look on a small face when they find their picture under the coffee grounds.
+The arithmetic doesn't change, though. A child in preschool can bring home several pieces a day, and no house holds that for long. Keeping all of it means it sits in boxes where nobody looks. The useful question is how to let most of it go well.
+
+## Choose the keepers first
+
+Sorting feels different when you start by picking what stays. Set a limit, such as one folder or one box per year, and fill it with the best. Everything after that is what was left over, which is an easier thing to recycle than a pile you had to reject piece by piece. Hang one or two of the keepers where your kid can see them, so it is clear the good ones were kept.
+If you are unsure what earns a place, see which kids' artwork to keep.
+
+## Let your kid help decide
+
+Be plain about it: there isn't room for everything, so you keep the favorites and take pictures of the others. Then ask for their picks. Offer a small group, such as which two of these six, because asking about one piece at a time invites the answer "keep it" every time.
+Some kids care a lot about what happens to their work, and some have forgotten a piece by dinner. You will find out which kind you have. For very young children, a choice between two is plenty.
+
+## Make a record before it goes
+
+Take a photo of each piece with a note of who made it and when. Let your kid press the button if they like, and show them the photo afterwards so they know it has been saved.
+Any camera works for this. Mantel is an app made for the job: you photograph the artwork before throwing it away, tap whose it is, and it is saved with their age and grade.
+
+## Recycle it where it won't be found
+
+Don't leave a drawing face up on top of the bin. Put it under other paper, or take the recycling out the same day.
+If your kid finds one anyway, tell the truth: you kept the favorites, you took a picture of this one, and here is the picture. That goes better than pretending you don't know how it got there.
+Not everything has to be binned. Some pieces can wrap a present, and some can be mailed to a relative, as described in kids' artwork for long-distance grandparents.
+
+## If they change their mind later
+
+Sometimes a child asks for a piece that left weeks ago. Show them the photo. If it mattered a great deal, they can make another one, and the second version is often the one worth keeping.
+For pieces neither of you can decide on, use a waiting folder with a date on it. Anything nobody has asked about by then can go. Older kids can run their own box with a fixed size and make these calls themselves.
+
+## Common questions
+
+- Should I throw artwork away in secret? With toddlers who won't notice, quiet recycling is fine. With older kids it is better to include them, because finding their work in the bin is the thing to avoid.
+- At what age can kids help choose? As soon as they can point at a favorite. Keep the choice small for little ones, such as one of two.
+- What about pictures they made as a gift for me? Keep a few that were made for you, especially ones with a message in their writing. Photograph the others like any other piece.
+- Will I regret not keeping more? You might miss a piece or two. A small box of originals and a photo of everything else leaves very little truly gone.
+
+---
+
+# What grade is a child in at each age in the US?
+
+URL: https://backflippedstudios.com/mantel/guides/what-grade-by-age/
+
+In the US, most children start kindergarten at five and move up one grade each year, so a 7-year-old is usually in 1st or 2nd grade. For the usual grade, take the child's age on September 1 of that school year and subtract five: 5 is kindergarten, 6 is 1st grade, 7 is 2nd grade, and so on up to 17 for 12th grade.
+
+## Age and grade, year by year
+
+Each line shows the usual age at the start of the school year and the age most children reach during it.
+- Preschool: 3, turning 4
+- Pre-K: 4, turning 5
+- Kindergarten: 5, turning 6
+- 1st grade: 6, turning 7
+- 2nd grade: 7, turning 8
+- 3rd grade: 8, turning 9
+- 4th grade: 9, turning 10
+- 5th grade: 10, turning 11
+- 6th grade: 11, turning 12
+- 7th grade: 12, turning 13
+- 8th grade: 13, turning 14
+- 9th grade: 14, turning 15
+- 10th grade: 15, turning 16
+- 11th grade: 16, turning 17
+- 12th grade: 17, turning 18
+
+## How the cutoff date works
+
+To start kindergarten, a child has to be five by a set date. The date varies by state, and in some places by school district. September 1 is a common one.
+A child whose fifth birthday falls just after the cutoff waits until the next fall and is among the oldest in the class. A child whose birthday falls just before it is among the youngest. That is why two children born in the same calendar year can be a grade apart, and why a 7-year-old can be in either 1st or 2nd grade.
+
+## Why a child may not match the list
+
+The list gives the typical grade. Plenty of children are a year off it for ordinary reasons:
+- They started kindergarten a year later, or a year earlier, than the cutoff suggested.
+- They repeated a grade or skipped one.
+- They moved from a state or a country with a different cutoff.
+- They are homeschooled and don't follow grade levels closely.
+When you know the real grade, use it instead of the list.
+
+## Working out the grade for a past date
+
+This is the sum you need when labeling an old drawing or photo.
+- Find the school year the date falls in. A school year runs from late summer to early summer, so March 2027 belongs to the year that began in fall 2026.
+- Work out the child's age on September 1 at the start of that school year.
+- Subtract five. Zero is kindergarten, 1 is 1st grade, 2 is 2nd grade.
+A child born in April 2019 was 7 on September 1, 2026, so a drawing from March 2027 is from 2nd grade. More on recording these details is in what to write on kids' artwork.
+
+## Other countries count differently
+
+Grade names and starting ages are not the same everywhere. In England, for example, Year 1 is for children aged five to six, which lines up with kindergarten in the US, so the year numbers there run one ahead of US grade numbers. If your family has moved between school systems, use the name the child's school used at the time, and note the country beside it. School years differ too. In countries such as Australia the school year follows the calendar year, so the September rule above doesn't apply there.
+
+## Letting an app do the sum
+
+If you are labeling a lot of artwork or schoolwork, doing this by hand gets tedious. Mantel is an app for photographing kids' work that does it for you. You enter each kid's birthday once, and it will label each piece with their age and grade on the project's date, using the September 1 rule above.
+For a child who is off the usual pattern, you set their real grade once on their profile. A full workflow for a backlog is in how to digitize a box of old kids' artwork.
+
+## Common questions
+
+- What grade is a 7-year-old in? Usually 2nd grade if they were already 7 on September 1 at the start of the school year, and 1st grade if they turned 7 after that.
+- Do all states use September 1 as the cutoff? No. Many do, but the date differs between states and some leave it to local districts. The school district's enrolment page will state it.
+- Is preschool the same as pre-K? Usage varies. Pre-K usually means the year right before kindergarten, at about age four, and preschool often covers the year or two before that.
+- How do I work out a graduation year? Add 13 to the year they start kindergarten. A child who starts kindergarten in fall 2024 would normally graduate in spring 2037.

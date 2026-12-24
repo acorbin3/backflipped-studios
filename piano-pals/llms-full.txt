@@ -1,0 +1,887 @@
+# Piano Pals
+
+> A piano practice app for kids that listens to a real piano.
+
+Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: not released yet. Piano Pals is not released yet and its price has not been announced. Contact: hello@backflippedstudios.com
+
+## Features
+
+- [Piano Pals overview](https://backflippedstudios.com/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
+- [A piano app that listens to your child play a real piano](https://backflippedstudios.com/piano-pals/piano-app-that-listens/): Piano Pals hears a real piano or keyboard through the phone's microphone and checks each note your child plays. Coming to iPhone and Android.
+- [A wait mode piano app that pauses until your child finds the note](https://backflippedstudios.com/piano-pals/wait-mode-piano-app/): In Piano Pals, each song pauses at every note until your child plays the right key, at a slow, normal or fast speed. Coming to iPhone and Android.
+- [First piano lessons for kids, from Middle C to three chords](https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/): Short guided lessons in Piano Pals take a child from finding Middle C to a five-finger scale and the C, F and G chords. Coming to iPhone and Android.
+- [Piano note flashcards your child answers by playing the note](https://backflippedstudios.com/piano-pals/piano-note-flashcards/): Piano Pals shows a note on the treble staff and your child answers by playing it on a real piano or tapping the key. Coming to iPhone and Android.
+- [Import a MIDI or MusicXML file and practice it on the piano](https://backflippedstudios.com/piano-pals/import-midi-piano-practice/): Add your own songs to Piano Pals from MIDI or MusicXML files. The app turns the melody into a wait-mode song. Coming to iPhone and Android.
+- [A piano note identifier that names the note you just played](https://backflippedstudios.com/piano-pals/piano-note-identifier/): Magic Ears in Piano Pals listens through the microphone, names the piano note it hears and lights up the key. Coming to iPhone and Android.
+
+## Guides
+
+- [How to find Middle C on a piano or keyboard](https://backflippedstudios.com/piano-pals/guides/how-to-find-middle-c/): Find any C by the two black keys, then pick the right one on 88, 76, 61 and 49 key instruments.
+- [How to read treble clef notes](https://backflippedstudios.com/piano-pals/guides/how-to-read-treble-clef-notes/): The line notes, the space notes, where Middle C goes, and simple ways to practice note reading with a child.
+- [How many keys does a beginner keyboard need?](https://backflippedstudios.com/piano-pals/guides/how-many-keys-beginner-keyboard/): What 49, 61, 76 and 88 keys cover, what a beginner uses in the first year, and what matters besides the count.
+- [How long should a child practice piano each day?](https://backflippedstudios.com/piano-pals/guides/how-long-should-kids-practice-piano/): Commonly suggested practice times by age, what to fit into ten minutes, and signs that it is time to stop.
+- [What is wait mode in piano apps?](https://backflippedstudios.com/piano-pals/guides/what-is-wait-mode-piano/): What wait mode does, how it differs from playing in time, and what it does not check.
+- [How piano apps hear your piano, and what helps them hear well](https://backflippedstudios.com/piano-pals/guides/how-piano-apps-hear-your-piano/): How microphone listening works, why notes get misheard, and how to set up the phone, the room and the keyboard.
+- [Easy first piano songs for kids, with letter notes](https://backflippedstudios.com/piano-pals/guides/easy-first-piano-songs/): Six familiar tunes in order of difficulty, from three notes to six, with the letters to play.
+- [MIDI vs MusicXML: what the files are and where they come from](https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
+- [How to play the C major scale and the first three chords](https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
+- [How to help your child practice piano when you don't play](https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
+
+## Piano chords
+
+- [Piano chords: chord finder and chart](https://backflippedstudios.com/piano-pals/piano-chords/): See and hear any major, minor or dominant 7th chord on a keyboard, with a chart of all 36.
+- [The C major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/c-major/): C, E, G. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-flat-major/): D flat, F, A flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-major/): D, F sharp, A. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-major/): E flat, G, B flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-major/): E, G sharp, B. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-major/): F, A, C. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F sharp major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-major/): F sharp, A sharp, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/g-major/): G, B, D. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-flat-major/): A flat, C, E flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-major/): A, C sharp, E. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B flat major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-major/): B flat, D, F. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B major chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-major/): B, D sharp, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C minor chord on piano (Cm)](https://backflippedstudios.com/piano-pals/piano-chords/c-minor/): C, E flat, G. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C sharp minor chord on piano (C#m)](https://backflippedstudios.com/piano-pals/piano-chords/c-sharp-minor/): C sharp, E, G sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The D minor chord on piano (Dm)](https://backflippedstudios.com/piano-pals/piano-chords/d-minor/): D, F, A. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E flat minor chord on piano (Ebm)](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-minor/): E flat, G flat, B flat. Keyboard diagram, sound, formula, three positions and fingering.
+- [The E minor chord on piano (Em)](https://backflippedstudios.com/piano-pals/piano-chords/e-minor/): E, G, B. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F minor chord on piano (Fm)](https://backflippedstudios.com/piano-pals/piano-chords/f-minor/): F, A flat, C. Keyboard diagram, sound, formula, three positions and fingering.
+- [The F sharp minor chord on piano (F#m)](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-minor/): F sharp, A, C sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G minor chord on piano (Gm)](https://backflippedstudios.com/piano-pals/piano-chords/g-minor/): G, B flat, D. Keyboard diagram, sound, formula, three positions and fingering.
+- [The G sharp minor chord on piano (G#m)](https://backflippedstudios.com/piano-pals/piano-chords/g-sharp-minor/): G sharp, B, D sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The A minor chord on piano (Am)](https://backflippedstudios.com/piano-pals/piano-chords/a-minor/): A, C, E. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B flat minor chord on piano (Bbm)](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-minor/): B flat, D flat, F. Keyboard diagram, sound, formula, three positions and fingering.
+- [The B minor chord on piano (Bm)](https://backflippedstudios.com/piano-pals/piano-chords/b-minor/): B, D, F sharp. Keyboard diagram, sound, formula, three positions and fingering.
+- [The C7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/c7/): C, E, G, B flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The D flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d-flat-7/): D flat, F, A flat, C flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The D7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/d7/): D, F sharp, A, C. Keyboard diagram, sound, formula, four positions and fingering.
+- [The E flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e-flat-7/): E flat, G, B flat, D flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The E7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/e7/): E, G sharp, B, D. Keyboard diagram, sound, formula, four positions and fingering.
+- [The F7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f7/): F, A, C, E flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The F sharp 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/f-sharp-7/): F sharp, A sharp, C sharp, E. Keyboard diagram, sound, formula, four positions and fingering.
+- [The G7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/g7/): G, B, D, F. Keyboard diagram, sound, formula, four positions and fingering.
+- [The A flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a-flat-7/): A flat, C, E flat, G flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The A7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/a7/): A, C sharp, E, G. Keyboard diagram, sound, formula, four positions and fingering.
+- [The B flat 7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b-flat-7/): B flat, D, F, A flat. Keyboard diagram, sound, formula, four positions and fingering.
+- [The B7 chord on piano](https://backflippedstudios.com/piano-pals/piano-chords/b7/): B, D sharp, F sharp, A. Keyboard diagram, sound, formula, four positions and fingering.
+
+## Piano scales
+
+- [Piano scales: all 12 major and 12 minor scales](https://backflippedstudios.com/piano-pals/piano-scales/): See and hear all 24 major and natural minor scales, with a key signature chart.
+- [The C major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-major/): C D E F G A B C. No sharps or flats, with a diagram, sound and the chords in the key.
+- [The D flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-flat-major/): D♭ E♭ F G♭ A♭ B♭ C D♭. Five flats, with a diagram, sound and the chords in the key.
+- [The D major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-major/): D E F♯ G A B C♯ D. Two sharps, with a diagram, sound and the chords in the key.
+- [The E flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-flat-major/): E♭ F G A♭ B♭ C D E♭. Three flats, with a diagram, sound and the chords in the key.
+- [The E major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-major/): E F♯ G♯ A B C♯ D♯ E. Four sharps, with a diagram, sound and the chords in the key.
+- [The F major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-major/): F G A B♭ C D E F. One flat, with a diagram, sound and the chords in the key.
+- [The F sharp major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-sharp-major/): F♯ G♯ A♯ B C♯ D♯ E♯ F♯. Six sharps, with a diagram, sound and the chords in the key.
+- [The G major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-major/): G A B C D E F♯ G. One sharp, with a diagram, sound and the chords in the key.
+- [The A flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-flat-major/): A♭ B♭ C D♭ E♭ F G A♭. Four flats, with a diagram, sound and the chords in the key.
+- [The A major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-major/): A B C♯ D E F♯ G♯ A. Three sharps, with a diagram, sound and the chords in the key.
+- [The B flat major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-flat-major/): B♭ C D E♭ F G A B♭. Two flats, with a diagram, sound and the chords in the key.
+- [The B major scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-major/): B C♯ D♯ E F♯ G♯ A♯ B. Five sharps, with a diagram, sound and the chords in the key.
+- [The C minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-minor/): C D E♭ F G A♭ B♭ C. Three flats, with a diagram, sound and the chords in the key.
+- [The C sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/c-sharp-minor/): C♯ D♯ E F♯ G♯ A B C♯. Four sharps, with a diagram, sound and the chords in the key.
+- [The D minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/d-minor/): D E F G A B♭ C D. One flat, with a diagram, sound and the chords in the key.
+- [The E flat minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-flat-minor/): E♭ F G♭ A♭ B♭ C♭ D♭ E♭. Six flats, with a diagram, sound and the chords in the key.
+- [The E minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/e-minor/): E F♯ G A B C D E. One sharp, with a diagram, sound and the chords in the key.
+- [The F minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-minor/): F G A♭ B♭ C D♭ E♭ F. Four flats, with a diagram, sound and the chords in the key.
+- [The F sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/f-sharp-minor/): F♯ G♯ A B C♯ D E F♯. Three sharps, with a diagram, sound and the chords in the key.
+- [The G minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-minor/): G A B♭ C D E♭ F G. Two flats, with a diagram, sound and the chords in the key.
+- [The G sharp minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/g-sharp-minor/): G♯ A♯ B C♯ D♯ E F♯ G♯. Five sharps, with a diagram, sound and the chords in the key.
+- [The A minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/a-minor/): A B C D E F G A. No sharps or flats, with a diagram, sound and the chords in the key.
+- [The B flat minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-flat-minor/): B♭ C D♭ E♭ F G♭ A♭ B♭. Five flats, with a diagram, sound and the chords in the key.
+- [The B minor scale on piano](https://backflippedstudios.com/piano-pals/piano-scales/b-minor/): B C♯ D E F♯ G A B. Two sharps, with a diagram, sound and the chords in the key.
+
+## Piano notes
+
+- [Piano notes: where every note is on the keyboard](https://backflippedstudios.com/piano-pals/piano-notes/): A labeled notes chart, a finder page for each of the 12 notes, and printable keyboard layouts.
+- [Where is C on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-c/): C is the white key just to the left of each group of two black keys.
+- [Where is C sharp (D flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-c-sharp-d-flat/): C sharp (D flat) is the left black key in each group of two black keys.
+- [Where is D on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-d/): D is the white key between the two black keys in each group of two.
+- [Where is D sharp (E flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-d-sharp-e-flat/): D sharp (E flat) is the right black key in each group of two black keys.
+- [Where is E on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-e/): E is the white key just to the right of each group of two black keys.
+- [Where is F on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-f/): F is the white key just to the left of each group of three black keys.
+- [Where is F sharp (G flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-f-sharp-g-flat/): F sharp (G flat) is the left black key in each group of three black keys.
+- [Where is G on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-g/): G is the white key between the first and second black keys in each group of three, counting from the left.
+- [Where is G sharp (A flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-g-sharp-a-flat/): G sharp (A flat) is the middle black key in each group of three black keys.
+- [Where is A on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-a/): A is the white key between the second and third black keys in each group of three, counting from the left.
+- [Where is A sharp (B flat) on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-a-sharp-b-flat/): A sharp (B flat) is the right black key in each group of three black keys.
+- [Where is B on the piano?](https://backflippedstudios.com/piano-pals/piano-notes/where-is-b/): B is the white key just to the right of each group of three black keys.
+- [88-key piano layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/88-key-piano-layout/): A0 to C8, 52 white and 36 black keys. Printable chart with every key named.
+- [76-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/76-key-keyboard-layout/): E1 to G7, 45 white and 31 black keys. Printable chart with every key named.
+- [61-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/61-key-keyboard-layout/): C2 to C7, 36 white and 25 black keys. Printable chart with every key named.
+- [49-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/49-key-keyboard-layout/): C2 to C6, 29 white and 20 black keys. Printable chart with every key named.
+- [37-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/37-key-keyboard-layout/): 22 white and 15 black keys. Printable chart with every key named.
+- [25-key keyboard layout with every note labeled](https://backflippedstudios.com/piano-pals/piano-notes/25-key-keyboard-layout/): 15 white and 10 black keys. Printable chart with every key named.
+
+## Virtual piano
+
+- [Virtual piano: play piano online](https://backflippedstudios.com/piano-pals/virtual-piano/): A free on-screen piano with note names. Play by tap, mouse or computer keyboard.
+
+## Common questions
+
+- When will Piano Pals be available? Piano Pals is coming to iPhone and Android. A release date has not been announced.
+- How much will Piano Pals cost? The price has not been announced yet.
+- Do we need a real piano to use it? No. Every song, lesson and flashcard set can be done on the on-screen keyboard. The app is made to be used at a real piano or keyboard, with the phone listening.
+- What kind of piano or keyboard does it work with? Any instrument the phone's microphone can hear, including acoustic pianos, digital pianos and small keyboards with speakers. A keyboard played through headphones cannot be heard.
+- What does the app use the microphone for? It listens to the piano to check which notes are played. Without microphone access the app still works through the on-screen keys.
+- Does my child need to be able to read? Songs can be followed by matching the colors and letters on the notes and keys. Lesson instructions are written on the screen and not read aloud, so a younger child will need someone to read them.
+
+---
+
+# A piano app that listens to your child play a real piano
+
+URL: https://backflippedstudios.com/piano-pals/piano-app-that-listens/
+
+Piano Pals is a kids piano app that listens through the phone's microphone while your child plays a real piano or keyboard. It works out which note was played and uses that to move songs, lessons and flashcards forward. There is no cable to connect. Piano Pals is coming to iPhone and Android and is not out yet.
+
+## How the app hears the piano
+
+Stand the phone on the music rest or next to the keys. When your child presses a key, Piano Pals takes the sound from the microphone, finds its pitch and matches it to a piano note. A note counts once it has been heard steadily for about an eighth of a second, so a key brushed by accident is less likely to register. Repeated notes, like the run of Es at the start of Jingle Bells, are picked up one by one because each fresh key strike is louder than the note fading before it. The screen shows whether the microphone is on, so you can tell at a glance that the app is listening.
+
+## Which pianos and keyboards work
+
+Any instrument the microphone can hear will work. That covers an upright or grand piano, a digital piano with its speakers on, and a small battery keyboard. A keyboard played through headphones will not work, because no sound reaches the phone.
+Small keyboards sometimes sit an octave above or below a full piano, and a phone microphone can mishear which octave a note is in. Piano Pals allows for both. In songs, it accepts the right letter within one octave of the written note when it hears a real instrument. The listening range runs from the low bass to about three octaves above Middle C, which covers the built-in songs and lessons.
+
+## Single notes and chords
+
+The listening picks out one pitch at a time, which is what beginner melodies need. A tune played one key after another is checked note by note.
+Chords are handled differently. When your child presses three keys together on a real piano, the microphone hears a blend of sound. The app moves on when it hears any note that belongs to the chord, so it does not check that all three keys went down. On the on-screen keyboard, each note of the chord has to be tapped. The chord lessons are described on the first lessons page.
+
+## Using Piano Pals without a piano or without the microphone
+
+Every screen that listens also has an on-screen keyboard. Tapping a key plays a piano tone and counts as playing that note, so a song or lesson can be finished with taps alone. The same thing happens if you choose not to allow microphone access. The app shows the microphone as off and carries on with taps.
+After the app plays one of its own tones, it ignores the microphone for a moment. That stops the phone's speaker from answering for your child.
+
+## Common questions
+
+- Do I need a cable or a special keyboard? No. Piano Pals listens through the phone's built-in microphone, so an ordinary acoustic piano or a keyboard with speakers is enough.
+- Does it work with a digital piano or electronic keyboard? Yes, as long as the sound comes out of speakers. With headphones plugged in, the phone cannot hear the notes.
+- Will a noisy room confuse it? It can. The app listens for any clear pitch, so singing or music from a TV may be picked up as notes. A quiet room with the phone close to the piano works best.
+- Does the app record my child? The microphone is used to work out which note is playing. In the version described here, that happens in the app as the sound arrives and no recording is saved.
+- When can I download it? Piano Pals is coming to iPhone and Android. A release date has not been announced.
+
+---
+
+# A wait mode piano app that pauses until your child finds the note
+
+URL: https://backflippedstudios.com/piano-pals/wait-mode-piano-app/
+
+In Piano Pals, every song runs in wait mode. Colored notes move toward a play line, and the song stops at each one until your child plays that key on a real piano or on the screen. Nothing scrolls past while they are still looking for it. Piano Pals is coming to iPhone and Android.
+
+## How wait mode works in a song
+
+After a short lead-in, the notes of the song move toward a play line next to the keys. Each note is drawn in its own color and shows its letter name. When a note reaches the line, the song stops and waits. Your child plays the note and the song carries on to the next one.
+A wrong key does not end the song. It resets the current streak, and the song keeps waiting on the same note. However long the search takes, the next note does not arrive until this one has been played.
+
+## What happens when a child gets stuck on a note
+
+If a note has been waiting for about three and a half seconds, a hint appears. The screen names the key to press, for example "Press the G key!", and that key glows on the on-screen keyboard. Your child can then play it on the piano or tap it.
+A note played after a hint still moves the song forward. It is left out of the first-try count that decides the stars at the end.
+
+## Slow, normal and fast speeds
+
+Each song can be played at three speeds. Slow gives a beginner more time to see the next note coming. Normal is the song's own tempo, and fast is quicker than that for a child who knows the tune.
+The speed changes how quickly the next note arrives at the line. The waiting stays the same at every speed: the song still stops at each note until it is played. A child can learn a song on slow and come back to it on normal once the notes are familiar.
+
+## Color coded notes that match the keys
+
+Each note letter has its own color. C is red, D is orange, E is yellow, F is light green, G is teal, A is purple and B is pink. A note in a song and its key on the on-screen keyboard are marked with the same color, and the letter is printed on both. A child who does not know the letter names yet can start by matching red to red.
+
+## Stars, streaks and the built-in songs
+
+The app keeps count of how many notes in a row were right on the first try. At the end, the song earns one, two or three stars based on first-try notes. Three stars takes 90 percent or more, and two stars takes 65 percent. The best result for each song is saved on the phone.
+The built-in songs are well-known tunes that run from easy to harder, from Hot Cross Buns and Mary Had a Little Lamb up to Jingle Bells and the opening of Für Elise. You can also add your own songs.
+
+## Step by step
+
+1. Pick a song Start with an easy one. Hot Cross Buns uses three notes.
+2. Choose a speed Pick slow, normal or fast.
+3. Play each note at the line The song waits at every note until the right key is played on the piano or tapped on the screen.
+4. See the stars The song ends with one to three stars, and you can play it again or pick another.
+
+## Common questions
+
+- Does the song keep going if my child plays a wrong note? No. The song stays paused on the same note until the right key is played. A wrong key only resets the streak.
+- Does my child have to play in time? No. There is no rhythm score. Stars depend on how many notes were right on the first try, before a wrong key or a hint.
+- Which songs are included? Nursery and folk tunes plus a few classics, including Twinkle Twinkle Little Star, Old MacDonald Had a Farm, Ode to Joy, Happy Birthday and Jingle Bells.
+- Can a song be played without a real piano? Yes. The on-screen keyboard plays a tone and counts as the note, so a whole song can be finished with taps.
+
+---
+
+# First piano lessons for kids, from Middle C to three chords
+
+URL: https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/
+
+Piano Pals has short guided lessons for a child who is sitting at a piano for the first time. They cover finding Middle C next to the two black keys, a five-finger scale, the C major scale and the C, F and G chords. Each step waits for your child to play it. Piano Pals is coming to iPhone and Android.
+
+## What the lessons cover
+
+Each lesson is short and has a single job. The lessons include:
+- Find the Keys: C, D, E, F and G, each located by the black keys beside it.
+- Five Finger Scale: thumb on C, one finger per key, up to G and back down.
+- C Major Scale: all eight notes from C to C, up and down.
+- Your First Chord: C, E and G one at a time, then together.
+- More Chords: F and G: the F chord (F, A, C) and the G chord (G, B, D).
+- Chord March: C to F to C, then C to G to C.
+
+## How a lesson step works
+
+Each step shows a short instruction in words a child would use, such as where D hides between the two black keys. Under it is a row of colored bubbles, one for each note to play, in order. For single notes, the key to press glows on the on-screen keyboard.
+When the right note is heard from the piano or tapped on the screen, its bubble is marked as played and the next one lights up. The step ends when every bubble in the row has been played. Finishing the last step plays a fanfare and marks the lesson as done.
+
+## Wrong notes are ignored in lessons
+
+A lesson cannot be failed. If your child presses a key that is not the one being asked for, nothing happens and the step keeps waiting. Songs and flashcards work differently, because they count first-try answers toward stars. In a lesson, a child can hunt around the keyboard for as long as it takes.
+A lesson can be closed at any point and repeated as often as you like. It starts again from its first step each time.
+
+## How the chord lessons work on a piano and on the screen
+
+In the chord lessons, all the notes of the chord light up together on the on-screen keyboard. On a real piano, your child presses the three keys at once. The microphone hears the blended sound, and the step moves on when it picks out any note that belongs to the chord.
+On the on-screen keyboard, each note of the chord is tapped in turn, in any order. Each one is marked as it is collected, and the step is done when all three have been tapped.
+
+## Reading the instructions, and what to play next
+
+The instructions are written on the screen and are not read aloud, so a child who is not reading yet will need someone beside them. A lesson has no timer. A step is finished when its notes have been played, at whatever pace your child manages.
+After the lessons, Hot Cross Buns and Mary Had a Little Lamb stay inside the five notes from the Find the Keys lesson, and both play in wait mode. The note reading flashcards show the same notes on the staff.
+
+## Common questions
+
+- Does my child need to be able to read? The prompts are text on the screen with no voice-over. A child who is not reading yet can follow the glowing keys and colored bubbles while an adult reads the short instructions aloud.
+- How long is each lesson? Each lesson is a short run of steps, and a step is a handful of notes. There is no timer.
+- Do the lessons teach fingering? In a simple way. The Five Finger Scale lesson has your child put their thumb on C and use one finger for each key up to G.
+- Can the lessons be done without a real piano? Yes. Every lesson, including the chord lessons, can be finished by tapping the keys on the screen.
+
+---
+
+# Piano note flashcards your child answers by playing the note
+
+URL: https://backflippedstudios.com/piano-pals/piano-note-flashcards/
+
+Piano Pals includes note reading flashcards for kids. A note appears on the treble staff, and your child answers by playing it on a real piano or tapping the matching key on the screen. A five-page picture guide explains lines and spaces first. Piano Pals is coming to iPhone and Android and is not out yet.
+
+## How the flashcards work
+
+Each card shows one note on a treble staff with the question "What note is this? Play it!". Your child answers on the piano, where the microphone listens, or on the on-screen keyboard. A right answer moves straight to the next card.
+A wrong answer makes the card shake, and the same card stays up. After two wrong tries, the card names the note and the right key glows. The cards are shuffled every time a set is opened, so the notes come up in a different order on each run.
+
+## Three flashcard sets, from five notes to eleven
+
+- First Five: 8 cards using Middle C up to G.
+- Growing Up: 10 cards covering the octave from Middle C to the C above.
+- Staff Master: 12 cards from Middle C up to the F on the top line of the staff.
+All three sets use the treble clef and white keys only. There are no bass clef cards and no sharps or flats in the version described here.
+
+## Meet the Staff, a picture guide to read first
+
+Before the cards, a swipeable guide called Meet the Staff explains how notes are written. It has five pages, each with a drawing of notes on the staff:
+- the five lines and four spaces, with the treble clef
+- the line notes E, G, B, D and F
+- the space notes, which spell FACE
+- Middle C on its own short line below the staff
+- how each step up the staff is the next white key on the piano
+The last page has a button that goes straight into the first flashcard set.
+
+## Answering on a real piano or on the screen
+
+The two ways of answering are checked a little differently. On a real piano, the app accepts the right letter in any octave, because a phone microphone can mistake which octave a note is in. On the on-screen keyboard, your child has to tap the exact key, which ties the note on the staff to one place on the keys.
+The on-screen keyboard is cut down to the range of the current set, so the first set shows a single octave. Its white keys carry letter labels in the app's note colors.
+
+## Stars for each set
+
+A set finished with no wrong answers earns three stars. One or two wrong answers earns two stars, and more than that earns one. The best result for each set is saved on the phone and counts toward your child's star total. The cards have no timer, so your child can take as long as they need over each one.
+
+## Common questions
+
+- Does it include bass clef flashcards? No. The flashcards and the staff guide use the treble clef only, from Middle C up to the F on the top line.
+- Are sharps and flats included? No. Every card is a white-key note.
+- Can my child answer by tapping a letter name? No. Answers are given by playing the note, on a real piano or on the on-screen keyboard.
+- What happens after a wrong answer? The card shakes and stays up. After the second wrong try, the app names the note and lights the correct key.
+
+---
+
+# Import a MIDI or MusicXML file and practice it on the piano
+
+URL: https://backflippedstudios.com/piano-pals/import-midi-piano-practice/
+
+Piano Pals lets you add your own songs from MIDI and MusicXML files. Pick a file on your phone, and the app turns its melody into a song your child plays in wait mode, with the same colored notes and stars as the built-in songs. Piano Pals is coming to iPhone and Android and is not released yet.
+
+## Which file types can be imported
+
+Piano Pals reads standard MIDI files ending in .mid or .midi, and MusicXML files ending in .xml, .musicxml or .mxl, which is the compressed kind. MusicXML is the format that notation programs and sheet music scanning apps export. A piece that exists only on paper can be brought in once it has been scanned or typed into one of those and exported.
+If you pick any other kind of file, the app tells you which types it accepts and nothing is added.
+
+## What the app does with the file
+
+Songs in Piano Pals are played one note at a time, so an imported file is reduced to its melody. Where several notes sound together, the app keeps the highest one and drops the rest. In a MusicXML file with more than one part, it keeps the part with the most notes. Tied notes are joined into one long note, and the tempo is taken from the file when it has one.
+Files that are already melody-only convert best. A full piano arrangement will still import, and what you get is its top line.
+
+## Where the song shows up and how it plays
+
+The new song appears in the app's song list straight away, named after the file. A file called ode_to_joy.mid becomes "Ode To Joy". A message after the import shows how many notes were found, which is a quick way to see whether the melody came through.
+An imported song plays like a built-in one. The notes wait at the line, the three speeds are available and the best star result is saved. The wait mode page explains how that works.
+
+## Removing a song and what happens to your file
+
+Long-press an imported song's card to remove it. The app asks you to confirm first. Removing a song deletes the app's own copy and leaves your original file where it was. Built-in songs cannot be removed this way.
+Imported songs are stored inside the app on that phone. They stay available after the original file is gone, and they would need importing again on another device.
+
+## Step by step
+
+1. Save the file to your phone Put the MIDI or MusicXML file somewhere the phone's file picker can reach, such as its downloads folder.
+2. Tap Add Song Add Song opens the phone's file picker.
+3. Pick the file The app converts it and shows a message with the song's name and note count.
+4. Play it from the song list The song appears with the others. Tap it to play in wait mode.
+
+## Common questions
+
+- Can I import a PDF or a photo of sheet music? No. Piano Pals reads MIDI and MusicXML files. A PDF or photo has to be converted to MusicXML first with a sheet music scanning or notation program.
+- Will chords and the left hand be imported? No. The import keeps a single melody line, taking the highest note wherever notes overlap.
+- Why does my imported song have some wrong notes? If the file has an accompaniment that rises above the tune, the highest-note rule can pick those notes. Exporting only the melody track or part before importing gives a cleaner result.
+- Can I add film or pop songs? The app converts any MIDI or MusicXML file you give it, and it is up to you to use files you have the right to use. The built-in list sticks to traditional and classical tunes.
+
+---
+
+# A piano note identifier that names the note you just played
+
+URL: https://backflippedstudios.com/piano-pals/piano-note-identifier/
+
+Magic Ears is a screen in Piano Pals that listens through the phone's microphone and tells you which note it hears. Play a key on a piano and the note name appears in a colored circle while the matching key lights up on the screen. Piano Pals is coming to iPhone and Android and is not released yet.
+
+## What Magic Ears shows when you play a note
+
+Open Magic Ears from the home screen and play any single note. A large circle in the middle of the screen shows the note name and its octave number, such as C4 for Middle C. Black keys are named as sharps, so the key between F and G shows as F#.
+The circle glows in that note's color, the same color the note has everywhere else in the app. Below it, a small on-screen keyboard lights the key that was heard. Notes above or below that keyboard are still named, though no key lights up. The name clears shortly after the sound stops.
+
+## Checking that the app can hear your piano
+
+Magic Ears is a quick way to test your setup before a song or lesson. Put the phone where it will sit during practice and play a few keys across the piano. If the names on the screen match the keys, the microphone is hearing the instrument well enough for the rest of the app.
+If nothing shows, check that microphone access is allowed and move the phone closer. If the screen says the mic is off, the on-screen keys still work. Tap one to hear its tone and see its name. The page on how Piano Pals listens has more on which keyboards work.
+
+## A note-naming toy for curious kids
+
+There are no right or wrong answers on this screen. A child can play any key and see what it is called, hunt for every C on the piano, or check a guess before looking. Tapping the on-screen keys works the other way round: your child picks a key by name and hears how it sounds.
+Because the app listens for pitch in general, it can also react to other steady sounds, such as a sung note.
+
+## What it can and cannot identify
+
+Magic Ears names one note at a time. If two or more keys are pressed together it shows one of them at most, so it will not name a chord. It listens from the low bass up to about three octaves above Middle C, which leaves out the very lowest and highest keys on a full piano.
+It shows the nearest note name and does not show how sharp or flat the pitch is, so it cannot be used as a tuner. A quiet room helps, since any clear pitch nearby can be picked up.
+
+## Common questions
+
+- Can it identify chords? No. It detects a single pitch at a time, so with a chord it shows one note at most.
+- Does it show which octave the note is in? Yes. The note is shown with its octave number, so Middle C appears as C4.
+- Can I use it as a piano tuner? No. It shows the nearest note name only and does not show how far off pitch a note is.
+- Does Magic Ears work without the microphone? It needs the microphone to name notes from a real piano. Without microphone access you can still tap its on-screen keys to hear and see each note.
+
+---
+
+# How to find Middle C on a piano or keyboard
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-to-find-middle-c/
+
+Middle C is the C nearest the middle of the keyboard. Look for the group of two black keys closest to the center. The white key just to the left of that pair is Middle C, and on a full 88-key piano it is the fourth C from the left.
+
+## Find any C first: the white key left of two black keys
+
+The black keys on a piano come in groups of two and three, all the way along. Every C is the white key that sits just to the left of a group of two black keys. That rule works on any piano or keyboard, whatever its size.
+Play every C you can find, from the low end to the high end. They sound like the same note at different heights. The distance from one C to the next is called an octave, and it covers eight white keys if you count both Cs.
+
+## Which C is Middle C on a full piano
+
+A full piano has 88 keys and eight Cs. Middle C is the fourth C counting from the left. It is the C closest to the center, and on many pianos it sits close to the maker's name above the keys. It is a few keys to the left of the exact center, so pick the pair of black keys nearest the middle and take the white key to its left.
+Musicians also call this note C4, because it is the fourth C from the bottom of a full piano.
+
+## Middle C on 61-key, 76-key and 49-key keyboards
+
+Smaller keyboards have fewer Cs, so the count changes.
+- 61 keys: the usual layout runs from C to C and has six Cs. Middle C is the third C from the left.
+- 76 keys: the lowest key is usually an E. Middle C is again the third C from the left.
+- 49 keys: there are five Cs, and Middle C is normally the third, in the center of the keyboard.
+Some keyboards have octave or transpose buttons that shift every key up or down. If one has been pressed, the counting rule gives the wrong C until you reset it. Mini keyboards with 25 to 37 keys vary by model, so check the manual or test the key as described below.
+
+## How to check you have the right C
+
+A tuner app, or any app that names the note it hears, will show C4 when you play Middle C. If it shows C3 or C5, you are one octave too low or too high, so move to the next C along and try again.
+You can also check by ear. Find a recording of Middle C and play your key next to it. The right key sounds the same height as the recording. A neighboring C sounds clearly lower or higher. For reference, Middle C is about 261.6 Hz when a piano is tuned to the usual standard of 440 Hz for the A above it.
+
+## Where Middle C sits in written music
+
+Piano music uses two staves, one above the other, and Middle C sits between them. In the treble clef, which usually shows the right hand, it is on a short extra line just below the staff. In the bass clef, which usually shows the left hand, it is on a short extra line just above the staff. Both are the same key. The guide to reading treble clef notes goes up the staff from there.
+
+## What to do once you have found it
+
+Many beginner books start with the right thumb on Middle C and one finger on each of the next four white keys: D, E, F and G. Plenty of first tunes use only those five keys. From there, a child can learn each white key by the black keys beside it. D sits between the two black keys, and F is just left of the group of three. The C major scale starts on the same key. Piano Pals has first piano lessons for kids that begin with finding these keys.
+
+## Step by step
+
+1. Find two black keys near the middle Look for the group of two black keys closest to the center of the keyboard.
+2. Take the white key to the left The white key just left of the pair is a C.
+3. Count the Cs from the left Middle C is the fourth C on 88 keys and the third C on most 76, 61 and 49 key keyboards.
+4. Check it Play the key into a tuner or note-naming app. It should show C4.
+
+## Common questions
+
+- Is Middle C exactly in the middle of the piano? No. On an 88-key piano it is the 40th key from the left, a few keys to the left of the exact center. It is the C nearest the middle.
+- Why does my keyboard call Middle C C3? Octave numbering is not the same everywhere. Most piano teaching calls Middle C C4, while some keyboard makers and music programs label the same key C3.
+- Is Middle C the same key for both hands? Yes. It is one key that either hand can play. It is written just below the treble staff and just above the bass staff.
+- Should I put a sticker on Middle C? A small removable sticker is a common way to help a child at the start. Take it off once they can find the two black keys on their own.
+
+---
+
+# How to read treble clef notes
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-to-read-treble-clef-notes/
+
+The treble staff has five lines and four spaces, and each one stands for one white key on the piano. From the bottom up, the lines are E, G, B, D and F, and the spaces are F, A, C and E. Middle C sits on its own short line just below the staff.
+
+## What the staff and the treble clef show
+
+Music is written on a staff of five lines. A note is an oval placed on a line or in a space, and the higher it sits, the higher it sounds. The treble clef is the curly sign at the start of the staff. It tells you which notes the lines and spaces stand for. In piano music it usually shows the notes for the right hand, from around Middle C upward.
+The treble clef is also called the G clef. Its curl wraps around the second line from the bottom, and that line is the G above Middle C. If you forget the rest, you can count up or down from that G.
+
+## The line notes: E, G, B, D, F
+
+A note on a line has the line running through the middle of the oval. From the bottom line to the top line, the notes are E, G, B, D and F. A common memory phrase is Every Good Boy Does Fine. Your child can make up a phrase of their own with the same first letters.
+The bottom line E is the E just above Middle C. The top line F is much higher. If you count Middle C as one, it is the eleventh white key.
+
+## The space notes spell FACE
+
+A note in a space sits between two lines and touches both. From the bottom space to the top space, the notes are F, A, C and E, which spells the word FACE. The C in the third space is the next C above Middle C, one octave up.
+Two more notes hang on the edges of the staff. D sits just under the bottom line, and G sits just on top of the top line. With those two, the lines and the spaces, you can read every white key from D up to that high G.
+
+## Where Middle C goes
+
+Middle C is too low to fit on the treble staff, so it gets a short line of its own just below it. That short line is called a ledger line. The note looks like an oval with a small dash through its middle. The D next door sits in the gap between that ledger line and the bottom line of the staff. If you are not sure which key Middle C is, see how to find Middle C.
+
+## Line, space, line, space: each step is the next white key
+
+The music alphabet has seven letters, A to G, and then starts again at A. Moving up the staff from a line to the next space, or from a space to the next line, moves one letter forward and one white key to the right. From Middle C the notes go C on its ledger line, D below the staff, E on the bottom line, F in the first space, G on the second line, and so on.
+This idea saves a lot of memorizing. A child who knows one note can work out its neighbors by stepping up or down. Sharps and flats, which use the black keys, are marked with extra signs and can wait until the white-key notes are familiar.
+
+## Ways to practice note reading with a child
+
+A few minutes at a time is enough for this. Some things to try:
+- Start with Middle C, D and E, and add one new note at a time.
+- Have your child say the letter and then play the key, so the note on the page is tied to a place on the piano.
+- Draw a large staff on paper and let your child place a coin on a line or space for you to name.
+- Point at two notes in a piece they already play and ask which one is higher.
+Flashcards work well too, on paper or in an app. Piano Pals includes piano note flashcards that a child answers by playing the note.
+
+## Common questions
+
+- What is the difference between treble clef and bass clef? The treble clef shows higher notes and is usually played by the right hand. The bass clef shows lower notes for the left hand. The same line stands for a different note in each clef, so learn one at a time.
+- What does Every Good Boy Does Fine mean? The first letters are the treble clef line notes from bottom to top: E, G, B, D and F.
+- What comes after G in the music alphabet? A. Music uses only the letters A to G, and the same seven letters repeat all the way up the keyboard.
+- Does my child need to read music before starting piano? No. Many beginners start by finding keys and copying short tunes, and add note reading alongside. A teacher can advise what suits your child.
+
+---
+
+# How many keys does a beginner keyboard need?
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-many-keys-beginner-keyboard/
+
+A beginner can start on 61 keys, which is the size most often suggested for a child's first keyboard. A full piano has 88 keys. The extra keys at each end are used in later pieces, so a child who keeps going with lessons will want the full range in time.
+
+## The common keyboard sizes
+
+- 88 keys: the full range of a piano, with 52 white keys and 36 black keys. That is a little over seven octaves.
+- 76 keys: a little over six octaves. It loses a few notes at each end.
+- 61 keys: five octaves, running from C to C.
+- 49 keys: four octaves.
+- 25 to 37 keys: mini keyboards with two or three octaves, often with narrower keys.
+An octave is the distance from one C to the next C, which is eight white keys if you count both ends.
+
+## What a beginner plays in the first year
+
+First tunes sit under one hand, on five neighboring white keys near Middle C. After that, both hands play together, each resting in its own five-key position. Scales start at one octave and grow to two. All of that happens in the middle of the keyboard. The lowest and highest keys come into use later, in longer and harder pieces.
+That is why 61 keys is commonly suggested as enough to start with. A 49-key keyboard has room for two hands in beginner positions, and it runs out sooner.
+
+## When 61 keys is enough and when to get 88
+
+There is no fixed rule, but these points cover most cases.
+- If your child is trying piano out, or space and budget are tight, 61 keys is a reasonable start.
+- If your child has weekly lessons and plans to continue, ask the teacher. Later pieces use notes beyond five octaves, and the teacher's own piano will have 88 keys.
+- Some families buy 88 keys at the start so they do not have to replace the instrument. That is a budget choice more than a need.
+A second-hand acoustic piano is another route to 88 keys. It needs tuning from time to time and cannot be played with headphones.
+
+## Key size and feel matter as much as the count
+
+Check three things in the description before you look at the number of keys.
+- Full-size keys: the same width as piano keys, so what the hand learns carries over to any piano. Mini keys are narrower and are harder to move on from.
+- Touch-sensitive keys: the note is louder when the key is pressed harder. Without this, a child cannot practice playing loud and soft.
+- Weighted keys: the keys push back the way an acoustic piano's do. Most 88-key digital pianos have them, and many 61-key keyboards have a lighter feel.
+A music rest, a socket for a sustain pedal and built-in speakers are also worth having.
+
+## Using a small keyboard with a piano app
+
+Piano apps connect to a keyboard in one of two ways. Some listen through the phone or tablet's microphone, which needs the keyboard's speakers to be on. Others use a USB or Bluetooth connection, which needs a keyboard that has one. Check which your app uses before you buy. A piano app that listens through the microphone works with any keyboard it can hear.
+Small keyboards are sometimes set an octave higher or lower than a piano, so find Middle C before the first song. The guide on how piano apps hear your piano covers setup.
+
+## Common questions
+
+- Can you learn piano on a 61-key keyboard? You can start on one. Beginner pieces fit within five octaves. Later pieces that use the lowest and highest notes need more keys.
+- Is a 49-key keyboard too small for a child? It has room for both hands in beginner positions, so it works for a first try. It runs out of keys sooner than a 61-key keyboard.
+- Do all pianos have 88 keys? Almost all modern pianos do. Some older instruments have 85 keys.
+- Do I need weighted keys to start? No. Weighted keys help a child who has lessons on an acoustic piano, because the feel is closer. First tunes can be learned without them.
+
+---
+
+# How long should a child practice piano each day?
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-long-should-kids-practice-piano/
+
+For a young beginner, the usual advice is short sessions on most days: around 5 to 10 minutes for a child of 4 to 6, and 10 to 20 minutes for a child of 7 to 9. These are starting points that teachers and music schools commonly give, and children vary. If your child has a teacher, follow their plan first.
+
+## Common starting points by age
+
+- Ages 4 to 6: about 5 to 10 minutes a day.
+- Ages 7 to 9: about 10 to 20 minutes a day.
+- Ages 10 and up: about 20 to 30 minutes a day for a beginner.
+A rule of thumb some teachers use is about two minutes for each year of age. Five or six days a week is a common target, with a day or two off. None of these figures is a requirement. They are a place to start, and you can adjust them after a couple of weeks of watching how your child copes.
+
+## Why short and often is the usual advice
+
+A young child's attention runs out quickly. A session that ends before they are tired is easier to start again the next day. A session that drags on until someone is upset makes tomorrow harder.
+Spreading practice out also means more chances to remember. Five days of ten minutes brings your child back to the same piece five times. One long session a week leaves six days in between to forget where the fingers go.
+
+## What to fit into a ten-minute session
+
+A simple order keeps a short session from drifting.
+- Warm up, one or two minutes. Find Middle C, or play five keys up and back.
+- The new or hard part, about five minutes. Pick one line or one bar of the current piece and play it slowly a few times.
+- Something they like, two or three minutes. End with a piece your child already knows and enjoys.
+Some children watch the clock. For them, count repetitions and leave the timer out: play this line three times, then the favorite song once.
+
+## Signs to stop or shorten the session
+
+Wriggling, guessing at notes and the same mistake getting worse are all signs that your child has had enough for now. Stop after something that went well, even if the planned time is not up. A child who finishes on a line they can play is more willing to come back.
+If ten minutes is too long, split it. Two sessions of five minutes, one in the morning and one after school, cover the same ground. A missed day is fine. Pick up the routine the next day without making up the time.
+
+## Building a routine that needs less nagging
+
+Tie practice to something that already happens every day, such as after breakfast or before dinner. Keep the piano open and the music on the stand, so starting takes no setup. Sit close by, at least for the first few minutes. A paper chart with one tick per day lets your child see the run of days grow.
+You do not have to play the piano to do any of this. The guide on helping a child practice when you don't play has more on what to say and ask.
+
+## How a piano app fits into practice time
+
+A song in an app is a clear task with an end, which suits a short session. Decide in advance whether app time counts as practice or comes on top of it, and tell your child. If a teacher has set pieces, those come first.
+For young children, look for an app that lets them take each note at their own pace. A wait mode piano app pauses the song until the right key is played, so there is no rush. The guide to what wait mode is explains how that works.
+
+## Common questions
+
+- Is 30 minutes too long for a 5 year old? It is more than the 5 to 10 minutes usually suggested at that age. If your child is happily playing for longer, there is no need to stop them.
+- Should my child practice piano every day? Most days is the common aim, such as five or six days a week. A regular day off is fine.
+- Does playing for fun count as practice? It is time at the piano, which is worth having. Pieces set by a teacher still need a few minutes of their own.
+- What time of day is best for piano practice? Pick a time when your child is rested and the house is fairly quiet. Late evening, when a child is tired, is usually the hardest slot.
+
+---
+
+# What is wait mode in piano apps?
+
+URL: https://backflippedstudios.com/piano-pals/guides/what-is-wait-mode-piano/
+
+Wait mode is a practice setting in piano apps where the music stops at each note and carries on only when you play the right key. Nothing moves past while you are still looking for the note. It lets a beginner get the notes right first and deal with speed later.
+
+## How wait mode works
+
+The app shows the notes that are coming up. Depending on the app, they may be colored blocks moving toward a keyboard, a line of sheet music, or one highlighted note. When the next note is due, the music pauses. The app checks what you play and moves on when it matches.
+A wrong key usually leaves the music paused on the same note, so you can try again. Some apps add a hint if you have been stuck for a few seconds, such as showing which key to press.
+
+## Wait mode compared with playing in time
+
+The other common setting keeps the music moving at a set speed, like a backing track. Apps give it different names, such as play-along or tempo mode. The differences are simple.
+- Who sets the pace: in wait mode you do. In a play-along mode the song does.
+- Missed notes: in wait mode the song stays on the note. In a play-along mode the note goes by and you carry on.
+- What is checked: wait mode checks which key you played. A play-along mode also checks when you played it.
+Many apps also have slower speed settings that sit between the two.
+
+## What wait mode is good for
+
+Wait mode takes away time pressure. That suits the first run through a new piece, when the job is to find out which keys it uses. It also suits a hard bar that needs working out one note at a time.
+It fits young beginners for the same reason. A small child can take several seconds to find a key, and a song that scrolls on without them soon stops being fun. A wait mode piano app made for kids stays on the note for as long as the search takes.
+
+## What wait mode does not check
+
+Because the song waits, wait mode usually does not check rhythm. Long notes and short notes can all come out the same length, and the app will still move on. A tune learned only this way may have the right notes and uneven timing.
+You can add the timing in other ways. Clap or sing the tune before playing it. Count the beats out loud. Once the notes are familiar, raise the speed setting, or play along with a slow metronome or a recording. Wait mode also cannot see hands, so finger choice and hand shape are still a job for a teacher or a parent sitting nearby.
+
+## How the app knows you played the right note
+
+There are two ways. Some apps listen through the phone or tablet's microphone and work out the pitch of the note, which works with an acoustic piano. Others take a USB or Bluetooth connection from a digital keyboard, which reports exactly which key went down.
+The microphone is the easier setup, and it can be thrown off by a noisy room. The guide on how piano apps hear your piano explains what helps. For tunes to try first, see easy first piano songs.
+
+## Common questions
+
+- Is wait mode the same as practice mode? Often, but names vary between apps. Look in the app's description for wording like waits for the correct note.
+- Does wait mode check rhythm? Usually not. It checks which key you played and lets you take as long as you need.
+- Can I use wait mode with an acoustic piano? Yes, if the app listens through the microphone. An app that only accepts a cable or Bluetooth connection needs a digital keyboard.
+- Should a child always use wait mode? It is a good place to start a new song. Once the notes are familiar, it is worth also playing the tune with a steady beat.
+
+---
+
+# How piano apps hear your piano, and what helps them hear well
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-piano-apps-hear-your-piano/
+
+Piano apps hear a real piano in one of two ways. Some listen through the phone or tablet's microphone and work out the pitch of each note. Others take a USB or Bluetooth connection from a digital keyboard, which tells the app exactly which key was pressed.
+
+## How microphone listening works
+
+Every note has a pitch, which is how fast the sound vibrates. It is measured in hertz, or vibrations per second. In standard tuning the A above Middle C is 440 Hz, and Middle C is about 261.6 Hz. Going up one octave doubles the number.
+The app takes short slices of sound from the microphone, many times a second. In each slice it looks for the main pitch and matches it to the nearest piano note. If that note is the one the song is waiting for, the app counts it as played.
+
+## Why an app sometimes mishears a note
+
+A piano note is a blend. Along with its main pitch, the string gives off quieter, higher pitches called overtones. An app can lock onto one of those and report the right letter in the wrong octave.
+Chords are harder. Several keys pressed together reach the microphone as one mixed sound, and many apps follow only one pitch at a time. Other sounds with a clear pitch can also be taken for notes, such as singing, a TV or another instrument. A piano that is far out of tune can land between two notes and be heard as the wrong one.
+
+## Where to put the phone or tablet
+
+- Stand it on the music rest, or on a stand beside the keys, within arm's reach of the player.
+- Keep the microphone clear. On many phones it is on the bottom edge, and a thick case or a soft surface can muffle it.
+- With a digital keyboard, put the phone near the keyboard's speakers.
+- Leave it in the same place for the whole session, so the sound level stays the same.
+When the app asks for permission to use the microphone, allow it. Without that, a listening app hears nothing.
+
+## Setting up the room and the keyboard
+
+Turn off the TV and any music in the room, and ask anyone nearby not to hum or sing along. Then check the instrument.
+- Digital keyboard: unplug the headphones, set the volume to a medium level and pick a plain piano sound. Turn off any rhythm or backing track. Make sure the transpose and octave settings are back to normal.
+- Acoustic piano: play one clear note at a time and keep the right pedal up, so notes do not ring over each other.
+Before starting a song, play a few single notes into a tuner or a note-naming screen. If the names match the keys, the setup is working.
+
+## When a cable or Bluetooth connection is the better choice
+
+Many digital keyboards can send key presses straight to a phone or tablet over USB or Bluetooth. No sound is involved, so headphones and noisy rooms are no problem, and chords are reported exactly. You need a keyboard with that connection, the right adapter for your device, and an app that accepts it.
+An acoustic piano has no such connection, so there you need a piano app that listens to you play. If you are still choosing an instrument, see how many keys a beginner keyboard needs.
+
+## Step by step
+
+1. Quiet the room Turn off the TV and other music.
+2. Let the piano be heard On a digital keyboard, unplug headphones and turn off rhythms. On an acoustic piano, keep the pedal up.
+3. Place the phone Stand it on the music rest with the microphone uncovered and allow microphone access.
+4. Test a few notes Play single keys and check that the app names them correctly before you start a song.
+
+## Common questions
+
+- Do piano apps work with an acoustic piano? Apps that listen through the microphone do. Apps that only accept a USB or Bluetooth connection need a digital keyboard.
+- Why does the app show my note in the wrong octave? Overtones in the piano's sound can make an app hear the note an octave off. On a keyboard, also check that the octave or transpose setting has not been changed.
+- Can a piano app hear me if I wear headphones? Not through the microphone, because no sound reaches the phone. With a USB or Bluetooth connection, headphones are fine.
+- Does my piano need to be in tune? Roughly. A piano that is a little out is still matched to the nearest note. One that has dropped a long way in pitch can be heard as the wrong notes.
+
+---
+
+# Easy first piano songs for kids, with letter notes
+
+URL: https://backflippedstudios.com/piano-pals/guides/easy-first-piano-songs/
+
+Good first piano songs use a few white keys that sit under one hand. Hot Cross Buns needs three notes, Mary Had a Little Lamb needs four, and Ode to Joy and the Jingle Bells chorus fit on five. All of them are old tunes that anyone is free to play and share.
+
+## Set up the hand first
+
+Put the right thumb on Middle C and one finger on each of the next four white keys: D, E, F and G. Piano fingers are numbered from 1 for the thumb to 5 for the little finger. This five-finger position covers every song here except the last one, and each finger stays on its own key.
+The letters below are the keys to play, in order. A comma marks the end of a short phrase, which is a good place to pause. If you are not sure where to start, see how to find Middle C.
+
+## Three notes: Hot Cross Buns
+
+Hot Cross Buns uses only E, D and C, which makes it a common first tune.
+E D C, E D C, C C C C D D D D, E D C
+The eight notes in the middle go twice as fast as the rest. Saying the words while playing helps a child feel that without counting. Once the right hand can play it, try the left hand, with the little finger on a lower C and the same letters.
+
+## Four notes: Mary Had a Little Lamb
+
+This tune starts on the same three keys and adds G.
+E D C D E E E, D D D, E G G, E D C D E E E, E D D E D C
+The step from E to G skips over F. Finger 3 plays E and finger 5 plays G, so the hand does not need to move. Some beginner books swap the two Gs for Es, which keeps the whole song on three notes. Both versions are fine to start with.
+
+## Five notes: Ode to Joy, Jingle Bells and When the Saints
+
+These three use all five fingers.
+- Ode to Joy (Beethoven): E E F G, G F E D, C C D E, E D D. Play it again and end with D C C. Almost every move is a step to the key next door.
+- Jingle Bells (chorus): E E E, E E E, E G C D E, then F F F F F, E E E E E, D D E D, G.
+- When the Saints Go Marching In: C E F G, C E F G, C E F G, E C E D.
+Jingle Bells and When the Saints both skip between keys, so they take a little longer to learn than Ode to Joy.
+
+## Six notes: Twinkle Twinkle Little Star
+
+C C G G A A G, F F E E D D C
+The middle of the song is G G F F E E D played twice, and then the first line comes back. Twinkle uses A, which is one key above G, so the little finger has to reach up for it or the hand has to shift. It also opens with a jump from C to G. That makes it a good next step after the five-note songs.
+Frère Jacques, London Bridge and Row, Row, Row Your Boat are other traditional tunes that go a little outside the five-finger position.
+
+## How to practice a first song
+
+Sing or say the words first, so the rhythm is already in your child's ear. Learn one phrase at a time, slowly, and use the same finger for the same key each time. Join two phrases only when each one is steady.
+An app can help by showing which key comes next. A wait mode piano app pauses the song until the right key is played, so a child can take each note at their own speed. When the five-note songs are comfortable, the C major scale and first chords are a natural next step.
+
+## Common questions
+
+- What is the easiest song to play on piano? Hot Cross Buns is a common pick. It uses three neighboring white keys and short phrases that repeat.
+- Can these songs be played on a small keyboard? Yes. The songs written out here all sit between Middle C and the A above it, so any keyboard that includes those keys will do.
+- Are these songs free to use? The melodies are traditional or long out of copyright, so the tunes are free to play, copy and share. A modern printed arrangement or a recording of one can still be under copyright.
+- Which hand should a child start with? Most beginner tunes are written for the right hand starting on Middle C. The left hand can play the same letters with the little finger on a lower C.
+
+---
+
+# MIDI vs MusicXML: what the files are and where they come from
+
+URL: https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/
+
+A MIDI file records a performance: which notes are played, when, and how hard. A MusicXML file records the written page, with the notes, clefs, key signatures and other details a notation program needs to draw the score. Neither one contains recorded sound.
+
+## What a MIDI file is
+
+MIDI stands for Musical Instrument Digital Interface. A MIDI file ends in .mid or .midi. Inside is a list of events: this note starts now, at this strength, and stops here. The file also holds the tempo, and it can be split into tracks, such as one for each hand or each instrument.
+There is no audio in it. The app or keyboard that plays the file supplies the sound, so the same file can sound like a grand piano on one device and a toy organ on another. The files are very small.
+
+## What a MusicXML file is
+
+MusicXML is an open format for passing sheet music between notation programs. It stores what is printed on the page: the clef, the key and time signatures, each note's pitch and written length, rests, ties, lyrics, fingering and the separate parts.
+The file ends in .musicxml or .xml when it is plain text, and in .mxl when it is the compressed kind. An .mxl file holds the same music in a smaller size. Open any of them in a notation program and you see a score you can edit and print.
+
+## MIDI vs MusicXML: which one to use
+
+- To hear a piece or follow it in a practice app: either works, and MIDI is the more widely supported.
+- To print or edit sheet music: use MusicXML.
+- To save what you played on a digital piano: that comes out as MIDI.
+A MIDI file opened as sheet music often looks untidy. MIDI gives the black key between C and D a single number, with no record of whether to write it as C sharp or D flat. A human performance is also never exactly on the beat, so the rhythms come out fussy. Going from MusicXML to MIDI is easy. Going the other way means the program has to guess.
+
+## Where these files come from
+
+- Notation programs: you type or click the notes in, then export MusicXML, MIDI or both.
+- Sheet music scanning apps: these read a photo or PDF of printed music and export MusicXML. Check the result, because scans often contain wrong notes.
+- Digital pianos and keyboards: many can record what you play and save it as MIDI.
+- Online libraries: collections of older music often offer files to download alongside the printed score.
+A PDF is only a picture of the page. An app cannot read the notes from it until a scanning program has turned it into MusicXML.
+
+## Check that you are allowed to use the file
+
+Traditional tunes and the works of composers who died long ago are in the public domain, so files of those melodies can be used freely. Recent songs and film music are usually under copyright. So are many modern arrangements of old tunes. A file being easy to find online does not mean it is free to use.
+Look for a stated license on the site you get the file from. Sheet music you have bought normally comes with terms for personal use. For ideas that are safe to start with, see these easy first piano songs.
+
+## Using a file for piano practice
+
+Many practice apps can open these files and turn them into something to play along with. A file that holds only the melody gives the cleanest result for a beginner. If your file has several tracks or parts, export the one with the tune before you bring it in.
+With Piano Pals you will be able to import a MIDI or MusicXML file to practice on the piano. The song then waits for each note, which the guide to wait mode explains.
+
+## Common questions
+
+- Can I play a MIDI file like an MP3? Only in software that supplies instrument sounds. A MIDI file has no audio in it, so some media players cannot play it.
+- What is an MXL file? It is a compressed MusicXML file. A notation program opens it the same way as a .musicxml file.
+- Can I convert a PDF of sheet music to MIDI? Yes, in two steps. A sheet music scanning app turns the PDF into MusicXML, and a notation program can then export MIDI. Check the notes after the scan.
+- Is MusicXML the same as XML? MusicXML is written in XML, which is a general text format. A file ending in .xml is only MusicXML if it contains music notation.
+
+---
+
+# How to play the C major scale and the first three chords
+
+URL: https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/
+
+The C major scale is the eight white keys from one C to the next: C, D, E, F, G, A, B, C. The first three chords most beginners learn are built from those same notes. They are C major (C, E, G), F major (F, A, C) and G major (G, B, D).
+
+## The notes of the C major scale
+
+Start on any C, which is the white key just left of a group of two black keys. Play each white key in turn until you reach the next C. That is the scale. It uses no black keys.
+Every major scale follows the same pattern of steps: whole, whole, half, whole, whole, whole, half. A half step is the very next key, black or white. A whole step is two of those. There is no black key between E and F or between B and C, so those pairs are the half steps. Starting on C, the pattern lands on white keys only. Start it on any other note and you will need black keys.
+
+## Start with five fingers
+
+Piano fingers are numbered the same way on both hands: 1 is the thumb and 5 is the little finger. Put the right thumb on Middle C and one finger on each key up to G. Play up and back down: C D E F G F E D C.
+For the left hand, put the little finger on the C below Middle C. The thumb then sits on G. This five-finger pattern is the first half of the scale, and it is all you need for many easy first piano songs.
+
+## Fingering for the full scale
+
+The scale has eight notes and a hand has five fingers, so the thumb has to move partway through.
+- Right hand, going up: 1 2 3 on C D E. Tuck the thumb under to F, then 1 2 3 4 5 on F G A B C.
+- Right hand, coming down: 5 4 3 2 1 from C to F. Cross finger 3 over the thumb to E, then 3 2 1.
+- Left hand, going up: 5 4 3 2 1 on C D E F G. Cross finger 3 over the thumb to A, then 3 2 1 on A B C.
+- Left hand, coming down: 1 2 3 from C to A. Tuck the thumb under to G, then 1 2 3 4 5.
+Play slowly with one hand at a time. Even notes matter more than speed.
+
+## The first three chords: C, F and G
+
+A chord is three or more notes played together. The basic shape is play one key, skip one, play one, skip one, play one.
+- C major: C, E, G
+- F major: F, A, C
+- G major: G, B, D
+In the right hand use fingers 1, 3 and 5. In the left hand use 5, 3 and 1. All three chords are white keys only. They are built on the first, fourth and fifth notes of the scale, and between them they use all seven of its letters. A great many folk and children's songs can be accompanied with these three chords alone.
+
+## Changing between the chords
+
+Jumping the whole hand from C up to F is hard at first. A smaller move is to keep the note the two chords share and shift the others to the nearest keys.
+- C to F: keep C. Move E up to F and G up to A. You are now playing C, F, A.
+- C to G: keep G. Move C down to B and E down to D. You are now playing B, D, G.
+These are the same chords with their notes in a different order, which is called an inversion. Practice C to F and back, then C to G and back, before trying all three in a row.
+
+## Practicing scales and chords with a child
+
+A minute or two at the start of a session is plenty. For small hands, play the notes of a chord one at a time before pressing them together, or play only the bottom and top notes. Check that Middle C is the starting point each time.
+Piano Pals has first piano lessons for kids that go through the five-finger scale, the C major scale and the C, F and G chords.
+
+## Common questions
+
+- Is C major the easiest scale to learn? It is the easiest to see, because it uses only white keys. Some teachers start with other scales, because black keys can suit the shape of the hand.
+- What is the difference between a scale and a chord? A scale is a set of notes played one after another in order. A chord is several notes played at the same time.
+- Can small hands play these chords? A three-note chord in this shape covers five neighboring white keys, the same span as the five-finger position. No stretching is needed.
+- Do both hands use the same finger numbers? Yes. The thumb is 1 and the little finger is 5 on each hand, so the numbers mirror each other across the keyboard.
+
+---
+
+# How to help your child practice piano when you don't play
+
+URL: https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/
+
+You can help a child practice piano without playing yourself. Your part is to make practice happen at a regular time, sit close by, and help them slow down and repeat the hard bits. A few basics, like where Middle C is, are enough to follow along.
+
+## What your job is, and what you can leave
+
+Think of yourself as the organizer and the audience. The teacher, the book or the app supplies the music knowledge. You supply the time and the attention.
+There is plenty you can do with no training. You can set the time, read out the teacher's notes, notice when a line keeps going wrong in the same place, and listen to the finished piece. What you can leave alone is detailed correction of hand shape or fingering. If something looks odd and you are not sure, write it down as a question for the teacher.
+
+## Five things to learn so you can follow along
+
+- C is the white key just left of any two black keys. Middle C is the one nearest the center.
+- The white keys are named A to G, and then the letters repeat.
+- Fingers are numbered 1 to 5 on each hand, starting from the thumb.
+- On the page, a note that sits higher is played further to the right.
+- The top number at the start of a piece tells you how many beats to count in each bar.
+That is enough to keep your place while your child plays. If you want one more step, the guide to reading treble clef notes takes about ten minutes.
+
+## Questions that help more than corrections
+
+A child who is told the answer does not have to look for it. Questions send them back to the page.
+- Which bar is the hardest one?
+- Can you play only that bar, slowly, three times?
+- What did your teacher write about this piece?
+- Can you teach me how it starts?
+Asking to be taught works well. Your child has to explain the piece, and you both find out which parts they know. When you comment, describe what you heard. Saying that the second line was steadier that time tells a child more than saying it was good.
+
+## A simple routine to run
+
+Keep the same time each day and the same order each session. Start with something easy to warm up. Move on to the new piece, one small section at a time, played slowly. Finish with a piece your child likes and can already play.
+Keep it short for a young beginner. The guide on how long a child should practice gives commonly suggested times by age. A chart with a tick for each day gives your child something to show the teacher.
+
+## Checking notes when you cannot tell by ear
+
+If you are not sure a note is right, you have a few options.
+- Ask your child to name the note on the page, then find that key together by counting up from Middle C.
+- Listen to a recording of the piece together and compare.
+- Use a tuner or note-naming app. Play the key and it shows the letter.
+Piano Pals includes a piano note identifier screen for that last one. If a note is still in doubt, circle it in pencil and ask the teacher at the next lesson.
+
+## When practice goes badly
+
+Some days it will. Make the task smaller: one line, or the right hand only. If the same mistake keeps coming, slow down until it stops, because repeating an error at full speed only rehearses the error. Stop on something that went right, even if that is the warm-up.
+Tell the teacher what was hard. They can change the piece or split it into smaller steps. One bad session says very little about how your child is doing overall.
+
+## Common questions
+
+- Do I need to learn piano myself? No. Knowing the key names and how to count the beats is enough to follow along. Some parents enjoy learning alongside their child, which is fine too.
+- Should I sit with my child for every practice? Young beginners usually need an adult beside them to read instructions and keep things moving. As they get older you can move to being in the same room, and later to listening from nearby.
+- What if my child refuses to practice? Make the task smaller, such as one song or five minutes, and keep the regular time. Mention it to the teacher, who may adjust the pieces.
+- Should I correct wrong notes? If you are sure, point to the spot and ask your child to look again. If you are not sure, make a note for the teacher.
