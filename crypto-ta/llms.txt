@@ -4,6 +4,28 @@
 
 Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no in-app purchases and no account. Contact: hello@backflippedstudios.com
 
+Made for: People who follow crypto prices and want to read charts with technical indicators on their phone, without an account or ads.
+
+## Problems it solves
+
+- How do I read a crypto chart on my phone? Open a coin and you get a candlestick chart in 13 time periods. You can put RSI or MACD or any of more than 50 indicators on it. (https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/)
+- How do I stop checking crypto prices all day? Pick a price and choose above or below. Your phone shows a notification when the coin crosses it and you don't need an account. (https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/)
+- Where are support and resistance for this coin? Pivot points put Classic or DeMark or Fibonacci levels on the chart. They are calculated from the previous day or week. (https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/)
+- How would a strategy have done on past prices? One tap tests six preset strategies against the candles on your chart and ranks them next to buy and hold. The results cover past prices only and don't predict future ones. (https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/)
+- Which coins are the biggest right now? The Markets list shows the top 250 coins by market cap with the price and the 24-hour change. Your favorites stay at the top. (https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/)
+
+## A good fit for
+
+- Reading crypto charts with indicators on a phone or tablet
+- Price alerts without creating an account
+- Checking how a preset strategy did on past prices
+
+## Not the right fit for
+
+- Buying or selling, because there is no wallet and no exchange connection
+- Advice on what to buy, because the app gives no financial advice
+- Coins outside the top 250 by market cap
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169)
@@ -36,6 +58,9 @@ Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios
 - [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
 - [How to read the Ichimoku cloud on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
 - [How to read volume on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
+- [Crypto technical analysis for beginners: what to learn first](https://backflippedstudios.com/crypto-ta/guides/crypto-technical-analysis-for-beginners/): What technical analysis is and the four things to learn first on a crypto chart, with a way to practice on past candles.
+- [Crypto support and resistance: how to find the levels](https://backflippedstudios.com/crypto-ta/guides/find-support-and-resistance-crypto/): What support and resistance mean on a crypto chart, four common ways to mark the levels and why any level can break.
+- [How to set a crypto price alert](https://backflippedstudios.com/crypto-ta/guides/how-to-set-a-crypto-price-alert/): What a crypto price alert needs and how to choose the level, with the steps for setting one in an app that has no account.
 
 ## Indicator reference
 

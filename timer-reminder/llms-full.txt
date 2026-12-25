@@ -4,6 +4,28 @@
 
 Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free, with no ads, no purchases and no account. Contact: hello@backflippedstudios.com
 
+Made for: People who need to do something every few hours and want an alarm that waits for an answer, such as medicine during a recovery week.
+
+## Problems it solves
+
+- I keep forgetting to take my medicine on time. What helps? Set a reminder at the interval your doctor or pharmacist gave you. A due reminder waits for Taken or Snooze or Skip. If you miss it the alarm is still waiting when you open the app. (https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/)
+- How do I know if I already took it? Each time you tap Taken the app saves the time. The reminder's card shows when you last took it and History lists every entry. (https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/)
+- How do I keep two medicines straight when I alternate them? List both medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time. (https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/)
+- How do I remember to drink water during the day? Set a plain nudge at an interval you choose such as every 30 minutes. There is no account and no intake goal to manage. (https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/)
+- Can my reminders stay quiet while I sleep? Set quiet hours for the whole app or for one reminder. A reminder that comes due overnight alerts when quiet hours end. (https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/)
+
+## A good fit for
+
+- Anything you do every few hours, such as medicine during a recovery week
+- People who swipe a reminder away and then forget it
+- Anyone who wants a record of when they last did something
+
+## Not the right fit for
+
+- A reminder at a fixed clock time, because it repeats by interval
+- iPhone and iPad today, because that version is coming soon
+- Medical advice, because it is a reminder tool and gives none
+
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.timer_reminder)
@@ -34,6 +56,10 @@ Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedst
 - [How to remember to give your pet its medicine](https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
 - [How to keep track of an eye drop schedule](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
 - [Things worth setting a repeating interval reminder for](https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+- [How to remember to take your medication every day](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-take-medication/): Stop forgetting a daily medicine or vitamin by tying it to a habit you already have and backing it up with an alarm you answer.
+- [How to remember to take your antibiotics on time](https://backflippedstudios.com/timer-reminder/guides/remember-antibiotics-on-time/): Turn the label into clock times with your pharmacist and then use repeating alarms and a tick chart until the course ends.
+- [How to set a reminder every hour on iPhone](https://backflippedstudios.com/timer-reminder/guides/set-reminder-every-hour-on-iphone/): Reminders can repeat hourly when your lists are in iCloud. Steps, limits and the alarm and timer options for other gaps.
+- [How to keep track of newborn feedings when you are exhausted](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-newborn-feedings/): Write down when each feed started, keep one log both parents use and add a repeating reminder that follows your pediatrician's plan.
 
 ## Every N hours
 
@@ -974,3 +1000,216 @@ Timer Reminder is an app for reminders every few hours, minutes or days. It runs
 - How many repeating reminders is too many? You have too many when you start clearing them without doing the task. Cut back to the ones you act on.
 - Can I pause a reminder I only need sometimes? In Timer Reminder, yes. Choose Pause from the reminder's menu and it moves to a Paused list. Resume starts a fresh interval, which suits something like an ice pack routine.
 - Can a reminder repeat every few days? Yes. Timer Reminder takes any whole number of minutes, hours or days.
+
+---
+
+# How to remember to take your medication every day
+
+URL: https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-take-medication/
+
+The simplest way to remember a medicine is to tie it to something you already do every day, such as brushing your teeth or making coffee. Keep the medicine where that habit happens so you see it at the right moment. Then add a backup for the days your routine breaks, which can be an alarm that waits for an answer or a tick on a chart.
+
+## Tie the dose to something you already do
+
+Pick a daily habit that already happens without thought and take the medicine right before or after it. Brushing your teeth is a common choice, and so is the first coffee or feeding the dog. The habit you choose should happen at about the time your label or pharmacist says to take the dose.
+Say the plan as one sentence so it is easy to keep: after I pour my coffee I take my tablet. If your directions mention food or a time of day, pick a habit that fits them and ask your pharmacist when you are unsure.
+
+## Keep it where you will see it
+
+Store the medicine at the spot where the anchor habit happens so the sight of it prompts you. Check the storage directions on the label first, because some medicines need a cool or dry place. Keep every medicine out of the reach of children and pets.
+When the medicine has to stay in a cupboard or the fridge, leave a visible cue in its place. A sticky note on the kettle can do the job, and so can an empty glass set out the night before. Vitamins are easy to forget because nothing feels different when you skip one, so give the bottle the same fixed spot.
+
+## Use a pill organizer if your pharmacist agrees
+
+A weekly pill organizer shows at a glance whether today's dose is still waiting. Ask your pharmacist before you move any medicine into one, because some need to stay in their original packaging.
+An organizer also helps with the other half of the problem, which is being unsure whether you already took a dose. The guide on what to do when you can't remember if you took your medicine covers that in full. A printable organizer checklist gives you a box to tick for each compartment you fill.
+
+## Set an alarm that waits for an answer
+
+An alarm backs up the habit on days when your routine breaks, such as weekends and travel days. A normal notification is easy to swipe away while you are busy, and then the dose is forgotten again. Choose an alarm that stays until you respond, and respond once the medicine is in your hand.
+For a medicine you take at a set time, a repeating alarm in your phone's clock app rings at that clock time every day. Timer Reminder works differently, because it repeats by interval and cannot ring at a set clock time. It fits a medicine your label gives as a gap in hours. Its alarm keeps waiting until you answer with Taken, Snooze or Skip. A one-day interval in the app alerts 24 hours after your last answer, so the time drifts if you answer late.
+
+## Keep a written log
+
+A written log gives you a record of each dose and shows which days you tend to miss. Keep a paper chart and a pen beside the medicine and tick the day as you take the dose. A printable weekly medication chart has a row for each medicine and a box for each day.
+If the gaps on the chart are all on weekends or late work days, your anchor habit is missing on those days and you need a second one. Bring the chart to your next appointment if you miss doses often, because your doctor or pharmacist may be able to simplify the routine.
+
+## What to do when you still forget
+
+If you notice a missed dose, check the leaflet in the pack or ask your pharmacist what to do before you take anything. The answer depends on the medicine, so do not settle it by guessing.
+Then look at why the method failed. A cue you stopped noticing needs a new spot, and an alarm you keep dismissing needs to be one that waits for an answer. The guide on why phone reminders get ignored lists the common causes.
+
+## Step by step
+
+1. Pick an anchor habit Choose something you do every day at about the time your label says to take the dose.
+2. Put the medicine at that spot Keep it where the habit happens if the storage directions on the label allow that.
+3. Add a backup alarm Use an alarm that waits for an answer and respond when the medicine is in your hand.
+4. Tick a chart Mark each dose on paper or in an app so you can see which days you miss.
+
+## Common questions
+
+- How do I remember to take meds every day on a changing schedule? Pick an anchor that happens on every kind of day, such as brushing your teeth. Then set a backup alarm for weekends and travel days when your routine is different.
+- How can I remember to take vitamins? Keep the bottle beside something you use every morning and take the vitamin at the same moment each day. Check the label for storage directions before you choose the spot.
+- I keep forgetting to take my medication. Should I tell my doctor? Yes, tell your doctor or pharmacist if you miss doses often. They may be able to simplify the routine or suggest packaging that makes each dose easier to track.
+- Can Timer Reminder ring at the same time every day? No, Timer Reminder repeats by interval and cannot ring at a set clock time. A one-day interval alerts 24 hours after your last answer, so use a clock alarm when the time of day is fixed.
+
+---
+
+# How to remember to take your antibiotics on time
+
+URL: https://backflippedstudios.com/timer-reminder/guides/remember-antibiotics-on-time/
+
+A short antibiotic course is easy to forget because the doses are spread through the day and the routine is new. Ask your pharmacist to help you turn the label into clock times and then set one repeating alarm for each time. Tick a chart after every dose so you can see at a glance what you have taken.
+
+## What to do if you already missed a dose
+
+Check the leaflet that came with the antibiotic or call your pharmacist before you take anything. What to do about a missed dose depends on the medicine and on how late you are, so this guide cannot answer it. Do not guess and do not shift the timing without asking.
+Tell the pharmacist which doses you missed and when. A written record makes that call short, and the tick chart described below gives you one.
+
+## Turn times a day into clock times
+
+Ask your pharmacist which clock times fit your label before you set any alarm. A label might give a number of times a day or it might give a gap in hours, and the two can lead to different schedules. Your pharmacist can also tell you whether the doses need to run through the night and whether food plays a part.
+Write the agreed times on the box or on a note stuck to it. Once you have a start time and a gap from your pharmacist, the every N hours charts list the clock times that follow. They are arithmetic and they do not replace your label.
+
+## Set alarms that repeat until the course ends
+
+Set one repeating alarm for each agreed time so that no dose depends on you setting the next alarm. In a clock app that means a separate alarm for every dose time. Label each alarm with the name of the medicine so you know why the phone is ringing.
+If your pharmacist gave you a gap in hours, an interval reminder is simpler because you type the gap once. Timer Reminder is one, and it counts each interval from the moment you answered the last alarm. A late answer therefore moves every later alert, so ask your pharmacist whether that suits your medicine or whether fixed clock times are better. The alarm stays due until you tap Taken, Snooze or Skip.
+
+## Tick a chart after every dose
+
+A tick chart tells you in one look whether the last dose was taken. Write the agreed times down the side of a sheet and the days of the course across the top, then tick a box each time. Tape it where you keep the antibiotic with a pen beside it.
+The printable medication log has a line for the date and time of each dose if you would sooner print one. If you take other medicines during the same week, the guide on keeping track of several medicines shows how to put them all on one list. For doubts about a single dose, see what to do when you can't remember if you took your medicine.
+
+## Finish the course as your doctor or pharmacist directs
+
+Take the antibiotic for as long as your doctor or pharmacist directs. The last days of a course are easy to forget because you are back in your normal routine by then. Keep the alarms and the chart going until the last dose on your instructions.
+If you have side effects or think you should stop early, call your doctor or pharmacist and ask before you stop. Have the chart with you so you can say which doses you took.
+
+## Put the last day on the reminder
+
+Give the reminder an end date so it stops when the course does. Take the last day from your label or ask your pharmacist which day it is, and mark it on the chart too. In Timer Reminder you set an end date on the reminder and it stops after that day, as the medication reminder page describes.
+Clock alarms have no end date, so add a calendar note for the day after the course ends and switch them off then. If tablets are left over when the reminder stops or you run out early, ask your pharmacist what to do.
+
+## Step by step
+
+1. Ask your pharmacist for clock times Agree which times of day fit your label and whether doses run through the night.
+2. Set a repeating alarm for each time Use labeled clock alarms or an interval reminder that waits for an answer.
+3. Tick the chart after each dose Keep the chart and a pen where you store the antibiotic.
+4. Set the last day Give the reminder an end date that matches the last day on your instructions.
+
+## Common questions
+
+- How do I set an alarm every 8 hours? A clock alarm rings at one time of day, so a gap of 8 hours takes three alarms set 8 hours apart. An interval reminder app takes the gap as a number and repeats with no more setup.
+- Can I set an alarm every 4 hours without making six alarms? Yes, an interval reminder app repeats at a gap you type in. Timer Reminder has a preset for 4 hours and counts each interval from your last answer.
+- Should the antibiotic alarm wake me at night? Ask your pharmacist, because the answer depends on the medicine and on your label. If you are told to take doses overnight then leave quiet hours and Do Not Disturb off so the alert can reach you.
+- Does Timer Reminder know when my antibiotic is due? No, it follows the interval you type in and records the answers you give. It is a reminder tool that is not a medical device, so the timing has to come from your label and your pharmacist.
+
+---
+
+# How to set a reminder every hour on iPhone
+
+URL: https://backflippedstudios.com/timer-reminder/guides/set-reminder-every-hour-on-iphone/
+
+The built-in Reminders app can repeat a reminder every hour when your reminders are stored in iCloud. Give the reminder a time, then tap Repeat and choose Hourly. A list kept only on the phone has no Hourly choice, and this guide covers what to use in that case.
+
+## Set an hourly reminder in the Reminders app
+
+Reminders can repeat by the hour when the reminder has a time and its list is stored in iCloud. Apple's iPhone guide says to turn on Date or Time before you tap Repeat and choose the frequency. The steps are:
+- Open Reminders and add a reminder with a short name.
+- Open the details of the reminder.
+- Turn on the date and the time and pick the first time you want.
+- Tap Repeat and choose Hourly.
+- Tap Done.
+If Hourly is missing from the list, check where the list is stored. We tested a list kept only on the phone in iOS 26.5. Its Repeat menu ran from Daily to Yearly with no Hourly, and the Custom screen had no hourly frequency. People in Apple's support forum report that Hourly shows for lists stored in iCloud once the reminder has a time. iCloud syncing for Reminders is switched on in Settings under your Apple Account.
+
+## Set a reminder every 2 or 4 hours
+
+For a gap of more than one hour on an iCloud list, use the Custom choice in the Repeat list. Set Frequency to Hourly and set Every to the number of hours, such as 2 or 4. The reminder then repeats at that gap. On a list kept only on the phone, use the Clock alarms described further down.
+An hourly repeat keeps going through the night, so plan for that. Do Not Disturb silences notifications while it is on, which is one way to keep the phone quiet while you sleep. Menus move a little between iOS versions, so the labels on your phone may differ slightly from these.
+
+## What about every 30 minutes?
+
+The repeat frequencies in Reminders stop at hourly, so there is no 30-minute choice. You can create two hourly reminders and start the second one half an hour after the first. Give them the same name so they read as one reminder.
+A timer is the other route. Apple's guide says to open Clock, tap Timers and set a duration before you tap Start. When the timer ends you can tap Repeat on the Lock Screen to run it again. The guide describes no automatic repeat, so each new countdown needs a tap from you.
+
+## Use Clock alarms for set times of day
+
+A Clock alarm rings at one time and its Repeat option chooses days of the week, so it cannot repeat every few hours. To cover a day you add one alarm for each time. Every 4 hours from 8:00 AM to 8:00 PM takes four alarms.
+To add each one, open Clock and tap Alarms and then the add button. Set the time, use Label to name it and use Repeat to pick the days. Apple states that Do Not Disturb and Silent mode do not affect the alarm sound, which makes an alarm the loud option. A normal Reminders notification follows your notification settings and can be silenced by them.
+
+## Make sure the reminder reaches you
+
+Test your setup with a short run before you depend on it. Set the first time a few minutes ahead, lock the phone and wait for the alert. Then leave one alert unanswered and watch what the next hour does, because that shows how a missed reminder behaves on your phone.
+If you need a louder alert, Apple added an Urgent switch for reminders in iOS 26.2. Apple says an urgent reminder schedules an alarm when it is due and that the alarm sounds even when the phone is silenced or a Focus is on. It needs iCloud Reminders, and you should test it with a repeating reminder before you trust it.
+
+## Interval reminder apps and Timer Reminder on iPhone
+
+An interval reminder app takes the gap as a number of minutes or hours and repeats without a restart. That covers the gaps the built-in apps make awkward, such as every 30 minutes or every 90 minutes. Before you pick one, check what happens to an alert you miss and whether it can stay quiet at night. The guide to interval reminders and clock-time alarms explains how the two kinds differ.
+Timer Reminder is an app for reminders every few hours, and it is on Android only for now. The iPhone version is coming soon, so this guide sticks to the built-in options. If you also use an Android phone, the guide to hourly reminders on Android covers the same job there.
+
+## Step by step
+
+1. Create the reminder Open Reminders and add a reminder with a short name to a list stored in iCloud.
+2. Give it a time Open the details and turn on the date and the time for the first alert.
+3. Choose the repeat Tap Repeat and pick Hourly, or pick Custom to set a number of hours.
+4. Test it Lock the phone and wait for the first alert before you rely on the reminder.
+
+## Common questions
+
+- Why is there no Hourly option in my Reminders app? The list is probably stored only on the phone. We found no Hourly choice on a phone-only list in iOS 26.5, and forum reports say it shows for iCloud lists once the reminder has a time.
+- Can I set an alarm every 4 hours on iPhone? The Clock app has no repeat by hours, because Repeat on an alarm chooses days of the week. Add one alarm for each time of day or use a reminder on an iCloud list with a custom gap of 4 hours.
+- Will an hourly reminder go off at night? Yes, an hourly repeat in Reminders keeps going around the clock. Do Not Disturb silences notifications while it is on, so you can use it to keep the night quiet.
+- Is Timer Reminder available on iPhone? The iPhone and iPad version is coming soon and is not in the App Store yet. The Android version is free on Google Play now.
+
+---
+
+# How to keep track of newborn feedings when you are exhausted
+
+URL: https://backflippedstudios.com/timer-reminder/guides/keep-track-of-newborn-feedings/
+
+Write down the time every feed starts and keep that record in one place that everyone who feeds the baby can see. The record tells you when the last feed was without relying on your memory. A repeating reminder can then nudge you at the gap your pediatrician or midwife gave you.
+
+## Write down the time of every feed
+
+Write the time as soon as a feed begins, because that detail is gone from your memory an hour later. Ask your pediatrician or midwife whether they count from the start or the end of a feed and record the one they use. Add anything else they asked you to track, such as which side or how much was in the bottle.
+Keep each entry to one line so it takes seconds. A log you can fill in with one hand at 3 a.m. gets used, and a detailed one is often abandoned by the second night.
+
+## Keep a paper log by the chair
+
+A sheet of paper and a pen where you feed the baby is the simplest log to keep. Clip the sheet to a board and tie the pen to it so neither one wanders off. Start a new sheet each day and keep the old ones in a folder, because your pediatrician or midwife may ask to see them.
+The printable baby feeding and diaper log has a row for each hour of the day with space for the start time and for diapers.
+
+## Share one note between two parents
+
+Two parents need one shared record, so that the person taking over can see the last feed without waking the other. A shared note on both phones does this if you both add a line at every feed. Put the newest entry at the top so the last feed is the first thing on screen.
+Agree on one record and stop using the others. If one parent writes on paper and the other in a phone, neither record is complete and you are back to guessing. A photo of the paper sheet sent at each handover is a fair compromise when one of you prefers paper.
+
+## Add a repeating reminder with a log
+
+A repeating reminder helps when you are too tired to watch the clock. Set it to the gap your pediatrician or midwife gave you, because this guide gives no advice on how often or how much to feed. If they told you to feed whenever the baby is hungry, a log alone may be all you need.
+Timer Reminder is a general interval reminder app with no baby features. You name a reminder and type the gap. When it is due the alarm waits until you tap Done, Snooze or Skip. With Keep a history on, each answer is saved with its time and the card shows when you last tapped Done. If a feed happens before the alarm, tap Done on the card and the countdown restarts from that moment. The app does not record sides or amounts or diapers, so keep the paper log for those.
+
+## Plan for nights and handovers
+
+The log is most useful at night, so set it up before you go to bed. Leave the sheet and pen at the chair and give the phone that holds the reminder to whoever has the next feed. Timer Reminder keeps its reminders and history on one phone and does not sync, so the alarm rings on that phone alone.
+Check the quiet hours on the reminder too. A reminder that comes due in quiet hours waits until they end, so leave quiet hours off if you were told to feed through the night. Phone settings such as Do Not Disturb can also silence an alert, so do not depend on a phone alert alone.
+
+## When the log raises a question
+
+Call your pediatrician or midwife when the log raises a question, and read them the times. Questions about long gaps, short feeds or how much the baby takes are theirs to answer. Bring the sheets to each checkup as well, since a week of written times is easier to go through than a description from memory.
+The same habit of writing the time down works for other tasks during these weeks. The guide on keeping track of when you last did something compares paper, phone notes and a reminder that logs each answer.
+
+## Step by step
+
+1. Put a log where you feed Clip a sheet and a pen beside the chair or pin a shared note on both phones.
+2. Write the time of each feed Add one line per feed with the details your pediatrician or midwife asked for.
+3. Set a reminder to the gap you were given Use the interval from your pediatrician or midwife and answer the alarm at each feed.
+4. Hand over with the log Show the last entry to whoever takes the next feed.
+
+## Common questions
+
+- Is there a newborn feeding reminder app? Yes, there are dedicated baby tracking apps and there are general interval reminder apps. Timer Reminder is the general kind, so it reminds you at a gap and logs your answer but has no baby features.
+- How often should a baby feeding time reminder go off? Use the gap your pediatrician or midwife gave you, because this guide does not give feeding advice. Ask them again as the baby grows, since the plan can change.
+- Does a breast feeding reminder need to track which side? Track the side if you or your midwife want that detail. A paper log or a shared note can hold it in one extra word per line, and Timer Reminder does not record it.
+- Can both parents get the same reminder in Timer Reminder? No, the app has no account or sync and the reminders and history stay on one phone. Use a shared note or the paper log for the record you both need.

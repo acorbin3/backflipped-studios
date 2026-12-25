@@ -4,6 +4,28 @@
 
 Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free, with no ads, no purchases and no account. Contact: hello@backflippedstudios.com
 
+Made for: People who need to do something every few hours and want an alarm that waits for an answer, such as medicine during a recovery week.
+
+## Problems it solves
+
+- I keep forgetting to take my medicine on time. What helps? Set a reminder at the interval your doctor or pharmacist gave you. A due reminder waits for Taken or Snooze or Skip. If you miss it the alarm is still waiting when you open the app. (https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/)
+- How do I know if I already took it? Each time you tap Taken the app saves the time. The reminder's card shows when you last took it and History lists every entry. (https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/)
+- How do I keep two medicines straight when I alternate them? List both medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time. (https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/)
+- How do I remember to drink water during the day? Set a plain nudge at an interval you choose such as every 30 minutes. There is no account and no intake goal to manage. (https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/)
+- Can my reminders stay quiet while I sleep? Set quiet hours for the whole app or for one reminder. A reminder that comes due overnight alerts when quiet hours end. (https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/)
+
+## A good fit for
+
+- Anything you do every few hours, such as medicine during a recovery week
+- People who swipe a reminder away and then forget it
+- Anyone who wants a record of when they last did something
+
+## Not the right fit for
+
+- A reminder at a fixed clock time, because it repeats by interval
+- iPhone and iPad today, because that version is coming soon
+- Medical advice, because it is a reminder tool and gives none
+
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.timer_reminder)
@@ -34,6 +56,10 @@ Timer Reminder is a mobile app by Backflipped Studios LLC (https://backflippedst
 - [How to remember to give your pet its medicine](https://backflippedstudios.com/timer-reminder/guides/remember-to-give-pet-medicine/): A chart by the medicine, one person in charge of each dose and a reminder that waits for an answer.
 - [How to keep track of an eye drop schedule](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-eye-drops/): One chart, bottles you can tell apart and a reminder per bottle. Organization tips for an eye drop schedule.
 - [Things worth setting a repeating interval reminder for](https://backflippedstudios.com/timer-reminder/guides/things-to-set-recurring-reminders-for/): Ideas for reminders that repeat every few minutes, hours or days, and the tasks better left to a clock alarm.
+- [How to remember to take your medication every day](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-take-medication/): Stop forgetting a daily medicine or vitamin by tying it to a habit you already have and backing it up with an alarm you answer.
+- [How to remember to take your antibiotics on time](https://backflippedstudios.com/timer-reminder/guides/remember-antibiotics-on-time/): Turn the label into clock times with your pharmacist and then use repeating alarms and a tick chart until the course ends.
+- [How to set a reminder every hour on iPhone](https://backflippedstudios.com/timer-reminder/guides/set-reminder-every-hour-on-iphone/): Reminders can repeat hourly when your lists are in iCloud. Steps, limits and the alarm and timer options for other gaps.
+- [How to keep track of newborn feedings when you are exhausted](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-newborn-feedings/): Write down when each feed started, keep one log both parents use and add a repeating reminder that follows your pediatrician's plan.
 
 ## Every N hours
 

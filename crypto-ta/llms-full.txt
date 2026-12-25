@@ -4,6 +4,28 @@
 
 Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no in-app purchases and no account. Contact: hello@backflippedstudios.com
 
+Made for: People who follow crypto prices and want to read charts with technical indicators on their phone, without an account or ads.
+
+## Problems it solves
+
+- How do I read a crypto chart on my phone? Open a coin and you get a candlestick chart in 13 time periods. You can put RSI or MACD or any of more than 50 indicators on it. (https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/)
+- How do I stop checking crypto prices all day? Pick a price and choose above or below. Your phone shows a notification when the coin crosses it and you don't need an account. (https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/)
+- Where are support and resistance for this coin? Pivot points put Classic or DeMark or Fibonacci levels on the chart. They are calculated from the previous day or week. (https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/)
+- How would a strategy have done on past prices? One tap tests six preset strategies against the candles on your chart and ranks them next to buy and hold. The results cover past prices only and don't predict future ones. (https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/)
+- Which coins are the biggest right now? The Markets list shows the top 250 coins by market cap with the price and the 24-hour change. Your favorites stay at the top. (https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/)
+
+## A good fit for
+
+- Reading crypto charts with indicators on a phone or tablet
+- Price alerts without creating an account
+- Checking how a preset strategy did on past prices
+
+## Not the right fit for
+
+- Buying or selling, because there is no wallet and no exchange connection
+- Advice on what to buy, because the app gives no financial advice
+- Coins outside the top 250 by market cap
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/crypto-ta-chart-analysis/id6838475169)
@@ -36,6 +58,9 @@ Crypto-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios
 - [BTC pair vs USD pair: reading a chart priced in Bitcoin](https://backflippedstudios.com/crypto-ta/guides/btc-pair-vs-usd-chart/): What ETH/BTC and other BTC pairs measure, why they can move against the dollar chart, and where they mislead.
 - [How to read the Ichimoku cloud on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-ichimoku-cloud-crypto/): The five Ichimoku lines, how the cloud is read, why two lines sit ahead of price, and settings used for crypto.
 - [How to read volume on a crypto chart](https://backflippedstudios.com/crypto-ta/guides/how-to-read-crypto-trading-volume/): What volume bars and 24h volume measure, how OBV works, and why crypto volume depends on the exchange.
+- [Crypto technical analysis for beginners: what to learn first](https://backflippedstudios.com/crypto-ta/guides/crypto-technical-analysis-for-beginners/): What technical analysis is and the four things to learn first on a crypto chart, with a way to practice on past candles.
+- [Crypto support and resistance: how to find the levels](https://backflippedstudios.com/crypto-ta/guides/find-support-and-resistance-crypto/): What support and resistance mean on a crypto chart, four common ways to mark the levels and why any level can break.
+- [How to set a crypto price alert](https://backflippedstudios.com/crypto-ta/guides/how-to-set-a-crypto-price-alert/): What a crypto price alert needs and how to choose the level, with the steps for setting one in an app that has no account.
 
 ## Indicator reference
 
@@ -1133,3 +1158,168 @@ When the chart's source is Coinbase, the bars are that exchange's volume for the
 - Does high volume mean the price will go up? No. Volume counts trades, and every trade has both a buyer and a seller. High volume appears in rallies and in sell-offs.
 - Why is the volume on my chart lower than on a price tracker? Your chart probably shows one exchange and one pair. Trackers add up many exchanges and pairs.
 - Is OBV different on different charts? Yes. Its value depends on the first candle of the loaded history and on the exchange's volume, so compare its direction and ignore the number.
+
+---
+
+# Crypto technical analysis for beginners: what to learn first
+
+URL: https://backflippedstudios.com/crypto-ta/guides/crypto-technical-analysis-for-beginners/
+
+Technical analysis means reading a chart of past prices and trading volume to describe how a coin has been moving. A beginner can learn it in four steps: candles first and then trend and then momentum and volume last. A chart describes what already happened and it can't tell you what a price will do next.
+
+## What is technical analysis in crypto?
+
+Technical analysis is the study of a coin's past prices and trading volume on a chart. It leaves out the news and the project behind the coin and looks only at how the price has moved. People use it to answer plain questions, such as whether the price is above last month's average or how far it sits below a recent high.
+The tools are a candlestick chart and a few indicators. An indicator is arithmetic on past prices or volume that is drawn as a line or as bars. Crypto trades around the clock on many exchanges, so the same coin can look a little different from one chart to the next.
+
+## Step 1: read the candles
+
+A candle shows four prices for one slice of time: the open and the close plus the high and the low. The thick body runs from the open to the close and the thin wicks reach up to the high and down to the low. On most crypto charts a green candle closed above its open and a red candle closed below it.
+The slice of time is the chart's time period, so one candle is a day on a daily chart and an hour on a 1-hour chart. A daily chart is an easier place to start because each candle smooths out more of the small moves. The guide on how to read a crypto candlestick chart covers bodies and wicks in more detail.
+
+## Step 2: find the trend with a moving average
+
+A moving average shows the trend by drawing the average closing price of the last N candles as one smooth line. A 20-period average on a daily chart is the average of the last 20 daily closes. Candles above a rising line mean the recent trend has been up. Candles below a falling line mean it has been down.
+The line always lags because it is built from candles that have already closed. It shows where the price sits compared with its recent average and it says nothing about the next candle. There are two common kinds of moving average, and SMA vs EMA explains how they differ.
+
+## Step 3: check momentum with RSI
+
+RSI measures momentum as a number from 0 to 100 that compares the size of recent gains with the size of recent losses. The usual setting looks at the last 14 candles. A reading above 70 is commonly called overbought and a reading below 30 is commonly called oversold.
+Those two labels only describe how one-sided recent trading has been. RSI can stay above 70 for a long stretch while a price keeps rising, so a high reading doesn't mean a drop is coming. The guide on how to read RSI on a crypto chart has the calculation and explains divergence.
+
+## Step 4: look at volume
+
+Volume is the amount of a coin that changed hands during each candle and it is drawn as bars under the price. A tall bar means heavy trading in that period and a short bar means light trading. People set a big price move next to its volume bar to see how much trading was behind the move.
+On most crypto charts the bars count trades on one exchange only, so two charts of the same coin can show different volume. The guide on how to read volume on a crypto chart explains what the bars include and where they mislead.
+
+## What technical analysis cannot tell you
+
+Technical analysis cannot tell you what a price will do next. Every line on the chart is built from past prices and past prices do not predict future ones. A reading that came before a rise on one date can come before a fall on another.
+A chart also leaves out everything that isn't a price or a volume figure. It can't see news about a coin or a hack at an exchange. Two people can read the same chart and reach opposite views, so no reading is a fact about the future. This guide explains what the tools show and it isn't financial advice.
+
+## How to practice by reading past charts
+
+You can practice on old candles, where no money is involved. Scroll a daily chart back a few months so the newer candles are off the screen. Describe what you see: whether the price is above or below the moving average and where RSI sits and how tall the volume bars are.
+Then scroll forward a few candles and compare. You'll often find the same reading followed by different outcomes on different dates. Once the four tools feel familiar, support and resistance is a common next topic.
+Any chart that scrolls back works for this. Crypto-TA is a crypto candlestick chart app for iPhone and Android that draws moving averages, RSI and volume on one chart. A long-press brings up a crosshair that shows the values at any past candle. The app has no wallet and it doesn't produce buy or sell signals.
+
+## Common questions
+
+- How do I read crypto charts as a beginner? Start with a daily candlestick chart and learn what one candle shows. Add one moving average to see the trend and leave other indicators off until those two make sense.
+- Does technical analysis work for crypto? Nobody can promise that it does. It describes how a price has moved and past prices do not predict future ones, so a chart reading is never a reliable forecast.
+- Can I learn technical analysis for crypto trading without a paid course? Yes, the formulas for the common indicators are standard and public. You can practice by reading past charts with any free charting tool.
+- What is the difference between technical and fundamental analysis? Technical analysis reads price and volume on a chart. Fundamental analysis looks at the project behind a coin, such as what it does and who uses it.
+
+---
+
+# Crypto support and resistance: how to find the levels
+
+URL: https://backflippedstudios.com/crypto-ta/guides/find-support-and-resistance-crypto/
+
+Support is a price area where a coin's falls have stopped before, and resistance is an area where its rises have stopped. People mark these areas from previous highs and lows and from round numbers, or from moving averages and pivot points. Every level comes from past prices, so it is a place to watch and it can break at any time.
+
+## What support and resistance mean
+
+Support is a price area where a falling price has stopped and turned up before. Resistance is a price area where a rising price has stopped and turned down before. The usual explanation is that buyers stepped in around support and sellers stepped in around resistance on those earlier visits.
+Both words describe what has already happened on the chart. A level records where the price turned on earlier dates and it carries no promise about the next visit. When a price falls through a support area, many chart readers start to watch that same area as resistance. That switch is a habit of chart reading and it doesn't happen every time.
+
+## Four common ways to mark the levels
+
+Chart readers usually take their levels from four sources.
+- Previous highs and lows, where the price turned around on the chart
+- Round numbers such as 50,000 or 100,000 on a Bitcoin chart
+- Moving averages, which give a level that moves with each new candle
+- Pivot points, which are calculated from the previous day or week
+Previous highs and lows are the most direct kind because you can see them on the chart. Round numbers are watched because people tend to place orders at tidy prices. A moving average is sometimes called dynamic support or resistance because the line shifts as new candles close.
+Pivot points come from a fixed formula that uses the previous period's high, low and close. The guide on how to calculate pivot points in crypto has the formulas and a worked example.
+
+## Why a level is a zone and why it can break
+
+A level is a zone because the price rarely turns at the same number twice. One visit might turn at 59,800 and the next at 60,300, so the level is the area between those two prices. Highs and lows are also the tips of wicks and wicks differ from one exchange to another. A line drawn to the dollar on one chart can be off on a second chart.
+A level can break because nothing holds it in place. It only shows where the price turned before and past prices do not predict future ones. Crypto trades around the clock and can move fast, so a price can run straight through an area that held three times. A price can also dip under a level for a few minutes and then close back above it.
+
+## Which time frame to use for levels
+
+The daily and weekly charts are the usual place to start because each candle covers more trading. A high on a weekly chart is the top price of seven days of trading. A 5-minute chart shows many more small highs and lows, so it gives you many more levels to sort through. A price level is the same number on every time frame, so a zone you find on the daily chart still applies on the 1-hour chart. The guide on which time frame to look at explains what each period shows.
+
+## Where to find Bitcoin support and resistance levels today
+
+There is no official list of Bitcoin support and resistance levels. Any list you find online is one person's reading of one exchange's chart at one moment, and it goes out of date as new candles form.
+You can read the same inputs from any Bitcoin chart. Look up the high and low of the previous day and of the previous week. Then note the nearest round number above the current price and the nearest one below it. Those give you a short list of levels and you know where each one came from.
+
+## Is there a support and resistance indicator?
+
+No single indicator finds support and resistance, because the levels are a reading of the chart and two people can mark them differently. An indicator that promises automatic levels still runs arithmetic on past highs and lows. The closest standard tools are pivot points and moving averages, since both come from a published formula.
+Crypto-TA is a crypto pivot points app that draws classic, DeMark and Fibonacci levels on the candles. It also draws SMA and EMA lines. The app has no drawing tools, so you can't add a horizontal line by hand. You can long-press the chart to read the values at a candle and then type a price into a price alert.
+
+## Step by step
+
+1. Open a daily chart and zoom out Show at least a few months of daily candles so the larger highs and lows are on screen.
+2. Mark where the price turned more than once Look for prices where the candles stopped and reversed on two or more dates. Read the high or low of those candles with the crosshair on your chart.
+3. Turn each cluster into a zone When two or three turning points sit close together treat them as one zone. Write down the lowest and the highest of those prices as the edges.
+4. Add round numbers and calculated levels Note the nearest round number above the current price and the nearest one below. Add pivot points or a moving average if you want levels that come from a formula.
+5. Redraw after big moves New highs and lows create new levels, so look at the chart again after a large move. Drop a zone once the price has moved far away from it.
+
+## Common questions
+
+- Do support and resistance levels work in crypto? Nobody can promise that a level will hold. A level shows where a price turned before and past prices do not predict future ones.
+- What happens when a support level breaks? A break means the price is trading below an area where it turned up before. Many chart readers then watch the old support area as possible resistance, and that switch doesn't happen every time.
+- How many support and resistance levels should I draw? Two or three zones above the current price and two or three below are plenty for one chart. A chart covered in lines is hard to read because every price is near some level.
+- Can I draw support and resistance lines in Crypto-TA? No, Crypto-TA has no drawing tools. It draws pivot point levels and moving averages from their formulas and you can set a price alert at any price you type.
+
+---
+
+# How to set a crypto price alert
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-set-a-crypto-price-alert/
+
+To set a crypto price alert you pick a coin, type a price and choose whether to be told when the coin goes above or below it. Your phone then shows a notification once the price crosses that level, so you can stop checking all day. An alert can arrive late and it only tells you that the price moved.
+
+## What a price alert needs
+
+A price alert needs three things: a coin, a price and a direction. The direction is above or below. An alert set above the current price fires when the coin rises to your level and an alert set below fires when it falls to it.
+Check two more details before you rely on one. The first is the currency, because an alert in US dollars measures something different from one priced in bitcoin. The second is whether the alert repeats. Some alerts fire once and are then removed, and others fire every time the price crosses the level.
+
+## How to choose the price level
+
+Choose a level where you'd want to stop and look at the chart. A fixed distance from the current price is the simplest pick, such as 5% above and 5% below. Round numbers are another common choice because they are easy to remember.
+You can also take the level from a chart. A previous high or low is one source and a pivot point is another, and the guide on finding support and resistance shows how people mark those. A level tells you where the price was at some past time. It doesn't say what the price will do once it gets there, so treat the alert as a reminder to look.
+
+## How many alerts to set
+
+One pair of alerts for each coin you follow is a sensible start, with one above the current price and one below. That pair tells you when the coin leaves the range you already expect. A long list of alerts close together turns into the same noise as checking the price all day.
+Keep the list to the coins you follow closely. Delete an alert once you've stopped caring about that level. If your alerts fire once, set a new pair after one of them goes off because the old range no longer applies.
+
+## Why an alert can arrive late
+
+An alert can be late because something has to check the price on a schedule and the check may not run often. Some apps check on a company's server and send a push notification. Others check on your phone, where the operating system limits how often an app may run in the background. Battery saver modes and a lost connection can pause the checks.
+A fast spike that reverses between two checks can be missed completely. The price behind the alert may also differ from the price on your exchange. Set the level a little before the price you care about to leave room for delay. The guide on why crypto price alerts are late covers each cause in detail.
+
+## What to do when an alert doesn't fire
+
+When an alert doesn't fire, check the phone's notification settings first. Then go through the rest of this list.
+- Notifications are allowed for the app
+- A focus or do-not-disturb mode isn't hiding the alert
+- Battery saver isn't stopping background checks
+- The alert is still in your list and has the right direction
+If all of that is right the price may have crossed your level and come back between two checks. No app can promise that an alert arrives on time, so keep a second way to check anything time-critical.
+
+## How to set a price alert in Crypto-TA
+
+In Crypto-TA you set an alert by tapping the bell next to a coin. The bell is at the end of each row on the Markets tab and at the top of the Chart tab. The alert box opens with the current price filled in. Type your price in US dollars and then tap Above or Below. The first time you set one the app asks for permission to show notifications.
+Crypto-TA is a crypto price alert app with no account, so alerts are stored and checked on your phone. An alert fires once and is then removed. The app checks about once a minute while it is open and less often in the background, so a short spike can be missed. Alerts are for price only and the app has no wallet.
+
+## Step by step
+
+1. Find the coin Open your alert app and find the coin in its list or search for it by symbol.
+2. Decide the level Choose the price where you'd want to look at the chart and check which currency the app uses.
+3. Choose the direction Pick above for a level over the current price and below for a level under it.
+4. Allow notifications Say yes when the phone asks for permission because the alert can't reach you without it.
+5. Test with one alert Set one alert close to the current price to see how long the notification takes to arrive. Delete old alerts once you no longer need them.
+
+## Common questions
+
+- Is there a crypto price alert app that works without an account? Yes, an app that checks prices on your phone can work without one. Crypto-TA is one of them and it stores your alerts only on your device.
+- Can a crypto alarm app wake me up like an alarm clock? Many price alerts arrive as an ordinary notification, so they follow your phone's sound and focus settings. A phone on silent or in a sleep mode can hold one back until morning.
+- Can a Bitcoin alert app warn me about a percentage move? Some apps offer percentage alerts and others take only a fixed price. You can work out the price for a fixed-price app, so a 5% rise from 60,000 is an alert above 63,000.
+- Are crypto price alerts free? Some apps include price alerts at no charge and others limit them to a paid plan. Alerts in Crypto-TA are part of the app and it has no in-app purchases and no ads.

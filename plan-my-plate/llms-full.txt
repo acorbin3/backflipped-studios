@@ -4,6 +4,27 @@
 
 PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers. Contact: hello@backflippedstudios.com
 
+Made for: People who cook dinner for a household and want the week's meals and the shopping list settled in one sitting.
+
+## Problems it solves
+
+- How do I stop asking what's for dinner every night? Choose a dinner for each day once a week and the question is already answered. A dinner reminder can name tonight's meal if you turn it on. (https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/)
+- How do I stop forgetting things at the grocery store? Every dinner you plan puts its ingredients on that week's list. Each item shows which meal it belongs to so nothing gets left off. (https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/)
+- How can I get through the grocery store faster? The list is grouped by store section. Add your store and the app learns the order of its aisles from how you check things off. (https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/)
+- How do my partner and I plan meals together? Share the week and its grocery list with a partner or a family member. Whoever stops at the store has the current list. (https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/)
+- How do I get a recipe from a website into my meal plan? Paste the link and the app brings in the ingredients and steps for you to review. The free version includes 3 imports. (https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/)
+
+## A good fit for
+
+- Households that cook dinner most nights and shop for the week
+- Couples who both need to see the plan and the grocery list
+- Cooks who save recipes from websites
+
+## Not the right fit for
+
+- Nutrition or diet advice, because it is a planning tool only
+- A large recipe box on the free plan, which holds 30 of your own meals and 3 imports
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839)
@@ -35,6 +56,10 @@ PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudi
 - [How to meal plan for a month](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-month/): Mark the calendar, fill the open nights from your regular dinners and shop one week at a time.
 - [How to stick to meal planning](https://backflippedstudios.com/plan-my-plate/guides/how-to-stick-to-meal-planning/): Fix a planning day, keep the plan small, make each week quicker and restart without guilt after a miss.
 - [Meal planning vs meal prep: what is the difference](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-vs-meal-prep/): Planning is deciding and shopping. Prep is cooking ahead. What each involves and which to start with.
+- [What to make for dinner when nothing sounds good](https://backflippedstudios.com/plan-my-plate/guides/dinner-when-nothing-sounds-good/): Choose tonight's dinner in a few minutes by effort and by what is in the house, with a fallback list for nights like this.
+- [How to grocery shop faster](https://backflippedstudios.com/plan-my-plate/guides/how-to-grocery-shop-faster/): Shop from a list in store order once a week and check the kitchen and a forgotten-items list before you leave.
+- [How to stop wasting food at home](https://backflippedstudios.com/plan-my-plate/guides/how-to-stop-wasting-food-at-home/): Plan dinners before you shop and keep a use-first shelf and a leftovers night for what is already in the fridge.
+- [Meal planning for picky eaters](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-picky-eaters/): Build the week from meals your household already eats, keep one familiar food at each dinner and add new things one at a time.
 
 ## Meal planner templates
 
@@ -1066,3 +1091,238 @@ It does not schedule prep sessions or scale recipes for batch cooking. If you pr
 - Is batch cooking the same as meal prep? It is one kind of meal prep. Batch cooking means making a large amount of one thing to use across several meals.
 - Does meal planning mean eating the same thing every day? No. A plan can hold a different dinner every night. Eating the same meal for several days is a choice some people make when they prep full meals in bulk.
 - How far ahead do people usually plan meals? A week is the most common, because it matches one grocery trip. Some people plan two weeks or a month once weekly planning feels easy.
+
+---
+
+# What to make for dinner when nothing sounds good
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/dinner-when-nothing-sounds-good/
+
+When nothing sounds good, pick a dinner you can get on the table and stop waiting for one you crave. Choose how much effort you have first, then look at what is in the house and take the first dinner that fits both. If nothing fits, use a fallback such as eggs on toast or pasta with a jar of sauce.
+
+## Pick how much effort you have first
+
+Start with effort because it rules out most dinners in a few seconds. Choose one of three levels before you think about food:
+- Almost no effort: eggs on toast, a sandwich or a quesadilla
+- Twenty minutes at the stove: pasta with a jar of sauce, fried rice or a stir fry
+- Some effort and little attention: a sheet pan dinner or a soup that simmers
+Pick the level you really have tonight. A dinner that needs more energy than you have tends to turn into a takeout order halfway through.
+
+## Check what is already in the house
+
+Look in the fridge, the freezer and the cupboard for one thing that needs using or one thing you have plenty of. That ingredient is your starting point, and it narrows the choice again. Leftover rice points to fried rice, a pack of tortillas points to quesadillas and a box of pasta points to almost anything.
+Build the dinner around that one ingredient and fill in with whatever else is there. Skip the trip to the store tonight unless you want to make it.
+
+## Use a short fallback list when nothing fits
+
+A fallback list is five or six dinners that take little effort and use food that keeps. If you do not have one yet, borrow this one:
+- Eggs on toast or an omelet
+- Pasta with a jar of sauce
+- Grilled cheese with canned soup
+- Quesadillas with whatever cheese is there
+- Fried rice from leftover rice and frozen vegetables
+- Pancakes or another breakfast for dinner
+Take the first one you have the food for and stop there. If you would like something else to make the choice, the dinner idea picker gives you one idea each time you press the button.
+
+## When you are tired of everything or don't want to cook
+
+When you are tired of everything you usually make, keep the dinner and change one part of it. Use the same chicken with a different sauce, or put the usual taco filling over rice.
+When you do not want to cook at all, a plate that needs no cooking is still dinner. Put out bread and cheese with fruit and cut vegetables. Takeout is a fair answer too, and how to plan takeout nights shows how to give it a regular place in the week. If food has not appealed to you for several days in a row, talk to your doctor.
+
+## How to avoid the same spot tomorrow
+
+To avoid this tomorrow, choose the next three dinners tonight and write them down. Check that you have the food for each one, and add anything missing to a shopping list.
+Write your fallback list down as well and tape it inside a cupboard door. Add the ingredients for two of those dinners to your next shop so a fallback is always in the house. If choosing is the hard part, paste your regular dinners into the weekly dinner randomizer and it deals seven of them into a week.
+If you end up here most evenings, the longer fix is to choose a whole week of dinners in one sitting. That method is in how to stop asking what's for dinner.
+
+## Where PlanMyPlate helps and where it does not
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android, so it helps most with tomorrow and the days after it. You pick a dinner for each day in one sitting, and the Plan tab shows tonight's dinner when you open the app. Each planned dinner adds its ingredients to the week's grocery list.
+With Premium, the automatic weekly meal planner fills the empty days of the week from your own meal library. You can shuffle any pick before you save the week. The app does not look at what is in your fridge, and it does not suggest dinners from ingredients you have.
+
+## Step by step
+
+1. Pick an effort level Choose between almost no effort, twenty minutes at the stove or a dinner that cooks unattended.
+2. Find one ingredient to start from Look in the fridge, the freezer and the cupboard for something that needs using.
+3. Take the first dinner that fits Name the first dinner that matches the effort level and the ingredient, then start cooking.
+4. Fall back if nothing fits Make the first dinner on your fallback list that you have the food for.
+5. Choose the next three dinners Before bed, write down dinners for the next three nights so tomorrow is already settled.
+
+## Common questions
+
+- What is the fastest dinner when I don't know what to cook tonight? Eggs are hard to beat for speed, scrambled on toast or folded into an omelet. A sandwich or a quesadilla takes about as long and needs one pan at most.
+- What if nobody in the house can agree on dinner? Offer two dinners you can make with what is in the house and let the others choose between them. A choice of two gets an answer faster than an open question.
+- Should I go to the store when nothing at home sounds good? Try the fallback list first because it needs no trip. If you do go, choose the dinner before you leave and buy only what that dinner needs.
+
+---
+
+# How to grocery shop faster
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-grocery-shop-faster/
+
+To grocery shop faster, write your list in the order you walk the store and make one planned trip a week. Check the fridge and the pantry before you leave so you buy only what is missing. Most of the speed comes from what you do at home before the trip.
+
+## Write the list in the order you walk the store
+
+A list in store order lets you walk the store once without doubling back. Group the items by section first, with produce together and dairy together. Then put the sections in the order you reach them from the door to the checkout. You do not need aisle numbers, and the full method is in how to organize a grocery list by aisle.
+Shop at the same store each week when you can, because the order only helps in a store you know. When an item is not where you expect it, ask a member of staff before you start searching the aisles.
+
+## Check the fridge and pantry before you leave
+
+A check of the kitchen takes a few minutes and stops you buying doubles or coming home without the thing you ran out of. Take the list to the fridge, the freezer and the cupboards and cross off what you already have enough of. Pick up the bottles and cartons as you check, because a carton can look full on the shelf and hold one serving.
+Then look at the basics you use every day and add any that are low. A photo of the inside of the fridge is a useful backup if you are unsure about something once you are in the store.
+
+## Make one planned trip a week
+
+One big trip a week is faster than several small ones because every trip repeats the same fixed parts: the drive, the parking and the checkout line. To make one trip enough, choose the week's dinners before you write the list and buy for those dinners. The steps are in how to make a grocery list from a meal plan.
+Keep a running note at home where anyone can add an item the moment it runs out. Copy that note onto the list on shopping day. If you want fresh bread or fish midweek, make it a short stop for two or three items.
+
+## Things people often forget at the grocery store
+
+The items that slip off a grocery list are usually the ones that are not part of any dinner. Read through this list before each trip and add what you need:
+- Cooking oil, salt and spices that are running low
+- Butter, eggs and milk
+- Coffee, tea and breakfast food
+- Lunch things and snacks
+- Foil, baking paper and food bags
+- Dish soap, trash bags and paper towels
+- Toothpaste, hand soap and toilet paper
+- Pet food
+- Your reusable bags
+Keep the list at the bottom of your grocery list template so it is in front of you every week.
+
+## Move through the store without stalling
+
+Inside the store, follow the list in order and skip the aisles that have nothing on it. Check items off as you put them in the cart so you can see what is left at a glance.
+Choose your substitutes at home for the things your store often runs out of. Write the second choice next to the item, and you will not need to stand at the shelf weighing options.
+
+## A list that is already in store order
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android that writes the grocery list from the dinners you plan and groups it by store section. Add your store and the app learns the order of the sections from how you check items off. After three trips the Store Layout sort gives you a grocery list sorted by aisle order for that store.
+Items you mark as pantry staples stay off future lists. You can add extras such as milk or paper towels by typing them or by voice. The app has no store maps or aisle numbers. It also does not track how much of anything you have at home, so the kitchen check before the trip is still needed.
+
+## Step by step
+
+1. Choose the week's dinners Pick the dinners for the week so the list covers everything in one trip.
+2. Write the list by store section Group the items by section and put the sections in the order you walk the store.
+3. Check the kitchen Cross off what you already have and add the basics that are running low.
+4. Read the forgotten-items list Go through the list of non-recipe items and add the ones you need this week.
+5. Shop the list in order Follow the list from the first section to the last and check items off as you load the cart.
+
+## Common questions
+
+- How can I grocery shop more efficiently on a busy week? Cut the list down to the planned dinners plus the basics and shop at the store you know best. A pickup order is another option if your store offers one, since the list is the same.
+- How do I stop forgetting things I only buy now and then? Add the item to a running note on the day you notice it is low. Things you buy every few months never come from a recipe, so the note is the one place they will show up.
+- How do I grocery shop better when I never stick to the list? Walk only the sections that have something on your list. When you see something you want that is not on it, add it to next week's note and keep going.
+
+---
+
+# How to stop wasting food at home
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/how-to-stop-wasting-food-at-home/
+
+To stop wasting food at home, choose what you will cook before you shop and buy only what those meals need. Then give the food already in your fridge a place where it gets seen and a night when it gets eaten. Food that was bought without a plan or pushed to the back of a shelf is the food that ends up in the bin.
+
+## Plan the week's dinners before you buy anything
+
+Planning comes first because food bought for a named dinner has a day when it will be used. Pick dinners for the nights you will cook and leave one or two nights open. A plan with seven cooked dinners has no room for the night you eat out, and that night's ingredients are the ones that spoil.
+Put the dinners with the most perishable ingredients early in the week. Fresh fish and salad leaves belong on the first nights, and a pasta bake can wait until Friday. If planning a week is new to you, how to meal plan for a week covers it step by step.
+
+## Check your kitchen first and buy only for the plan
+
+Before you write the list, look in the fridge and the freezer and pick at least one dinner that uses what is already there. Half a bag of spinach or an open tub of sour cream is a good reason to choose a dinner.
+Then write the list from the planned dinners and buy the amounts the recipes call for. When a recipe needs half a bunch of cilantro, plan a second dinner that week for the other half. Be careful with deals on large packs of fresh food, because they only save money if you eat all of it before it spoils. How to make a grocery list from a meal plan has the full method.
+
+## Set up a use-first shelf in the fridge
+
+A use-first shelf is one spot in the fridge for food that needs eating in the next day or two. Put it at eye level and move things onto it as you notice them. The open pack of ham and the last two yogurts belong there, and so does half an onion wrapped in foil.
+Ask everyone in the house to check that shelf before they open anything new. When you unpack the shopping, put the new food behind the old so the older pack is the one you reach first.
+
+## Plan a leftovers night every week
+
+A leftovers night is a dinner slot on the plan with no cooking, when the household eats what is in the containers. Put it on the night before you shop so the fridge is nearly empty when the new food arrives.
+Label each container with the day you cooked the food so nobody has to guess how old it is. For how long a cooked dish keeps, follow the food safety guidance where you live and throw out anything you are unsure about.
+
+## Freeze food when the plan changes
+
+The freezer is the fallback for food you will not get to in time. Bread, meat and leftovers can all be frozen. Freeze them on the day the plan changes, while they are still fresh. Write what it is and the date on the bag. Then put a freezer dinner on next week's plan so the food comes back out.
+When a dinner gets skipped, move it to the next free night and check which of its ingredients will not last until then. Cook or freeze those ingredients before anything else. At the end of the week, look at what you threw away and buy less of anything that keeps ending up in the bin.
+
+## Where PlanMyPlate helps with food waste
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android, and it covers the planning and buying part of this guide. You pick a dinner for each day and the app builds a grocery list from your meal plan. Each line shows the quantity and the meal it is for, so you can see why every item is on the list.
+When two meals use the same ingredient in the same unit, the amounts are added together on one line. Items you mark as pantry staples stay off future lists. The app does not track what is in your fridge or when food expires, so the use-first shelf and the leftovers night are still up to you.
+
+## Step by step
+
+1. Plan dinners around what you have Check the fridge and the freezer and choose dinners that use the food that needs eating.
+2. Buy for the plan Write the list from the planned dinners and buy the amounts they call for.
+3. Keep a use-first shelf Move food that needs eating soon to one visible spot in the fridge.
+4. Eat leftovers before you shop Put a leftovers night on the plan for the evening before your next shop.
+
+## Common questions
+
+- How do I stop throwing away food I forgot I had? Keep food that needs eating soon in one visible spot and look there before every meal. Clear containers help because you can see what is inside without opening them.
+- What should I do with vegetables that are about to turn? Cook them tonight in something flexible such as a soup, a stir fry or an omelet. If there is no time to cook, chop and freeze the ones that freeze well.
+- Does meal planning help you avoid wasting food? It helps because every item on the list has a dinner it belongs to. Planning will not stop all waste, since plans change and some food still gets left.
+
+---
+
+# Meal planning for picky eaters
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-picky-eaters/
+
+To meal plan for picky eaters, build the week from dinners your household already eats and put one familiar food on the table at every dinner. Plan a few build-your-own nights so each person fills a plate from the same spread. Add new foods one at a time, and serve each one next to something familiar.
+
+## Start with the dinners your household already eats
+
+The plan starts from a written list of the dinners that get eaten in your house now. Write down every dinner each person eats without complaint, and note who eats it. Ask everyone to add to the list, including the picky eater.
+Dinners that the whole table eats are your base, so plan most of the week from them. Mark the dinners that only some people eat, because those need a side that covers everyone else. Ten dinners on the list cover two weeks of five cooking nights without a repeat.
+
+## Put one familiar food on the table at every dinner
+
+Give each dinner on the plan one item that the picky eater reliably eats, and write it next to the meal. It can be plain rice, bread or a fruit they like. Serve it to the whole table as part of the dinner.
+This is how you avoid cooking two dinners. The cook makes one meal, and the familiar item is the part of it that one person can count on. Because the item is written on the plan, it reaches the grocery list with everything else and is in the house on the night.
+
+## Plan build-your-own nights
+
+A build-your-own night is a dinner served as separate parts that each person puts together at the table. These dinners suit it:
+- Tacos or burrito bowls
+- Baked potatoes with toppings
+- Pasta with the sauce on the side
+- Rice bowls
+- Homemade pizza with a choice of toppings
+- Sandwiches or wraps
+The cook prepares one set of parts, and a person who wants a plain tortilla with cheese gets it from the same table. Put two or three of these nights on the week. They also work as regular dinner theme nights, which makes the week easier to predict.
+
+## Add one new thing at a time
+
+Put one new dish or one new ingredient on the plan each week at most, and pair it with food you know gets eaten. Choose a night with time and no rush. Serve the new item next to the familiar one so the dinner still works if the new item is left untouched.
+Keep the change small, because a new sauce on a pasta shape they already eat is a smaller step than a whole new dinner. If the new dinner is eaten, add it to the household list. If it is not eaten, leave it off the list for now and try a different one next week.
+
+## Post the plan and give the picky eater a say
+
+Post the week where everyone can see it, and let the picky eater choose one dinner from the household list. They can then see what is coming each night and which night is the one they picked. Choices come from the list, so the cook is never asked for something that is not in the house.
+How to meal plan for a family has more on sharing out the choosing and the shopping.
+
+## When picky eating is a health worry
+
+This guide covers the organizing side only, which means the plan and the shopping list. It does not cover nutrition, and it does not say what or how much anyone should eat. If you are worried about someone's eating or growth, talk to your doctor or pediatrician. Allergies and medical diets come before anything on this page, so follow the advice you were given and check every ingredient.
+
+## Planning for picky eaters in PlanMyPlate
+
+PlanMyPlate is a weekly dinner planner for iPhone and Android that plans from a library of meals. Add the dinners your household eats as your own meals, and the free version holds up to 30 of them next to the built-in meals. You then tap a day and pick its dinner from that library.
+With Premium, the automatic weekly meal planner fills the empty days from your library and prefers meals you added over the built-in ones. You can shuffle any pick before you save. The app has no profiles for each person's likes and dislikes, and it gives no nutrition or diet advice.
+
+## Step by step
+
+1. Write the household list List the dinners each person already eats and mark the ones the whole table eats.
+2. Plan most nights from the list Fill the week with dinners from the list and include two or three build-your-own nights.
+3. Add a familiar item to each dinner Write one food the picky eater reliably eats next to every dinner on the plan.
+4. Add one new thing Put one new dish or ingredient on a relaxed night and serve it next to something familiar.
+
+## Common questions
+
+- Should picky kids help plan the week's dinners? Yes, if you give them a short list to choose from. Let each child pick one dinner a week from the dinners the household already eats.
+- What if my picky family only eats five or six dinners? Plan those dinners and repeat them each week. When you want variety, change one part at a time such as the side or the sauce.
+- Is there a meal planner made for picky eaters? Any planner that lets you plan from your own list of dinners will work, and that includes paper. Choose one where you add your household's meals and are not limited to a built-in menu.

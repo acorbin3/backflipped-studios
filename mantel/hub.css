@@ -134,6 +134,30 @@ html.js .rv.in { opacity: 1; transform: none; }
 .steps2 h3 { font-size: 1.3rem; line-height: 1.15; }
 .steps2 p { color: var(--soft); }
 
+/* ---------- problems it solves, and who it is for ---------- */
+.probs { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.prob h3 { font-size: 1.22rem; line-height: 1.25; }
+.prob { border-top: 3px solid var(--accent); }
+.fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.fit { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
+.fit h3 { font-size: 1.25rem; margin-bottom: 16px; }
+.fit ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.fit li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; align-items: start; }
+.fit li svg { margin-top: 4px; }
+.fit.yes li svg { color: var(--link); }
+.fit.no li svg { color: var(--muted); }
+.fit.no li span { color: var(--soft); }
+.glance { grid-column: 1 / -1; margin: 0; border: 1px solid var(--line); border-radius: 22px; padding: 8px 28px; }
+.glance div { display: grid; grid-template-columns: 11em 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.glance div:first-child { border-top: 0; }
+.glance dt { font-weight: 700; }
+.glance dd { margin: 0; color: var(--soft); }
+@media (max-width: 860px) {
+  .fit-grid { grid-template-columns: 1fr; }
+  .glance { padding: 4px 20px; }
+  .glance div { grid-template-columns: 1fr; gap: 4px; }
+}
+
 .hub .plan { border-radius: 22px; padding: 28px; border-width: 1px; border-color: var(--line); }
 .hub .plan:first-child { border: 2px solid var(--accent); }
 .hub .plan .price { font-size: 1.9rem; }

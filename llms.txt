@@ -1,0 +1,106 @@
+# Backflipped Studios
+
+> Backflipped Studios is an independent app studio. It makes 8 small apps for family memories, kids, home routines and market charts. Each app has a site with free tools, printables and guides.
+
+Contact: hello@backflippedstudios.com. Every fact below comes from the app's own site, which is the page to cite.
+
+## Apps
+
+- [Talk About The Day](https://backflippedstudios.com/talk-about-the-day/): A voice journal for parents: record your family's days and hear them again. Made for: Parents who want a spoken record of their own days and of their kids' voices while they are small. Available on: the App Store and Google Play. Free to download. Recording and the journal are free, and Premium is an optional monthly or yearly subscription.
+- [Mantel](https://backflippedstudios.com/mantel/): Photograph your kids' art and projects, saved with their age and grade. Made for: Parents who want a record of the drawings, models and school projects their kids make without keeping every piece. Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US.
+- [Color by Numbers](https://backflippedstudios.com/color-by-numbers/): Tap-to-color pictures for ages 2 to 5, with no reading and no ads. Made for: Parents of toddlers and preschoolers aged 2 to 5 who want a coloring app their child can use without reading. Available on: Google Play. Free to download with about 35 free pictures; an optional subscription opens every picture for $3.99 a month or $24.99 a year with a 7-day free trial.
+- [Piano Pals](https://backflippedstudios.com/piano-pals/): A piano practice app for kids that listens to a real piano. Made for: Children who are starting piano at home on an acoustic piano or keyboard, and the parents who sit beside them. Available on: not released yet. Piano Pals is not released yet and its price has not been announced.
+- [PlanMyPlate](https://backflippedstudios.com/plan-my-plate/): Plan the week's dinners and get the grocery list written for you. Made for: People who cook dinner for a household and want the week's meals and the shopping list settled in one sitting. Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers.
+- [Timer Reminder](https://backflippedstudios.com/timer-reminder/): Repeating reminders for medication, water or anything else, at an interval you choose. Made for: People who need to do something every few hours and want an alarm that waits for an answer, such as medicine during a recovery week. Available on: Google Play. Free, with no ads, no purchases and no account.
+- [Stock-TA](https://backflippedstudios.com/stock-ta/): Stock charts with 57 technical indicators, strategy backtests and price alerts. Made for: People who read US stock charts on a phone or tablet and want indicators, a quick strategy test and price alerts without signing up for anything. Available on: the App Store and Google Play. Free to download, with no ads, no account and no in-app purchases.
+- [Crypto-TA](https://backflippedstudios.com/crypto-ta/): Crypto charts with 50+ technical indicators, strategy backtests, a markets list and price alerts. Made for: People who follow crypto prices and want to read charts with technical indicators on their phone, without an account or ads. Available on: the App Store and Google Play. Free to download, with no ads, no in-app purchases and no account.
+
+## Which app answers which problem
+
+- [How can I keep my kids' voices as they grow up?](https://backflippedstudios.com/talk-about-the-day/record-kids-voices/): Talk About The Day. Record a minute at dinner or at bedtime and the app saves it under that day's date. You can play it back years later and hear how they sounded.
+- [I'm too tired to write in a journal. What else works?](https://backflippedstudios.com/talk-about-the-day/voice-journal-with-transcription/): Talk About The Day. Talk for a minute and skip the writing. Ask for a transcript and the recording becomes text you can read and search.
+- [What do I do with old voice memos of my kids?](https://backflippedstudios.com/talk-about-the-day/organize-voice-recordings-by-date/): Talk About The Day. Import them and the app puts each one under the day it was recorded. You can move a recording when its date is wrong.
+- [How do I avoid losing recordings when a phone breaks?](https://backflippedstudios.com/talk-about-the-day/back-up-voice-recordings/): Talk About The Day. Recordings stay on your phone unless you back them up. Premium keeps a copy in the cloud so you can restore them on a new phone.
+- [How do I look back on a whole year without replaying everything?](https://backflippedstudios.com/talk-about-the-day/monthly-journal-summary/): Talk About The Day. The app can offer a recording you made on this day in an earlier year. With Premium it also writes a short summary of each month from your transcripts.
+- [What do I do with all of my kids' artwork?](https://backflippedstudios.com/mantel/photograph-kids-artwork/): Mantel. Photograph each piece before it leaves the fridge and keep only your favorites on paper. Mantel saves the photo with your kid's name and age and grade.
+- [How will I remember how old they were when they made it?](https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/): Mantel. Add each kid's birthday once and every project is labeled with how old they were. The label also shows what grade they were in.
+- [How do I save a school project that's too big to keep?](https://backflippedstudios.com/mantel/save-kids-school-projects/): Mantel. Photograph the model from every side and write the story behind it underneath. The whole set is kept together as one project.
+- [How can grandparents see what the kids made?](https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/): Mantel. Send a project's photos by text or email with a caption already written. Grandparents don't need the app or an account.
+- [Is there a kids' art app that doesn't need an account?](https://backflippedstudios.com/mantel/private-kids-artwork-app/): Mantel. You can use the whole free app without signing up. Photos and details stay on your phone and there are no ads.
+- [Is there a coloring app my 2-year-old can manage?](https://backflippedstudios.com/color-by-numbers/coloring-app-2-year-olds/): Color by Numbers. Switch on Easy mode and any tap puts the right color in a shape. There is no number matching and no careful aiming.
+- [How do I find a toddler app with no ads?](https://backflippedstudios.com/color-by-numbers/toddler-coloring-app-no-ads/): Color by Numbers. Color by Numbers shows no advertising on free or paid pictures. Purchases and settings sit behind a question for grown-ups.
+- [What can my toddler do on a plane or in the car with no Wi-Fi?](https://backflippedstudios.com/color-by-numbers/offline-coloring-app-toddlers/): Color by Numbers. Pictures already on the device open and save without Wi-Fi or mobile data. The app only goes online to download new pictures and to check a subscription.
+- [Which kids' apps don't collect data about my child?](https://backflippedstudios.com/color-by-numbers/coloring-app-no-data-collection/): Color by Numbers. This one has no accounts and no analytics or tracking software. Coloring progress stays on the device.
+- [My child can't read yet. Can they still use it?](https://backflippedstudios.com/color-by-numbers/coloring-app-no-reading/): Color by Numbers. Yes, because nothing in the app needs reading. Picture groups are round picture buttons and a pointing finger shows what to color next.
+- [Can an app hear my child play a real piano?](https://backflippedstudios.com/piano-pals/piano-app-that-listens/): Piano Pals. Piano Pals listens through the phone's microphone to an acoustic piano or a keyboard with speakers. There is no cable to plug in.
+- [My child rushes ahead and plays wrong notes. What helps?](https://backflippedstudios.com/piano-pals/wait-mode-piano-app/): Piano Pals. Each song pauses until your child plays the right note. Every song has a slow speed as well as normal and fast.
+- [Where does a beginner start on the piano?](https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/): Piano Pals. Guided lessons go from finding Middle C to the C major scale and the C and F and G chords. Each step waits for your child to play it.
+- [How can my child learn to read notes on the staff?](https://backflippedstudios.com/piano-pals/piano-note-flashcards/): Piano Pals. A note appears on the treble staff and your child answers by playing it. A short picture guide explains lines and spaces first.
+- [Which note is this key?](https://backflippedstudios.com/piano-pals/piano-note-identifier/): Piano Pals. Magic Ears shows the name and octave of any note it hears. It is also the quickest way to check that the app can hear your piano.
+- [How do I stop asking what's for dinner every night?](https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/): PlanMyPlate. Choose a dinner for each day once a week and the question is already answered. A dinner reminder can name tonight's meal if you turn it on.
+- [How do I stop forgetting things at the grocery store?](https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/): PlanMyPlate. Every dinner you plan puts its ingredients on that week's list. Each item shows which meal it belongs to so nothing gets left off.
+- [How can I get through the grocery store faster?](https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/): PlanMyPlate. The list is grouped by store section. Add your store and the app learns the order of its aisles from how you check things off.
+- [How do my partner and I plan meals together?](https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/): PlanMyPlate. Share the week and its grocery list with a partner or a family member. Whoever stops at the store has the current list.
+- [How do I get a recipe from a website into my meal plan?](https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/): PlanMyPlate. Paste the link and the app brings in the ingredients and steps for you to review. The free version includes 3 imports.
+- [I keep forgetting to take my medicine on time. What helps?](https://backflippedstudios.com/timer-reminder/reminder-that-keeps-reminding/): Timer Reminder. Set a reminder at the interval your doctor or pharmacist gave you. A due reminder waits for Taken or Snooze or Skip. If you miss it the alarm is still waiting when you open the app.
+- [How do I know if I already took it?](https://backflippedstudios.com/timer-reminder/post-surgery-medication-reminder/): Timer Reminder. Each time you tap Taken the app saves the time. The reminder's card shows when you last took it and History lists every entry.
+- [How do I keep two medicines straight when I alternate them?](https://backflippedstudios.com/timer-reminder/alternating-medication-tracker/): Timer Reminder. List both medicines on one reminder and tap the one you took. The next alarm shows what you recorded last time.
+- [How do I remember to drink water during the day?](https://backflippedstudios.com/timer-reminder/water-reminder-no-ads/): Timer Reminder. Set a plain nudge at an interval you choose such as every 30 minutes. There is no account and no intake goal to manage.
+- [Can my reminders stay quiet while I sleep?](https://backflippedstudios.com/timer-reminder/reminders-with-quiet-hours/): Timer Reminder. Set quiet hours for the whole app or for one reminder. A reminder that comes due overnight alerts when quiet hours end.
+- [How can I tell if a stock looks overbought or oversold?](https://backflippedstudios.com/stock-ta/stock-chart-technical-indicators/): Stock-TA. Put RSI or another momentum indicator on the chart and read it next to the price. Stock-TA has 57 indicators and each one has settings you can change.
+- [How do I get told when a stock reaches my price?](https://backflippedstudios.com/stock-ta/stock-price-alert-app/): Stock-TA. Type a price and choose above or below. Your phone shows a notification after the stock crosses it and it can arrive some minutes after the move.
+- [How do I test a trading idea without risking money?](https://backflippedstudios.com/stock-ta/backtest-trading-strategy-stocks/): Stock-TA. One tap tests six preset strategies on past prices and ranks them next to buy and hold. The results describe the past and don't predict future results.
+- [Which stocks are trading the most today?](https://backflippedstudios.com/stock-ta/most-active-stocks-app/): Stock-TA. The Markets tab lists up to 100 of the most active US stocks with the price and today's change. Star your favorites to keep them on top.
+- [Is there a stock chart app that doesn't make me sign up?](https://backflippedstudios.com/stock-ta/stock-app-no-account/): Stock-TA. Stock-TA has no sign-in and no ads. Your favorites and alerts and indicator settings stay on your device.
+- [How do I read a crypto chart on my phone?](https://backflippedstudios.com/crypto-ta/crypto-chart-rsi-macd/): Crypto-TA. Open a coin and you get a candlestick chart in 13 time periods. You can put RSI or MACD or any of more than 50 indicators on it.
+- [How do I stop checking crypto prices all day?](https://backflippedstudios.com/crypto-ta/crypto-price-alert-no-account/): Crypto-TA. Pick a price and choose above or below. Your phone shows a notification when the coin crosses it and you don't need an account.
+- [Where are support and resistance for this coin?](https://backflippedstudios.com/crypto-ta/crypto-pivot-points-app/): Crypto-TA. Pivot points put Classic or DeMark or Fibonacci levels on the chart. They are calculated from the previous day or week.
+- [How would a strategy have done on past prices?](https://backflippedstudios.com/crypto-ta/backtest-crypto-strategy-app/): Crypto-TA. One tap tests six preset strategies against the candles on your chart and ranks them next to buy and hold. The results cover past prices only and don't predict future ones.
+- [Which coins are the biggest right now?](https://backflippedstudios.com/crypto-ta/crypto-market-cap-list-app/): Crypto-TA. The Markets list shows the top 250 coins by market cap with the price and the 24-hour change. Your favorites stay at the top.
+
+## What each app is not for
+
+- Talk About The Day: Transcripts made on the phone alone, because a cloud AI service writes them
+- Talk About The Day: Free cloud backup, because backup comes with Premium
+- Mantel: iPhone users today, because the iPhone version is coming soon
+- Mantel: Printed photo books, because Mantel doesn't print anything
+- Mantel: Videos, because it saves photos only
+- Color by Numbers: iPhone and iPad today, because that version is coming soon
+- Color by Numbers: Freehand drawing, because every picture is colored by tapping shapes
+- Color by Numbers: Children older than about 5, because the pictures are made for ages 2 to 5
+- Piano Pals: Downloading today, because the app isn't released yet
+- Piano Pals: Keyboards played through headphones, because the microphone can't hear them
+- Piano Pals: Young children on their own, because lesson instructions are written and not read aloud
+- PlanMyPlate: Nutrition or diet advice, because it is a planning tool only
+- PlanMyPlate: A large recipe box on the free plan, which holds 30 of your own meals and 3 imports
+- Timer Reminder: A reminder at a fixed clock time, because it repeats by interval
+- Timer Reminder: iPhone and iPad today, because that version is coming soon
+- Timer Reminder: Medical advice, because it is a reminder tool and gives none
+- Stock-TA: Placing trades, because it doesn't connect to a brokerage
+- Stock-TA: Real-time quotes you can count on, because prices may be delayed by 15 minutes or more
+- Stock-TA: Markets outside the US, because it charts US stocks and funds and indexes
+- Crypto-TA: Buying or selling, because there is no wallet and no exchange connection
+- Crypto-TA: Advice on what to buy, because the app gives no financial advice
+- Crypto-TA: Coins outside the top 250 by market cap
+
+## More detail for each app
+
+- [Talk About The Day: every page, with a summary of each](https://backflippedstudios.com/talk-about-the-day/llms.txt)
+- [Mantel: every page, with a summary of each](https://backflippedstudios.com/mantel/llms.txt)
+- [Color by Numbers: every page, with a summary of each](https://backflippedstudios.com/color-by-numbers/llms.txt)
+- [Piano Pals: every page, with a summary of each](https://backflippedstudios.com/piano-pals/llms.txt)
+- [PlanMyPlate: every page, with a summary of each](https://backflippedstudios.com/plan-my-plate/llms.txt)
+- [Timer Reminder: every page, with a summary of each](https://backflippedstudios.com/timer-reminder/llms.txt)
+- [Stock-TA: every page, with a summary of each](https://backflippedstudios.com/stock-ta/llms.txt)
+- [Crypto-TA: every page, with a summary of each](https://backflippedstudios.com/crypto-ta/llms.txt)
+
+## Optional
+
+- [Talk About The Day: full text of every page](https://backflippedstudios.com/talk-about-the-day/llms-full.txt)
+- [Mantel: full text of every page](https://backflippedstudios.com/mantel/llms-full.txt)
+- [Color by Numbers: full text of every page](https://backflippedstudios.com/color-by-numbers/llms-full.txt)
+- [Piano Pals: full text of every page](https://backflippedstudios.com/piano-pals/llms-full.txt)
+- [PlanMyPlate: full text of every page](https://backflippedstudios.com/plan-my-plate/llms-full.txt)
+- [Timer Reminder: full text of every page](https://backflippedstudios.com/timer-reminder/llms-full.txt)
+- [Stock-TA: full text of every page](https://backflippedstudios.com/stock-ta/llms-full.txt)
+- [Crypto-TA: full text of every page](https://backflippedstudios.com/crypto-ta/llms-full.txt)

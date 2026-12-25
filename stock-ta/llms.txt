@@ -4,6 +4,28 @@
 
 Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download, with no ads, no account and no in-app purchases. Contact: hello@backflippedstudios.com
 
+Made for: People who read US stock charts on a phone or tablet and want indicators, a quick strategy test and price alerts without signing up for anything.
+
+## Problems it solves
+
+- How can I tell if a stock looks overbought or oversold? Put RSI or another momentum indicator on the chart and read it next to the price. Stock-TA has 57 indicators and each one has settings you can change. (https://backflippedstudios.com/stock-ta/stock-chart-technical-indicators/)
+- How do I get told when a stock reaches my price? Type a price and choose above or below. Your phone shows a notification after the stock crosses it and it can arrive some minutes after the move. (https://backflippedstudios.com/stock-ta/stock-price-alert-app/)
+- How do I test a trading idea without risking money? One tap tests six preset strategies on past prices and ranks them next to buy and hold. The results describe the past and don't predict future results. (https://backflippedstudios.com/stock-ta/backtest-trading-strategy-stocks/)
+- Which stocks are trading the most today? The Markets tab lists up to 100 of the most active US stocks with the price and today's change. Star your favorites to keep them on top. (https://backflippedstudios.com/stock-ta/most-active-stocks-app/)
+- Is there a stock chart app that doesn't make me sign up? Stock-TA has no sign-in and no ads. Your favorites and alerts and indicator settings stay on your device. (https://backflippedstudios.com/stock-ta/stock-app-no-account/)
+
+## A good fit for
+
+- Reading US stock charts with indicators on a phone or tablet
+- Price alerts with no account
+- A quick look at how six preset strategies did on past prices
+
+## Not the right fit for
+
+- Placing trades, because it doesn't connect to a brokerage
+- Real-time quotes you can count on, because prices may be delayed by 15 minutes or more
+- Markets outside the US, because it charts US stocks and funds and indexes
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045)
@@ -36,6 +58,10 @@ Stock-TA is a mobile app by Backflipped Studios LLC (https://backflippedstudios.
 - [Why stock quotes are delayed](https://backflippedstudios.com/stock-ta/guides/why-stock-quotes-are-delayed/): Why free stock prices are often 15 minutes old, how to tell if a quote is delayed and when the delay matters.
 - [How stock price alerts work](https://backflippedstudios.com/stock-ta/guides/how-stock-price-alerts-work/): What a stock price alert is made of, where the checking happens, why alerts arrive late and how they differ from orders.
 - [What most active stocks are](https://backflippedstudios.com/stock-ta/guides/what-are-most-active-stocks/): How most active lists are ranked, why stocks land on them, how they differ from gainers and losers and what they leave out.
+- [Is technical analysis reliable?](https://backflippedstudios.com/stock-ta/guides/is-technical-analysis-reliable/): An honest look at what charts and indicators can describe and why they cannot predict, with a way to test any rule.
+- [How to tell if a stock is overbought or oversold](https://backflippedstudios.com/stock-ta/guides/stock-overbought-or-oversold/): What overbought and oversold mean, with the standard RSI and Stochastic readings and why a stock can stay overbought for weeks.
+- [How to find support and resistance levels](https://backflippedstudios.com/stock-ta/guides/find-support-and-resistance-levels/): How to mark support and resistance zones on a stock chart from past turning points and calculated levels.
+- [How to practice trading without money](https://backflippedstudios.com/stock-ta/guides/practice-trading-without-money/): Three free ways to practice trading and the limits of each, including why practice results do not carry over to real money.
 
 ## Candlestick patterns
 

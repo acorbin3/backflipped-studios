@@ -4,6 +4,28 @@
 
 Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: not released yet. Piano Pals is not released yet and its price has not been announced. Contact: hello@backflippedstudios.com
 
+Made for: Children who are starting piano at home on an acoustic piano or keyboard, and the parents who sit beside them.
+
+## Problems it solves
+
+- Can an app hear my child play a real piano? Piano Pals listens through the phone's microphone to an acoustic piano or a keyboard with speakers. There is no cable to plug in. (https://backflippedstudios.com/piano-pals/piano-app-that-listens/)
+- My child rushes ahead and plays wrong notes. What helps? Each song pauses until your child plays the right note. Every song has a slow speed as well as normal and fast. (https://backflippedstudios.com/piano-pals/wait-mode-piano-app/)
+- Where does a beginner start on the piano? Guided lessons go from finding Middle C to the C major scale and the C and F and G chords. Each step waits for your child to play it. (https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/)
+- How can my child learn to read notes on the staff? A note appears on the treble staff and your child answers by playing it. A short picture guide explains lines and spaces first. (https://backflippedstudios.com/piano-pals/piano-note-flashcards/)
+- Which note is this key? Magic Ears shows the name and octave of any note it hears. It is also the quickest way to check that the app can hear your piano. (https://backflippedstudios.com/piano-pals/piano-note-identifier/)
+
+## A good fit for
+
+- Children starting piano at home on an acoustic piano or a keyboard
+- Parents who sit beside a beginner at the piano
+- Kids who need a song to wait while they find the note
+
+## Not the right fit for
+
+- Downloading today, because the app isn't released yet
+- Keyboards played through headphones, because the microphone can't hear them
+- Young children on their own, because lesson instructions are written and not read aloud
+
 ## Features
 
 - [Piano Pals overview](https://backflippedstudios.com/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
@@ -26,6 +48,10 @@ Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudio
 - [MIDI vs MusicXML: what the files are and where they come from](https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
 - [How to play the C major scale and the first three chords](https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
 - [How to help your child practice piano when you don't play](https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
+- [What is the best age to start piano lessons?](https://backflippedstudios.com/piano-pals/guides/best-age-to-start-piano/): Readiness signs you can check at home and what a first start at the piano looks like at different ages.
+- [What to do when your child won't practice piano](https://backflippedstudios.com/piano-pals/guides/child-wont-practice-piano/): What to try when a child resists piano practice, from shorter sessions and small games to a streak chart.
+- [Do piano apps work for learning piano?](https://backflippedstudios.com/piano-pals/guides/do-piano-apps-work/): What piano apps teach well, what they cannot see or correct and what to check before you choose one.
+- [How to label piano keys with letters](https://backflippedstudios.com/piano-pals/guides/how-to-label-piano-keys/): Find C from the black keys, label the white keys around Middle C and take the labels off in stages.
 
 ## Piano chords
 
@@ -885,3 +911,240 @@ Tell the teacher what was hard. They can change the piece or split it into small
 - Should I sit with my child for every practice? Young beginners usually need an adult beside them to read instructions and keep things moving. As they get older you can move to being in the same room, and later to listening from nearby.
 - What if my child refuses to practice? Make the task smaller, such as one song or five minutes, and keep the regular time. Mention it to the teacher, who may adjust the pieces.
 - Should I correct wrong notes? If you are sure, point to the spot and ask your child to look again. If you are not sure, make a note for the teacher.
+
+---
+
+# What is the best age to start piano lessons?
+
+URL: https://backflippedstudios.com/piano-pals/guides/best-age-to-start-piano/
+
+There is no single best age to start piano lessons. Teachers and music schools most often point to the early school years from about 5 to 9, and some take younger children for short sessions built on play. Readiness tells you more than a birthday does, and you can check for it at home in about ten minutes.
+
+## Is there a best age to start piano lessons?
+
+No single age suits every child. The ages teachers suggest most often fall between 5 and 9, and the reason they give is that a lesson asks a child to sit for a while and follow instructions. Some teachers and group classes take children of 3 or 4 and keep the sessions short and playful.
+Starting later than that is fine too. Children of the same age differ a lot, so treat any age range as a rough guide and look at your own child.
+
+## Signs your child is ready to start
+
+A child who shows most of these signs can have a go at any age.
+- They ask to play or walk over to the piano without being told.
+- They can stay with one activity for five minutes or so.
+- They know left from right, or are close to it.
+- Their hand can rest on five white keys next to each other with one finger on each key.
+- They can count to five.
+- They will copy something you show them, such as pressing one key three times.
+Interest is the sign to weigh first. Left and right and the letter names from A to G can be learned at the piano.
+
+## What starting looks like at different ages
+
+The first sessions look different at each age, so match the plan to your child.
+- At 3 or 4 a start is mostly play: finding high and low sounds, spotting the groups of two and three black keys and copying a short pattern with an adult beside them.
+- At 5 or 6 a child can often manage a short lesson with one hand on five keys and a simple tune, with a grown-up reading any written instructions.
+- At 7 to 9 a child can often read the instructions and begin reading notes on the staff alongside playing.
+- At 10 and up a beginner can take longer lessons and usually has more say in which music they learn.
+The guide on how long a child should practice lists commonly suggested minutes for each age.
+
+## A ten-minute readiness check at the piano
+
+You can run this check on any piano or keyboard, and you don't need to be able to play.
+- Ask your child to find every group of two black keys.
+- Show them the white key just left of one pair and tell them it is called C.
+- Help them rest the right thumb on that C with one finger on each of the next four white keys.
+- Play three of those keys slowly and ask them to copy you.
+- Stop while it is still fun and see whether they ask to do it again tomorrow.
+If most of that went well, your child can start with short sessions. If their hand could not cover five keys or they wandered off after a minute, leave it for now.
+
+## What to do if your child is not ready yet
+
+If your child is not ready, wait a while and keep music around the house in the meantime. Leave a keyboard where they can reach it and let them press keys freely. Sing together and clap along to songs they like. Point out the groups of two and three black keys now and then. Run the readiness check again in two or three months and start when the interest is there, whatever age that turns out to be.
+
+## Teacher, parent or app: ways to begin
+
+A child can begin with a teacher or a parent or an app, and you can mix them. A parent who does not play can still cover the first steps at home, such as key names and a five-note tune. An app can show which key to press and check the note, and the guide on whether piano apps work covers what apps can and cannot do.
+Piano Pals is a piano learning app for kids that is coming soon to iPhone and Android. Its first piano lessons for kids begin with finding the keys from C to G by the black keys beside them. The lesson instructions are written on the screen and are not read aloud, so a child who is not reading yet will need an adult next to them.
+
+## Common questions
+
+- Can a 4 year old learn piano? A 4 year old can start with a few minutes of play at the keys if they are interested and can sit for a short while. How it goes varies a lot from one child to the next.
+- How do you teach piano to a 4 year old? Keep each session to a few minutes and sit beside them. Start with high and low sounds and the groups of two and three black keys, then add one key name at a time.
+- Is 5 a good age to start piano? Five is at the young end of the range teachers suggest most often. Check the readiness signs before you book lessons, because some 5 year olds are keen and others are happier waiting a year.
+- Is it too late to start piano at 10 or older? No, there is no upper age for starting piano. An older beginner can usually read the instructions alone and sit for longer, so lessons can be longer from the start.
+
+---
+
+# What to do when your child won't practice piano
+
+URL: https://backflippedstudios.com/piano-pals/guides/child-wont-practice-piano/
+
+When a child won't practice piano, make the job smaller before you push harder. Ask for one short session at the same time each day, let your child choose part of what they play and turn the repeats into a small game. If practice still ends in tears on most days, ease off for a while and talk to the teacher.
+
+## Find out why your child resists practice
+
+Start by finding the reason, because the fix depends on which one it is. Watch one session and ask afterward what the worst part was.
+- The piece is too hard and every try sounds wrong to them.
+- The session is too long for their attention that day.
+- Practice falls at a bad time, such as right before bed.
+- They are sent to the piano alone.
+- They are bored with playing the same piece.
+
+## Ask for a short session at a fixed time
+
+Ask for something small that your child can see the end of, such as one song or five minutes on a timer they start. Tie it to something that already happens every day so the time is not argued over each afternoon.
+Keep your side of the deal and stop when the song or the timer ends, even on a good day. The guide on how long a child should practice lists commonly suggested minutes for each age.
+
+## Let your child choose a piece
+
+Give your child a real choice in every session, because a child who picked the piece has less to argue about. Offer two pieces and let them decide which comes first. Keep the last few minutes for anything they like. If there is a song they love, ask the teacher for an easy version of it.
+The teacher's pieces stay in the plan. A fair trade is one assigned piece first and then the child's choice.
+
+## Small games that make repeats lighter
+
+A small game gives the repeats a score, and most of practice is playing the same line several times.
+- Line up three coins on the left of the piano and move one to the right after each careful try.
+- Roll a die to pick how many times to play the tricky bar.
+- Play the line once as quietly as a mouse and once as slowly as a snail.
+- Swap seats so your child teaches you the first line.
+- Finish with a concert for the family or a row of toys.
+
+## Sit nearby and keep a streak chart they can see
+
+If your child is sent to the piano alone, try staying in the room. You don't have to correct anything, and it is enough to listen and say what you heard. The guide on helping a child practice when you don't play covers what to say and ask.
+Put a paper chart on the wall near the piano and let your child add a sticker or a tick for each day they sat down to play. Count the days they showed up and leave the quality of the playing out of it. When a day is missed, start a new row the next day and leave the old row on the wall.
+
+## When to ease off
+
+Ease off when practice ends in tears on most days or your child starts to dread the piano. There are a few ways to do that without stopping completely.
+- Cut the session to two minutes for a week.
+- Spend a week on favorite songs only.
+- Ask the teacher for easier or different pieces.
+- Agree on a break with a date to start again.
+If your child says their hands or arms hurt when they play, stop for the day and tell the teacher. Easing off does not always bring a child back to the piano, and some move to another instrument or activity.
+
+## Where a piano app can help with practice
+
+An app can make practice easier to start, because a song on a screen is a small task with a clear end. Look for one that listens to the real piano and waits for each note, so the music does not run ahead of a child who is still looking for the key. A wait mode piano app works that way.
+Piano Pals is one of them, and it is coming soon to iPhone and Android. Each song pauses until the right key is played and ends with one to three stars. An app does not replace an adult sitting nearby, and pieces set by a teacher still come first.
+
+## Common questions
+
+- How do I get my child interested in piano? Let them hear songs they already like played on a piano and let them pick one to learn. Leave the piano open or the keyboard switched on, so that sitting down takes no setup. Interest can't be forced, and some children come to it later or prefer another instrument.
+- Should I reward my child for practicing piano? Small rewards such as a sticker on the chart are a common choice. Tie the reward to sitting down and trying, so a hard day at the piano still counts.
+- What are some quick piano practice ideas for a tired day? Play one favorite song and stop there. Other light options are the right hand only or the first line three times with the coin game.
+- Should I let my child quit piano? That is a decision for your family, and no rule fits every child. Before you decide, try a smaller routine for a few weeks and ask the teacher what they see. If your child is still unhappy after that, a break or a different instrument is a reasonable choice.
+
+---
+
+# Do piano apps work for learning piano?
+
+URL: https://backflippedstudios.com/piano-pals/guides/do-piano-apps-work/
+
+Piano apps work for the parts of learning that can be checked by sound or by a key press. They are good at showing which note to play, telling you whether you played it and giving you a reason to come back each day. They can't see posture or hand shape and most don't judge tone, so they work best next to a teacher or another person who watches.
+
+## What piano apps are good at
+
+A piano app is good at any task with a right answer that it can hear or receive from the keyboard.
+- It shows a note or a key and checks that you played that one.
+- Some apps mark each note as early, late or on time.
+- Short tasks, stars and day counts give a reason to open the app again.
+- It will repeat the same four bars as often as you ask.
+An app is also available at any hour, which helps on the days between lessons.
+
+## What a piano app cannot see or correct
+
+A piano app cannot see you, so it knows which note sounded and when but has no view of how you played it. That leaves out several things a teacher looks at.
+- Posture and how high you sit at the keys.
+- Hand shape and tension in the wrist or shoulders.
+- Fingering, because the app can't tell which finger pressed the key.
+- Tone, such as a smooth phrase or a harsh touch.
+An app can also be wrong about a note. A microphone can mishear in a noisy room, and the guide on how piano apps hear your piano explains why.
+
+## Can you learn piano without a teacher?
+
+You can start piano without a teacher, and an app or a book can cover key names and first tunes. The gap is that nobody is watching your hands. Habits such as a stiff wrist or odd fingering are easy to pick up alone, and an app will still mark the notes as correct.
+There are ways to cover part of that gap. Book a single lesson every month or two and ask the teacher to look at posture and hand shape. Film your hands from the side and watch the video back, or ask a friend who plays to watch you for five minutes.
+
+## How an app and a teacher work together
+
+A teacher and an app cover different days of the week. The teacher sets the pieces and watches technique at the lesson. The app fills the days in between with note drills, flashcards or songs chosen for fun.
+Tell the teacher which app your child uses and show them a song from it. Pieces the teacher sets come first in a practice session, and app time comes after them. An adult sitting nearby still helps a young child with reading instructions and keeping the session short.
+
+## What to check before choosing a piano app
+
+Check how the app hears you, how it handles wrong notes and what it costs before you commit to one.
+- Does it listen to a real piano through the microphone or a cable, or only to taps on a screen?
+- Does the song wait for the right note or scroll on without you?
+- Will it work with your instrument? An acoustic piano needs an app that listens through the microphone.
+- Does it show ads, and can a child tap out of a lesson through one?
+- What does it cost after any free trial, and is that a subscription or a single payment?
+- Can your child use it without reading, or will an adult need to sit beside them?
+The store listing and recent reviews answer most of these. Waiting for the right note is called wait mode, and the guide on what wait mode is explains it.
+
+## What Piano Pals does and does not do
+
+Piano Pals is a piano learning app for kids that is coming soon to iPhone and Android. It is a piano app that listens to a real piano or keyboard through the phone's microphone, and each song waits until the right note is played. An on-screen keyboard is there for times when no piano is nearby.
+It checks which note was played and gives no score for rhythm. Like any app that works by sound, it can't see hands or posture. The price and the release date have not been announced.
+
+## Common questions
+
+- Can a piano app replace piano lessons? An app can cover note practice on the days between lessons. It cannot watch hands or posture, so it does not do what a teacher does at the lesson.
+- What kind of piano app works with an acoustic piano? Choose an app that listens through the phone or tablet microphone. An ordinary acoustic piano has no socket for a cable, so an app that needs a USB or Bluetooth connection will not hear it.
+- Do piano learning apps work for young children? Young children can use one when the app waits for each note and an adult sits nearby. Check whether the instructions are spoken or written, because a child who is not reading yet will need them read out.
+- Do I need a digital keyboard to use a piano app? That depends on how the app hears you. An app that listens through the microphone works with any piano or keyboard that makes sound in the room, and an app that uses a cable or Bluetooth needs a digital keyboard with that connection.
+
+---
+
+# How to label piano keys with letters
+
+URL: https://backflippedstudios.com/piano-pals/guides/how-to-label-piano-keys/
+
+To label piano keys, find the groups of two black keys first. The white key just left of each pair is C, and the white keys to its right are D E F G A B before the next C. Label only the white keys in one or two octaves around Middle C, and use removable stickers or a paper strip behind the keys.
+
+## Find the pattern of two and three black keys
+
+The black keys repeat in groups of two and three along the whole keyboard, and that pattern tells you where every letter is. Put a finger on any group of two black keys and then on the group of three to its right. Those five black keys and the seven white keys around them make one full set of notes.
+The piano notes chart shows the pattern with every key named.
+
+## Where C is and how the letters run
+
+C is the white key just to the left of every group of two black keys. From C the white keys going right are D E F G A B, and then the next C starts the letters again. Music uses only the seven letters from A to G.
+D sits between the two black keys, and F is the white key just left of every group of three. Middle C is the C nearest the center of the keyboard, and the guide on how to find Middle C shows which C that is on each keyboard size.
+
+## Which keys to label on 61 and 88 keys
+
+Label the white keys from Middle C up to the next C, which takes eight labels reading C D E F G A B C. For two octaves, start one C lower and use 15 labels. A beginner's first pieces stay close to Middle C, so the other keys can stay bare.
+- A 61-key keyboard usually starts on C, and Middle C is the third C from the left.
+- An 88-key piano starts on A. Its first three keys are A, B flat and B. Middle C is the fourth C from the left.
+The 61-key layout and the 88-key layout name every key if you want to label more of them.
+
+## Safe ways to put the labels on
+
+Use a label that you can take off later, and keep anything permanent away from the keys.
+- Removable stickers made for piano keys go on the far end of each white key, where fingers rarely land.
+- A strip of card behind the keys with each letter lined up above its key sticks nothing to the piano.
+- A printed keyboard chart on the music stand works when you want nothing near the keys.
+Skip permanent marker, paint pens and strong tape on any instrument. On an acoustic piano use the strip and leave the key tops clean, because older key surfaces can stain. Lean the strip against the wooden board behind the keys and check that every key still moves freely.
+
+## Check the labels before your child uses them
+
+Check every label against the black keys before anyone practices with them, because starting on the wrong key shifts every label after it. Every C should sit just left of two black keys and every F just left of three. Then play each labeled key into a tuner or a note-naming app and read the letter it shows.
+Piano Pals has a piano note identifier screen that names the note it hears through the phone's microphone. The app is coming soon to iPhone and Android and is not released yet, so use any tuner app for this check today.
+
+## When to take the labels off
+
+Take the labels off once your child can find C and F from the black keys without reading the letters. A quick test is to cover the labels with a strip of paper and ask for a few notes by name. Labels left on for a long time can become what a child reads in place of the keys or the page.
+You can remove them in stages. Leave only the C labels for a while and then only Middle C. After that the keys can stay bare.
+
+## Step by step
+
+1. Find the pair of black keys nearest the center Look for the group of two black keys closest to the middle of the keyboard.
+2. Label Middle C Put the first C label on the white key just left of that pair.
+3. Add the letters up to the next C Going right from Middle C the white keys are D E F G A B and then C.
+4. Check each label Play each labeled key into a tuner app and compare the letter it shows.
+
+## Common questions
+
+- Should I label the black keys too? Leave the black keys bare at the start. Each black key has a sharp name and a flat name, and the bare groups of two and three are what your child uses to find the white keys.
+- How many labels do I need for 61 or 88 keys? A 61-key keyboard has 36 white keys and an 88-key piano has 52. A beginner needs far fewer, because 8 labels cover one octave from Middle C and 15 cover two.
+- Will stickers damage piano keys? Stickers for piano keys are sold as removable, but results vary by product. Test one on an end key for a day first. Use a strip behind the keys for an acoustic piano or any instrument you are unsure about.
+- Is it okay to label piano keys for a beginner? Yes, labels are a common aid for someone who is new to the keyboard. Teachers differ on labels, so ask yours if your child has lessons.

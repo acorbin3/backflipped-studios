@@ -4,6 +4,28 @@
 
 Color by Numbers is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free to download with about 35 free pictures; an optional subscription opens every picture for $3.99 a month or $24.99 a year with a 7-day free trial. Contact: hello@backflippedstudios.com
 
+Made for: Parents of toddlers and preschoolers aged 2 to 5 who want a coloring app their child can use without reading.
+
+## Problems it solves
+
+- Is there a coloring app my 2-year-old can manage? Switch on Easy mode and any tap puts the right color in a shape. There is no number matching and no careful aiming. (https://backflippedstudios.com/color-by-numbers/coloring-app-2-year-olds/)
+- How do I find a toddler app with no ads? Color by Numbers shows no advertising on free or paid pictures. Purchases and settings sit behind a question for grown-ups. (https://backflippedstudios.com/color-by-numbers/toddler-coloring-app-no-ads/)
+- What can my toddler do on a plane or in the car with no Wi-Fi? Pictures already on the device open and save without Wi-Fi or mobile data. The app only goes online to download new pictures and to check a subscription. (https://backflippedstudios.com/color-by-numbers/offline-coloring-app-toddlers/)
+- Which kids' apps don't collect data about my child? This one has no accounts and no analytics or tracking software. Coloring progress stays on the device. (https://backflippedstudios.com/color-by-numbers/coloring-app-no-data-collection/)
+- My child can't read yet. Can they still use it? Yes, because nothing in the app needs reading. Picture groups are round picture buttons and a pointing finger shows what to color next. (https://backflippedstudios.com/color-by-numbers/coloring-app-no-reading/)
+
+## A good fit for
+
+- Children aged 2 to 5 who can't read yet
+- Trips with no Wi-Fi, since pictures on the device work offline
+- Parents who want no ads and no tracking
+
+## Not the right fit for
+
+- iPhone and iPad today, because that version is coming soon
+- Freehand drawing, because every picture is colored by tapping shapes
+- Children older than about 5, because the pictures are made for ages 2 to 5
+
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.color_by_number)
@@ -34,6 +56,9 @@ Color by Numbers is a mobile app by Backflipped Studios LLC (https://backflipped
 - [What to look for in apps for 2 year olds](https://backflippedstudios.com/color-by-numbers/guides/choosing-apps-for-2-year-old/): A parent's checklist for a toddler's first apps: usability, ads and purchases, data, pacing and a five-minute test.
 - [How to end screen time without a tantrum](https://backflippedstudios.com/color-by-numbers/guides/end-screen-time-without-tantrum/): Practical ways to make the end of a toddler's screen time more predictable, and what to do when the protest comes anyway.
 - [How free trials work in kids apps, and how to cancel](https://backflippedstudios.com/color-by-numbers/guides/kids-app-free-trial-cancel/): When a free trial turns into a charge, and the steps to cancel on Google Play or on an iPhone or iPad.
+- [How to keep a toddler busy at a restaurant](https://backflippedstudios.com/color-by-numbers/guides/keep-toddler-busy-at-restaurant/): When to go and what to pack in a small activity bag, plus table games that need nothing and a screen as backup.
+- [How to keep a toddler busy in the car](https://backflippedstudios.com/color-by-numbers/guides/keep-toddler-busy-in-the-car/): How to plan stops and rotate small soft activities in the car, plus songs and screen options that work with no Wi-Fi.
+- [How to teach a toddler colors](https://backflippedstudios.com/color-by-numbers/guides/how-to-teach-toddler-colors/): Everyday ways to name and sort colors with a toddler at home, with matching games and tips for keeping it light.
 
 ## Printables
 

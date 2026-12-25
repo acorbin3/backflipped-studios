@@ -4,6 +4,28 @@
 
 Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
 
+Made for: Parents who want a record of the drawings, models and school projects their kids make without keeping every piece.
+
+## Problems it solves
+
+- What do I do with all of my kids' artwork? Photograph each piece before it leaves the fridge and keep only your favorites on paper. Mantel saves the photo with your kid's name and age and grade. (https://backflippedstudios.com/mantel/photograph-kids-artwork/)
+- How will I remember how old they were when they made it? Add each kid's birthday once and every project is labeled with how old they were. The label also shows what grade they were in. (https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/)
+- How do I save a school project that's too big to keep? Photograph the model from every side and write the story behind it underneath. The whole set is kept together as one project. (https://backflippedstudios.com/mantel/save-kids-school-projects/)
+- How can grandparents see what the kids made? Send a project's photos by text or email with a caption already written. Grandparents don't need the app or an account. (https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/)
+- Is there a kids' art app that doesn't need an account? You can use the whole free app without signing up. Photos and details stay on your phone and there are no ads. (https://backflippedstudios.com/mantel/private-kids-artwork-app/)
+
+## A good fit for
+
+- Parents who want a record of every drawing without keeping every sheet
+- Families with more than one kid, since each project is saved under a child
+- Anyone who wants the age and grade on each piece without typing them
+
+## Not the right fit for
+
+- iPhone users today, because the iPhone version is coming soon
+- Printed photo books, because Mantel doesn't print anything
+- Videos, because it saves photos only
+
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.capture_kids_projects)
@@ -33,6 +55,8 @@ Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.co
 - [How to digitize a box of old kids' artwork](https://backflippedstudios.com/mantel/guides/digitize-old-kids-artwork/): A workflow for a backlog: sort by child and year, date the pieces, choose scanner or phone, label as you go.
 - [How to throw away kids' artwork without the guilt](https://backflippedstudios.com/mantel/guides/throw-away-kids-artwork-without-guilt/): Choose what stays first, involve your kid, make a record, and recycle the rest where it won't be found.
 - [What grade is a child in at each age in the US?](https://backflippedstudios.com/mantel/guides/what-grade-by-age/): The usual US grade for every age from preschool to 12th, how cutoff dates work, and how to find the grade for a past date.
+- [What to put in a kids' memory box](https://backflippedstudios.com/mantel/guides/what-to-put-in-a-kids-memory-box/): What earns a place in a child's keepsake box, what to photograph and how to keep the box small.
+- [How to turn kids' art into a book](https://backflippedstudios.com/mantel/guides/turn-kids-art-into-a-book/): The steps from a pile of drawings to one book, with the two main ways to get it made.
 
 ## Grade by age
 
@@ -1045,3 +1069,116 @@ For a child who is off the usual pattern, you set their real grade once on their
 - Do all states use September 1 as the cutoff? No. Many do, but the date differs between states and some leave it to local districts. The school district's enrolment page will state it.
 - Is preschool the same as pre-K? Usage varies. Pre-K usually means the year right before kindergarten, at about age four, and preschool often covers the year or two before that.
 - How do I work out a graduation year? Add 13 to the year they start kindergarten. A child who starts kindergarten in fall 2024 would normally graduate in spring 2037.
+
+---
+
+# What to put in a kids' memory box
+
+URL: https://backflippedstudios.com/mantel/guides/what-to-put-in-a-kids-memory-box/
+
+A kids' memory box is for small things that only your child has. Start with a few pieces of writing and art from each year, then add the certificates they were proud of and one or two objects with a story. Photograph anything bulky and keep to one box that still closes.
+
+## What is worth keeping in a memory box
+
+The things worth keeping are small and hard to replace. A useful test is whether your child will want to hold the thing again at twenty. These tend to pass:
+- A sample of handwriting from each school year
+- One or two drawings they made from an idea of their own
+- Certificates, ribbons and medals they earned
+- The class photo and the school portrait
+- Cards and letters written to them or by them
+- A program or ticket from a recital or a big game
+- One small object from an obsession such as a favorite toy car
+- Baby items such as the hospital bracelet or the first shoes
+Keep a sample of each kind and let the bulk go. One spelling test with a proud sticker says as much as the full workbook. For the drawings there is a longer list in which kids' artwork to keep.
+
+## What to photograph in place of keeping
+
+Photograph anything that is too big for the box or too fragile to last in it. You still have a record of the thing and the box stays small.
+- Dioramas, models and posters from school projects
+- Trophies that have outgrown the shelf
+- Paintings on large paper
+- Crafts made with food or loose glitter
+- Costumes and outgrown team shirts
+- Thick workbooks, where the cover and a few pages are enough
+Take the photo before the item leaves the house and note whose it was and when. If you use Mantel you can save a school project as a set of photos with the story written underneath. Tap whose it is and the app labels the project with their age and grade for that date, as long as you've added their birthday.
+
+## How big a memory box should be
+
+One lidded box for each child is enough for most families. Choose the box before you choose what to keep, because the box sets the limit. When the lid stops closing, something comes out before anything new is added.
+A file box with a folder for each school year suits a child whose keepsakes are mostly paper, and that setup is described in how to organize kids' school papers by year. A deeper bin suits a child who keeps more objects than paper. Give each child a separate box so nobody has to work out later whose ribbon it was.
+If the box you have is already overflowing, tip it out and choose the half you would save first. Photograph the other half before it leaves the house.
+
+## How to label items with name, date and grade
+
+Write the child's first name, the date and the grade on each item on the day you add it to the box. The month and the year are enough for the date.
+- On paper, write in soft pencil on the back in a bottom corner.
+- For an object, tie on a paper tag or keep it in a small bag with a slip of paper.
+- For a set of certificates, write the grade on the folder that holds them.
+- Add one line about why you kept it.
+The reason is the detail that gets forgotten first. A ribbon with a note saying it was won at the science fair after the volcano leaked is worth more than a bare ribbon. Tape an index card inside the lid and list what the box holds for each year, so you can see which years are thin.
+
+## When to go through the memory box
+
+Go through the box once a year at a fixed time such as the last week of school or the child's birthday. Add that year's keepers and check that each one has a label. Then take out anything that no longer means much to either of you.
+Do the review with your kid once they are old enough to have an opinion. The medal that seemed huge at six may mean little at ten, and they may want to keep something you would have missed. When the two of you can't agree on an item, leave it in the box until next year.
+If the box has sat untouched for years, sort one school year at a sitting and stop there.
+
+## Common questions
+
+- How do I store kids' school certificates? Keep certificates flat in a folder or a large envelope inside the box, with one folder for each school year. Report cards are records a school may ask for later, so keep the originals with your household paperwork and put a copy in the box.
+- How do I store school memories for more than one child? Give each child a separate box with their name on the lid. A shared item such as a family holiday card can be photographed so that each box gets a print.
+- When should I start a memory box for a child? You can start at any age. Begin with the current school year and add older things as you come across them.
+- What is a good memory box idea for a child who wants to keep everything? Give them a small box that they fill and empty by their own rules. The family box then holds the things you choose together at the yearly review.
+
+---
+
+# How to turn kids' art into a book
+
+URL: https://backflippedstudios.com/mantel/guides/turn-kids-art-into-a-book/
+
+To turn kids' art into a book you choose the best pieces and photograph or scan each one, then put the pictures in order. A photo book printing service can print and bind them, or you can print the pictures and fill a binder at home. Keep the child's name and age with every picture so the captions are right.
+
+## Choose the pieces for the book
+
+Decide what the book covers before you pick a single piece, and one school year or one child is the easiest size to finish. Then choose about one piece for each page. Printing services set a minimum and a maximum number of pages and the limits differ from one service to the next, so check them before you count.
+A mix reads better than thirty rainbows. Include a self-portrait, something with their handwriting and the piece they talked about for days.
+
+## Photograph or scan each piece well
+
+Lay each piece flat in bright indirect light and hold the phone square to the paper so the edges stay straight. Fill the frame and turn every piece the same way up. The full method is in how to take good photos of kids' artwork.
+A flatbed scanner gives a cleaner result for flat pieces that fit on the glass, and how to digitize kids' artwork compares the scanner with the phone. Use the original picture files when you build the book, because a copy that came through a messaging app may have been shrunk. Many printing services warn you when a picture is too small for the space you gave it. If that happens, make the picture smaller on the page or shoot the piece again.
+
+## Keep the name, age and date with each picture
+
+Record who made each piece, how old they were and the date at the moment you take the picture. The paper may be recycled before you write the captions, and by then nobody remembers which summer it was. Any of these works:
+- Put a slip of paper with the details in a second shot of each piece.
+- Keep an album or a folder for each child and year.
+- Rename each file with the name and the date.
+Photos saved in Mantel already carry these details, because the app labels each project with the child's age and grade on the project's date. Mantel does not print books and it does not send pictures to a printing service. You share a project's photos from the app through your phone's share sheet and copy the caption details from the project screen.
+
+## Put the pictures in order
+
+Date order from oldest to newest suits most books, because the reader sees the drawings change from page to page. For a book that covers several children, give each child a part and keep date order inside that part.
+Start each year with a title page such as Kindergarten, age 5. Give each piece a short caption with its title and what your kid said about it. One piece on a page is enough, and two small ones can share. Choose the cover last and use one strong drawing with the child's name and the years the book covers.
+
+## Ways to get the book made
+
+There are two general routes, a photo book printing service or a home binder of prints.
+With a printing service you upload the pictures and arrange them on pages in the service's website or app. A bound book then arrives by mail. The price depends on the size, the cover and the number of pages. Read the preview page by page before you pay, and look for cropped edges and misspelled names. Order one copy first if you plan to buy more for family.
+For a home binder, print the pictures at home or at a photo counter and slide them into sheet protectors in a ring binder. A binder costs less and you can add pages every year.
+Some services will also photograph a box of originals that you mail to them and then build the book, for a fee.
+
+## Step by step
+
+1. Choose the pieces Pick one school year or one child and set aside the pieces that belong in the book.
+2. Photograph or scan them Shoot each piece flat in bright indirect light and check that every picture is sharp.
+3. Record name, age and date Note who made each piece and when while the paper is still in front of you.
+4. Put them in order Sort the pictures from oldest to newest and choose one drawing for the cover.
+5. Print the book or fill a binder Upload the pictures to a photo book printing service or print them for a binder at home.
+
+## Common questions
+
+- Can I scan kids' artwork into a book? Yes, a flatbed scanner works well for flat pieces that fit on the glass. Larger or bumpy pieces are easier to photograph with a phone.
+- Can I turn kids' art into gifts? The same picture files work for gifts. Many printing services offer calendars and mugs and cards made from your photos, and a second copy of the book suits grandparents.
+- How do I turn kids' art into a wall art collage? Arrange several of the photos in a grid and have the grid printed as one poster. You can also print small copies and frame them together, which lets you swap pieces later.
+- Does Mantel make the book? No, Mantel does not print books or place orders with a printing service. Each project in Mantel is saved with the child's age and grade, so the pictures and captions are ready when you build the book somewhere else.

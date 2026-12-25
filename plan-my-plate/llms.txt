@@ -4,6 +4,27 @@
 
 PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers. Contact: hello@backflippedstudios.com
 
+Made for: People who cook dinner for a household and want the week's meals and the shopping list settled in one sitting.
+
+## Problems it solves
+
+- How do I stop asking what's for dinner every night? Choose a dinner for each day once a week and the question is already answered. A dinner reminder can name tonight's meal if you turn it on. (https://backflippedstudios.com/plan-my-plate/guides/stop-asking-whats-for-dinner/)
+- How do I stop forgetting things at the grocery store? Every dinner you plan puts its ingredients on that week's list. Each item shows which meal it belongs to so nothing gets left off. (https://backflippedstudios.com/plan-my-plate/grocery-list-from-meal-plan/)
+- How can I get through the grocery store faster? The list is grouped by store section. Add your store and the app learns the order of its aisles from how you check things off. (https://backflippedstudios.com/plan-my-plate/grocery-list-sorted-by-aisle/)
+- How do my partner and I plan meals together? Share the week and its grocery list with a partner or a family member. Whoever stops at the store has the current list. (https://backflippedstudios.com/plan-my-plate/shared-meal-planner-for-couples/)
+- How do I get a recipe from a website into my meal plan? Paste the link and the app brings in the ingredients and steps for you to review. The free version includes 3 imports. (https://backflippedstudios.com/plan-my-plate/import-recipe-from-url/)
+
+## A good fit for
+
+- Households that cook dinner most nights and shop for the week
+- Couples who both need to see the plan and the grocery list
+- Cooks who save recipes from websites
+
+## Not the right fit for
+
+- Nutrition or diet advice, because it is a planning tool only
+- A large recipe box on the free plan, which holds 30 of your own meals and 3 imports
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839)
@@ -35,6 +56,10 @@ PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudi
 - [How to meal plan for a month](https://backflippedstudios.com/plan-my-plate/guides/how-to-meal-plan-for-month/): Mark the calendar, fill the open nights from your regular dinners and shop one week at a time.
 - [How to stick to meal planning](https://backflippedstudios.com/plan-my-plate/guides/how-to-stick-to-meal-planning/): Fix a planning day, keep the plan small, make each week quicker and restart without guilt after a miss.
 - [Meal planning vs meal prep: what is the difference](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-vs-meal-prep/): Planning is deciding and shopping. Prep is cooking ahead. What each involves and which to start with.
+- [What to make for dinner when nothing sounds good](https://backflippedstudios.com/plan-my-plate/guides/dinner-when-nothing-sounds-good/): Choose tonight's dinner in a few minutes by effort and by what is in the house, with a fallback list for nights like this.
+- [How to grocery shop faster](https://backflippedstudios.com/plan-my-plate/guides/how-to-grocery-shop-faster/): Shop from a list in store order once a week and check the kitchen and a forgotten-items list before you leave.
+- [How to stop wasting food at home](https://backflippedstudios.com/plan-my-plate/guides/how-to-stop-wasting-food-at-home/): Plan dinners before you shop and keep a use-first shelf and a leftovers night for what is already in the fridge.
+- [Meal planning for picky eaters](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-picky-eaters/): Build the week from meals your household already eats, keep one familiar food at each dinner and add new things one at a time.
 
 ## Meal planner templates
 

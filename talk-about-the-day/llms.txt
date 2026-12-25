@@ -4,6 +4,27 @@
 
 Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Recording and the journal are free, and Premium is an optional monthly or yearly subscription. Contact: hello@backflippedstudios.com
 
+Made for: Parents who want a spoken record of their own days and of their kids' voices while they are small.
+
+## Problems it solves
+
+- How can I keep my kids' voices as they grow up? Record a minute at dinner or at bedtime and the app saves it under that day's date. You can play it back years later and hear how they sounded. (https://backflippedstudios.com/talk-about-the-day/record-kids-voices/)
+- I'm too tired to write in a journal. What else works? Talk for a minute and skip the writing. Ask for a transcript and the recording becomes text you can read and search. (https://backflippedstudios.com/talk-about-the-day/voice-journal-with-transcription/)
+- What do I do with old voice memos of my kids? Import them and the app puts each one under the day it was recorded. You can move a recording when its date is wrong. (https://backflippedstudios.com/talk-about-the-day/organize-voice-recordings-by-date/)
+- How do I avoid losing recordings when a phone breaks? Recordings stay on your phone unless you back them up. Premium keeps a copy in the cloud so you can restore them on a new phone. (https://backflippedstudios.com/talk-about-the-day/back-up-voice-recordings/)
+- How do I look back on a whole year without replaying everything? The app can offer a recording you made on this day in an earlier year. With Premium it also writes a short summary of each month from your transcripts. (https://backflippedstudios.com/talk-about-the-day/monthly-journal-summary/)
+
+## A good fit for
+
+- Parents who want to hear their kids' voices again years from now
+- People who would rather talk for a minute than write a page
+- Anyone with a pile of old voice memos to sort by date
+
+## Not the right fit for
+
+- Transcripts made on the phone alone, because a cloud AI service writes them
+- Free cloud backup, because backup comes with Premium
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/talk-about-the-day/id6761111068)
@@ -35,6 +56,9 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 - [How to record your grandparents' stories](https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-grandparents-stories/): Questions to ask, how to set up a phone recording, and what to do with it afterwards.
 - [Family year in review ideas](https://backflippedstudios.com/talk-about-the-day/guides/family-year-in-review-ideas/): Five formats you can finish in an evening, questions to ask, and how to make it a yearly tradition.
 - [How to send a voice recording to family](https://backflippedstudios.com/talk-about-the-day/guides/how-to-send-voice-recording-to-family/): Send short recordings as a file and long ones as a link, and make them easy for relatives to play.
+- [How to save a loved one's voicemail](https://backflippedstudios.com/talk-about-the-day/guides/save-a-loved-ones-voicemail/): Save the voicemail as an audio file and keep three copies so a lost phone or a closed line can't take it.
+- [How to record your child's voice as a gift](https://backflippedstudios.com/talk-about-the-day/guides/record-childs-voice-as-a-gift/): Choose a keepsake object, an audio file or a printed code and then record a short clear message from your child.
+- [How to keep memories of your kids when you have no time](https://backflippedstudios.com/talk-about-the-day/guides/keep-memories-of-your-kids/): Four small ways to keep memories of your kids without a baby book, and how to pick the one habit you will keep.
 
 ## Question lists
 
@@ -94,6 +118,7 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 - Is the transcript made on my phone? No. Transcripts are made by a cloud AI service, and only when you ask for one. If you don't use cloud backup, the uploaded audio is deleted after it has been transcribed.
 - Does the app have ads? No. There are no ads, and your data is never sold.
 - Can I see where a recording was made? If you turn on location tagging, new recordings are pinned on a memory map. It is optional and off by default.
+- Is Talk About The Day an audio diary app? Yes, an audio diary and a voice journal are the same idea. You talk for a minute and the app saves each recording under its date.
 
 ## Optional
 

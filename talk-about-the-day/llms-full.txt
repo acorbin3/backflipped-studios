@@ -4,6 +4,27 @@
 
 Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Recording and the journal are free, and Premium is an optional monthly or yearly subscription. Contact: hello@backflippedstudios.com
 
+Made for: Parents who want a spoken record of their own days and of their kids' voices while they are small.
+
+## Problems it solves
+
+- How can I keep my kids' voices as they grow up? Record a minute at dinner or at bedtime and the app saves it under that day's date. You can play it back years later and hear how they sounded. (https://backflippedstudios.com/talk-about-the-day/record-kids-voices/)
+- I'm too tired to write in a journal. What else works? Talk for a minute and skip the writing. Ask for a transcript and the recording becomes text you can read and search. (https://backflippedstudios.com/talk-about-the-day/voice-journal-with-transcription/)
+- What do I do with old voice memos of my kids? Import them and the app puts each one under the day it was recorded. You can move a recording when its date is wrong. (https://backflippedstudios.com/talk-about-the-day/organize-voice-recordings-by-date/)
+- How do I avoid losing recordings when a phone breaks? Recordings stay on your phone unless you back them up. Premium keeps a copy in the cloud so you can restore them on a new phone. (https://backflippedstudios.com/talk-about-the-day/back-up-voice-recordings/)
+- How do I look back on a whole year without replaying everything? The app can offer a recording you made on this day in an earlier year. With Premium it also writes a short summary of each month from your transcripts. (https://backflippedstudios.com/talk-about-the-day/monthly-journal-summary/)
+
+## A good fit for
+
+- Parents who want to hear their kids' voices again years from now
+- People who would rather talk for a minute than write a page
+- Anyone with a pile of old voice memos to sort by date
+
+## Not the right fit for
+
+- Transcripts made on the phone alone, because a cloud AI service writes them
+- Free cloud backup, because backup comes with Premium
+
 ## Get the app
 
 - [App Store](https://apps.apple.com/us/app/talk-about-the-day/id6761111068)
@@ -35,6 +56,9 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 - [How to record your grandparents' stories](https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-grandparents-stories/): Questions to ask, how to set up a phone recording, and what to do with it afterwards.
 - [Family year in review ideas](https://backflippedstudios.com/talk-about-the-day/guides/family-year-in-review-ideas/): Five formats you can finish in an evening, questions to ask, and how to make it a yearly tradition.
 - [How to send a voice recording to family](https://backflippedstudios.com/talk-about-the-day/guides/how-to-send-voice-recording-to-family/): Send short recordings as a file and long ones as a link, and make them easy for relatives to play.
+- [How to save a loved one's voicemail](https://backflippedstudios.com/talk-about-the-day/guides/save-a-loved-ones-voicemail/): Save the voicemail as an audio file and keep three copies so a lost phone or a closed line can't take it.
+- [How to record your child's voice as a gift](https://backflippedstudios.com/talk-about-the-day/guides/record-childs-voice-as-a-gift/): Choose a keepsake object, an audio file or a printed code and then record a short clear message from your child.
+- [How to keep memories of your kids when you have no time](https://backflippedstudios.com/talk-about-the-day/guides/keep-memories-of-your-kids/): Four small ways to keep memories of your kids without a baby book, and how to pick the one habit you will keep.
 
 ## Question lists
 
@@ -94,6 +118,7 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 - Is the transcript made on my phone? No. Transcripts are made by a cloud AI service, and only when you ask for one. If you don't use cloud backup, the uploaded audio is deleted after it has been transcribed.
 - Does the app have ads? No. There are no ads, and your data is never sold.
 - Can I see where a recording was made? If you turn on location tagging, new recordings are pinned on a memory map. It is optional and off by default.
+- Is Talk About The Day an audio diary app? Yes, an audio diary and a voice journal are the same idea. You talk for a minute and the app saves each recording under its date.
 
 ---
 
@@ -1127,3 +1152,201 @@ In Talk About The Day, every entry has a share button. It sends the recording as
 - Can I send a voice recording from an iPhone to an Android phone? Yes. Sent as an audio file by message or email, or as a link, a recording in a common format plays on either.
 - How do I make a recording smaller? Trim it to the part you want to share, if your recorder app can trim. A shorter recording is a smaller file.
 - Will the person I send it to need an app? Usually not. An audio file in a common format plays in the phone's own player, and a link opens in a browser.
+
+---
+
+# How to save a loved one's voicemail
+
+URL: https://backflippedstudios.com/talk-about-the-day/guides/save-a-loved-ones-voicemail/
+
+Open the message in your phone's voicemail list and use the share button to save it as an audio file. Then put copies of that file in two more places, such as cloud storage and a computer. A message that stays only in voicemail can be lost when the carrier clears old messages or when the line changes.
+
+## Why you should save the voicemail now
+
+A voicemail in your voicemail list is not a safe copy because your phone carrier controls how long it stays there. Carriers can delete messages after a set number of days and the period differs from one carrier to the next. People have also lost messages when they switched carriers or changed a plan or closed a line.
+Until you have the message as a file, don't delete it and don't cancel the line. Ask the carrier what happens to saved voicemail before you change anything on the account.
+
+## How to save a voicemail on an iPhone
+
+On an iPhone with Visual Voicemail you save a message by sharing it from the Phone app to the Files app.
+- Open the Phone app and go to Voicemail.
+- Tap the message you want to keep.
+- Tap the Share button.
+- Choose Save to Files and pick a folder.
+The voicemail is now an audio file that you can copy anywhere. Button names can differ a little between iOS versions. If you don't see a list of messages under Voicemail, your carrier may not offer Visual Voicemail and the speaker method further down still works.
+
+## How to save a voicemail on an Android phone
+
+On Android you save a voicemail by sending it out of the Phone app's voicemail list to another app. In Google's Phone app you open Voicemail, tap the message to expand it and tap Send to. Then choose the app that should receive the audio, such as your cloud storage app or your email.
+Phones from other makers and carrier voicemail apps word this differently, so look for Share or Save on the message. All of this depends on visual voicemail, which your carrier has to support.
+
+## What to do when there is no share button
+
+When your phone has no visual voicemail, play the message on speaker and record it with a second device.
+- Go to a quiet room and start the recorder app on the second phone.
+- Call your voicemail on the first phone and turn on the speaker.
+- Hold the second phone close to the speaker and play the message.
+- Play the new recording back and do it again if a word is unclear.
+The sound is rougher than an exported file and it's still a copy that you own.
+
+## How to save their voicemail greeting
+
+You save a loved one's voicemail greeting by calling their number and recording what plays, because a greeting can't be shared from your phone. Call from one phone with the speaker on and let it ring until the greeting starts. Record it with a second phone held close to the speaker.
+The greeting belongs to their phone line and it usually disappears when the line is cancelled. If the family plans to close the account, record the greeting first.
+
+## Where to keep the file so you don't lose it
+
+Keep at least three copies of the file in different places and name it so anyone can tell what it is. A name such as 2019-03-02 Mom birthday voicemail has the date, the person and the subject.
+- One copy on your phone.
+- One copy in cloud storage.
+- One copy on a computer or a drive at home.
+Send the file to a few relatives as well, since each person who has it holds one more copy. Play every copy once to check that it works. How to preserve voice recordings explains the three-copy rule and a yearly check.
+
+## Filing the voicemail in a voice journal
+
+Once the voicemail is an audio file, a voice journal app can file it under a date. Talk About The Day imports audio files, so the export steps above come first. Then tap Import audio memo on the Record tab and pick the file.
+The app files an import under the date stored on the file, which can be the day you saved it. Open the entry and use Change date to move it to the day the message was left. The page on how to organize voice recordings by date has the details. The app keeps its copy on your phone unless you turn on Premium cloud backup, so count it as one of your three copies.
+
+## Step by step
+
+1. Save the voicemail as a file Open the message in your voicemail list and use Share or Send to so it is saved as an audio file.
+2. Name the file Give the file a name with the person and the date the message was left.
+3. Make two more copies Put one copy in cloud storage and one on a computer or a drive at home.
+
+## Common questions
+
+- How do I save someone's voice message from a chat app? In most chat apps you press and hold the voice message to find a save, share or forward option. Some messaging apps remove audio messages after a short time unless you choose to keep them, so check that setting too.
+- How can I save a loved one's voice if I have no voicemail from them? Look through old videos, voice messages in chat apps and voice memos for clips where they speak. Save those clips as files and keep three copies of each one.
+- Does saving a voicemail as a file remove it from my voicemail? No, sharing a voicemail normally makes a copy and the original stays in your voicemail list.
+- Will my saved voicemails move to a new phone or a new carrier? Don't count on it, because voicemail belongs to the carrier account and may not carry over. Save each message as a file before you change phones or carriers.
+
+---
+
+# How to record your child's voice as a gift
+
+URL: https://backflippedstudios.com/talk-about-the-day/guides/record-childs-voice-as-a-gift/
+
+Record a short message on your phone first and then choose how to give it. The three common ways are a recordable keepsake such as an ornament or a soft toy, an audio file sent by message and a printed code that plays the recording when scanned. A phone recording made in a quiet room is good enough for all three.
+
+## Which kind of voice gift should you choose?
+
+Choose by how the person will listen, because each kind of gift suits a different habit.
+- A recordable keepsake plays the message at the press of a button and needs no phone.
+- An audio file costs nothing and the person can replay it or save it.
+- A printed code sits on a card or an ornament and plays the recording on a phone.
+A grandparent who doesn't use a smartphone will do best with a keepsake. A partner who travels may prefer a file that is always on their phone.
+
+## What to know about recordable keepsakes
+
+A recordable keepsake is an object with a small sound module inside that plays your recording when pressed. You can find ornaments and soft toys made this way, along with picture frames and cards.
+Recording length varies a lot between products, so check it before you buy. Many modules record through a small built-in microphone, so hold it close to your child and try a few takes. Some run on button batteries, which means you should check the age label and keep the battery cover closed around small children.
+Keep the phone recording too, since a module can wear out and the phone file can be backed up.
+
+## How to send the recording as an audio file
+
+The simplest gift is the audio file sent by text or email with a line that says what it is. Share it from your recorder app to the messaging app the person already uses.
+Rename the recording before you send it, because the name usually becomes the file name. A name such as Nora says Merry Christmas 2026 still makes sense years later. How to send a voice recording to family covers long recordings and files that won't send.
+
+## How a printed code that plays the recording works
+
+A printed code is a QR code that holds a web link to the audio, so the recording has to stay online at that link.
+- Upload the audio file to cloud storage that you control.
+- Create a share link for the file.
+- Turn the link into a QR code with a QR code generator.
+- Print the code on a card, a gift tag or the back of a framed photo.
+Test the printed code with a phone before you wrap it. The code stops working if the file is moved or the link expires, so choose a link with no end date. Anyone who scans the code can listen, so leave your child's full name out of the recording.
+
+## What should your child say?
+
+A short and specific message works best, such as a greeting by name and one thing your child likes about the person.
+- "Hi Grandpa, it's Leo and I'm four."
+- A memory: "I liked when we fed the ducks."
+- A song or a line from a book they know by heart.
+- "I love you" and then "Merry Christmas" or "Happy birthday".
+- For a baby, the babbling and laughing they do now.
+Skip the script and ask a question such as what do you want to tell Grandma, then record the answer.
+
+## How to get a clean recording
+
+Hold the phone within arm's reach of your child in a quiet room and record several short takes. How to record your child's voice has more on microphone position and background noise.
+For a gift, record a few days early and at a time of day when your child is rested. Keep the best take and trim the silence at the start if your recorder app can trim. For a keepsake with a time limit, time the take with a clock before you record it on the module.
+
+## Recording and sharing it with a voice journal app
+
+Talk About The Day records the message with one tap and lets you share it from the entry as an audio file. Sharing the audio file through your phone's share sheet is free and works for every entry.
+If you're signed in and the recording is backed up with Premium, you can send a private link that expires in 24 hours or in 7 days. That link is fine for a quick listen and it won't work on a printed code for long. The app doesn't make keepsake objects or QR codes. See the page about an app to record kids' voices for how recording works.
+
+## Step by step
+
+1. Record the message on your phone Find a quiet room and record a few short takes with the phone close to your child.
+2. Pick the best take and name it Give the file a name with your child's name and the occasion and the year.
+3. Choose how to give it Put it on a recordable keepsake or send the file or print a code that links to it.
+
+## Common questions
+
+- How do I record my kid's voice for a Christmas ornament? Buy a recordable ornament and record on it, or hang a printed code on a plain ornament. Record the message on your phone first so you have a copy that can be backed up.
+- How do I record my baby's voice if they can't talk yet? Record the sounds your baby makes now such as babbling or laughing. Say the date and your baby's age on the recording so the listener knows when it was made.
+- How long should the recording be? Stay under the limit printed on a keepsake, which is often well under a minute. A file or a printed code has no such limit and a minute or two is easy to replay.
+
+---
+
+# How to keep memories of your kids when you have no time
+
+URL: https://backflippedstudios.com/talk-about-the-day/guides/keep-memories-of-your-kids/
+
+Pick one small habit that takes about a minute and tie it to something you already do each day. You can write one line a day or add a note to a photo. You can also record a minute of talk or do one interview a year, and none of these needs a baby book.
+
+## What to keep when you have no time for a baby book
+
+Skip the baby book and keep a small record of ordinary details that takes a minute at a time. A baby book asks for long sessions and printed photos, which are hard to manage with a newborn or with three kids at the table. The details you'll want later are small ones.
+- A word they say wrong.
+- What they ask for at breakfast every day.
+- The song that gets them to sleep.
+- What made them laugh this week.
+
+## Write one line a day
+
+A line a day is one dated sentence about today in a notebook or a notes app. It can be as plain as March 4: Eli called the moon a ball and waved at it. Keep the notebook where you already sit at night so you don't have to look for it.
+Write the date on every line and leave a missed day blank. One blank day is easy to step over, and trying to catch up on a week turns the habit into homework.
+
+## Add a note to a photo
+
+You already take the photos, so the low-effort habit is to add one sentence to the best photo of the week. Many photo apps let you add a caption or a description to a picture. Write who is in it and how old they are and what was going on.
+Once a month, move the captioned favorites to one album so they aren't buried under screenshots. Drawings and school papers work the same way. Photograph each piece with your child holding it, write a line about it and keep only a few originals in one box.
+
+## Record a minute of their voice
+
+A one-minute voice recording keeps how your child sounds, which a photo or a written line can't do. Put the phone on the table at dinner or bedtime and ask one question. Say the date at the start and then let them talk. How to record your child's voice covers what to record at each age and how to get clear sound.
+A voice journal app can do the filing. Talk About The Day saves each recording under its date and can remind you each evening or once a week. Its On this day card can offer an older recording when you open the app. The app is for voice, so your photos need another home.
+
+## Do one interview a year
+
+A yearly interview is the same short list of questions asked around each birthday and kept every time. Ask about favorites and friends and what they want to be, then write down or record the answers.
+The answers line up from year to year and the changes are easy to see. This is the method to pick if a daily or weekly habit has never lasted in your house. Birthday interview questions for kids has a full list of questions and tips for asking them.
+
+## How to pick one habit that lasts
+
+Pick the habit that fits a moment you already have and that you would still do on a bad day.
+- If you scroll your photos during a night feed, caption one.
+- If you'd sooner talk than type, record a minute at bedtime.
+- If you like paper, keep a notebook by the bed.
+- If none of those will happen, do the yearly interview.
+Set a phone reminder for that moment and keep the task small enough to finish in a minute. Start with today and leave the months you missed alone.
+
+## Where to store kids' memories so you can find them
+
+Store each kind of memory in one place with a date on it and keep a second copy somewhere else. That means one photo album for the captioned favorites, one notebook or notes file and one folder or app for audio.
+Give each child one box for the few objects you keep and write the year on what's inside. Phones get lost and broken, so make sure your photos and recordings are also saved to cloud storage or a computer. How to preserve voice recordings explains how many copies to keep.
+
+## Step by step
+
+1. Pick one habit Choose a line a day or a photo note or a voice recording or a yearly interview.
+2. Tie it to a moment you already have Set a reminder for bedtime or dinner or another time that comes around every day.
+3. Keep it dated and in one place Put the date on each entry and store all of them in the same notebook or album or app.
+
+## Common questions
+
+- How do I organize kids' memories I've already collected? Sort them by child and then by year before you do anything else. Give each child one box for objects and one dated album or folder on your phone.
+- How do I keep memories of my baby's first year? Take one photo on the same day each month and write or record two sentences about what is new. Twelve short entries cover the first year and each one takes a few minutes.
+- How much of my kids' artwork and schoolwork should I keep? Keep a handful of pieces from each year and photograph the rest before you let it go. Write your child's name and the date on the back of each piece you keep.
+- Is it too late to start if my kids are older? No, you can start with today and add older memories as they come up. Old photos, saved voice memos and videos can fill in the earlier years when you have time.

@@ -4,6 +4,28 @@
 
 Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
 
+Made for: Parents who want a record of the drawings, models and school projects their kids make without keeping every piece.
+
+## Problems it solves
+
+- What do I do with all of my kids' artwork? Photograph each piece before it leaves the fridge and keep only your favorites on paper. Mantel saves the photo with your kid's name and age and grade. (https://backflippedstudios.com/mantel/photograph-kids-artwork/)
+- How will I remember how old they were when they made it? Add each kid's birthday once and every project is labeled with how old they were. The label also shows what grade they were in. (https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/)
+- How do I save a school project that's too big to keep? Photograph the model from every side and write the story behind it underneath. The whole set is kept together as one project. (https://backflippedstudios.com/mantel/save-kids-school-projects/)
+- How can grandparents see what the kids made? Send a project's photos by text or email with a caption already written. Grandparents don't need the app or an account. (https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/)
+- Is there a kids' art app that doesn't need an account? You can use the whole free app without signing up. Photos and details stay on your phone and there are no ads. (https://backflippedstudios.com/mantel/private-kids-artwork-app/)
+
+## A good fit for
+
+- Parents who want a record of every drawing without keeping every sheet
+- Families with more than one kid, since each project is saved under a child
+- Anyone who wants the age and grade on each piece without typing them
+
+## Not the right fit for
+
+- iPhone users today, because the iPhone version is coming soon
+- Printed photo books, because Mantel doesn't print anything
+- Videos, because it saves photos only
+
 ## Get the app
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.capture_kids_projects)
@@ -33,6 +55,8 @@ Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.co
 - [How to digitize a box of old kids' artwork](https://backflippedstudios.com/mantel/guides/digitize-old-kids-artwork/): A workflow for a backlog: sort by child and year, date the pieces, choose scanner or phone, label as you go.
 - [How to throw away kids' artwork without the guilt](https://backflippedstudios.com/mantel/guides/throw-away-kids-artwork-without-guilt/): Choose what stays first, involve your kid, make a record, and recycle the rest where it won't be found.
 - [What grade is a child in at each age in the US?](https://backflippedstudios.com/mantel/guides/what-grade-by-age/): The usual US grade for every age from preschool to 12th, how cutoff dates work, and how to find the grade for a past date.
+- [What to put in a kids' memory box](https://backflippedstudios.com/mantel/guides/what-to-put-in-a-kids-memory-box/): What earns a place in a child's keepsake box, what to photograph and how to keep the box small.
+- [How to turn kids' art into a book](https://backflippedstudios.com/mantel/guides/turn-kids-art-into-a-book/): The steps from a pile of drawings to one book, with the two main ways to get it made.
 
 ## Grade by age
 

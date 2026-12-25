@@ -4,6 +4,28 @@
 
 Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: not released yet. Piano Pals is not released yet and its price has not been announced. Contact: hello@backflippedstudios.com
 
+Made for: Children who are starting piano at home on an acoustic piano or keyboard, and the parents who sit beside them.
+
+## Problems it solves
+
+- Can an app hear my child play a real piano? Piano Pals listens through the phone's microphone to an acoustic piano or a keyboard with speakers. There is no cable to plug in. (https://backflippedstudios.com/piano-pals/piano-app-that-listens/)
+- My child rushes ahead and plays wrong notes. What helps? Each song pauses until your child plays the right note. Every song has a slow speed as well as normal and fast. (https://backflippedstudios.com/piano-pals/wait-mode-piano-app/)
+- Where does a beginner start on the piano? Guided lessons go from finding Middle C to the C major scale and the C and F and G chords. Each step waits for your child to play it. (https://backflippedstudios.com/piano-pals/first-piano-lessons-for-kids/)
+- How can my child learn to read notes on the staff? A note appears on the treble staff and your child answers by playing it. A short picture guide explains lines and spaces first. (https://backflippedstudios.com/piano-pals/piano-note-flashcards/)
+- Which note is this key? Magic Ears shows the name and octave of any note it hears. It is also the quickest way to check that the app can hear your piano. (https://backflippedstudios.com/piano-pals/piano-note-identifier/)
+
+## A good fit for
+
+- Children starting piano at home on an acoustic piano or a keyboard
+- Parents who sit beside a beginner at the piano
+- Kids who need a song to wait while they find the note
+
+## Not the right fit for
+
+- Downloading today, because the app isn't released yet
+- Keyboards played through headphones, because the microphone can't hear them
+- Young children on their own, because lesson instructions are written and not read aloud
+
 ## Features
 
 - [Piano Pals overview](https://backflippedstudios.com/piano-pals/): Piano Pals is a kids piano app that listens to a real piano and waits for each right note. Coming to iPhone and Android. Get notified at launch.
@@ -26,6 +48,10 @@ Piano Pals is a mobile app by Backflipped Studios LLC (https://backflippedstudio
 - [MIDI vs MusicXML: what the files are and where they come from](https://backflippedstudios.com/piano-pals/guides/midi-vs-musicxml-files/): What MIDI and MusicXML files hold, which to use for what, and how sheet music becomes a file.
 - [How to play the C major scale and the first three chords](https://backflippedstudios.com/piano-pals/guides/c-major-scale-and-first-chords/): The notes and fingering of the C major scale, plus the C, F and G chords and an easy way to change between them.
 - [How to help your child practice piano when you don't play](https://backflippedstudios.com/piano-pals/guides/help-child-practice-piano-non-musician/): What a non-playing parent can do: five basics to learn, questions to ask, and ways to check notes.
+- [What is the best age to start piano lessons?](https://backflippedstudios.com/piano-pals/guides/best-age-to-start-piano/): Readiness signs you can check at home and what a first start at the piano looks like at different ages.
+- [What to do when your child won't practice piano](https://backflippedstudios.com/piano-pals/guides/child-wont-practice-piano/): What to try when a child resists piano practice, from shorter sessions and small games to a streak chart.
+- [Do piano apps work for learning piano?](https://backflippedstudios.com/piano-pals/guides/do-piano-apps-work/): What piano apps teach well, what they cannot see or correct and what to check before you choose one.
+- [How to label piano keys with letters](https://backflippedstudios.com/piano-pals/guides/how-to-label-piano-keys/): Find C from the black keys, label the white keys around Middle C and take the labels off in stages.
 
 ## Piano chords
 
