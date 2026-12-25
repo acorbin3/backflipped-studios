@@ -62,6 +62,12 @@ Made for: People who read US stock charts on a phone or tablet and want indicato
 - [How to tell if a stock is overbought or oversold](https://backflippedstudios.com/stock-ta/guides/stock-overbought-or-oversold/): What overbought and oversold mean, with the standard RSI and Stochastic readings and why a stock can stay overbought for weeks.
 - [How to find support and resistance levels](https://backflippedstudios.com/stock-ta/guides/find-support-and-resistance-levels/): How to mark support and resistance zones on a stock chart from past turning points and calculated levels.
 - [How to practice trading without money](https://backflippedstudios.com/stock-ta/guides/practice-trading-without-money/): Three free ways to practice trading and the limits of each, including why practice results do not carry over to real money.
+- [What is VWAP in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-vwap/): What the VWAP line is and how price and volume build it, with the daily reset and the limits.
+- [Premarket vs after hours: when US stocks trade](https://backflippedstudios.com/stock-ta/guides/premarket-vs-after-hours/): When the premarket, regular and after-hours sessions run and why some charts leave two of them out.
+- [What is divergence in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-divergence-in-stocks/): What bullish and bearish divergence look like on RSI and MACD, with a way to check one by hand and the reasons it fails.
+- [What is the Stochastic Oscillator?](https://backflippedstudios.com/stock-ta/guides/what-is-the-stochastic-oscillator/): How the two stochastic lines are calculated and what fast and slow versions change, with the meaning of 80 and 20.
+- [What is a false breakout in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-a-false-breakout/): What a breakout is and why many reverse, with the common mistakes in reading one and a fix for each.
+- [How many indicators should you use on a chart?](https://backflippedstudios.com/stock-ta/guides/how-many-indicators-to-use/): Why more indicators do not mean more information, with the common beginner mistakes and a plain fix for each.
 
 ## Candlestick patterns
 

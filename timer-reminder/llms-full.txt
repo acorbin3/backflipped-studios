@@ -60,6 +60,11 @@ Made for: People who need to do something every few hours and want an alarm that
 - [How to remember to take your antibiotics on time](https://backflippedstudios.com/timer-reminder/guides/remember-antibiotics-on-time/): Turn the label into clock times with your pharmacist and then use repeating alarms and a tick chart until the course ends.
 - [How to set a reminder every hour on iPhone](https://backflippedstudios.com/timer-reminder/guides/set-reminder-every-hour-on-iphone/): Reminders can repeat hourly when your lists are in iCloud. Steps, limits and the alarm and timer options for other gaps.
 - [How to keep track of newborn feedings when you are exhausted](https://backflippedstudios.com/timer-reminder/guides/keep-track-of-newborn-feedings/): Write down when each feed started, keep one log both parents use and add a repeating reminder that follows your pediatrician's plan.
+- [How to remind someone to take their medication](https://backflippedstudios.com/timer-reminder/guides/remind-someone-to-take-their-medication/): A caregiver's setup: one written schedule and a chart to tick, plus a reminder on their phone and an agreed check-in.
+- [20-20-20 rule reminder: how often it goes off and how to set one](https://backflippedstudios.com/timer-reminder/guides/20-20-20-rule-reminder/): How the rule is stated, how many prompts a day it means and ways to set a 20-minute reminder.
+- [How to stop forgetting things: the common mistakes and their fixes](https://backflippedstudios.com/timer-reminder/guides/how-to-stop-forgetting-things/): The habits that cause everyday forgetting at home and at work, with one fix for each.
+- [How to remember to water your plants](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-water-plants/): Use a reminder as a prompt to check the soil and plan ahead for new plants, new seasons and trips away.
+- [Puppy potty training schedule: how to write one and stick to it](https://backflippedstudios.com/timer-reminder/guides/puppy-potty-training-reminder/): How to write a potty schedule, keep a log the whole house fills in and use a reminder between trips.
 
 ## Every N hours
 
@@ -1213,3 +1218,264 @@ The same habit of writing the time down works for other tasks during these weeks
 - How often should a baby feeding time reminder go off? Use the gap your pediatrician or midwife gave you, because this guide does not give feeding advice. Ask them again as the baby grows, since the plan can change.
 - Does a breast feeding reminder need to track which side? Track the side if you or your midwife want that detail. A paper log or a shared note can hold it in one extra word per line, and Timer Reminder does not record it.
 - Can both parents get the same reminder in Timer Reminder? No, the app has no account or sync and the reminders and history stay on one phone. Use a shared note or the paper log for the record you both need.
+
+---
+
+# How to remind someone to take their medication
+
+URL: https://backflippedstudios.com/timer-reminder/guides/remind-someone-to-take-their-medication/
+
+Agree on one written schedule with the person, set the reminder on the phone they carry and give them a simple way to show each dose was taken. A chart beside the medicine and an alarm that waits for an answer cover most days, and a short call from you covers the rest. The doses and times come from their doctor or pharmacist, so this guide is about organizing only.
+
+## Start with one caregiver medication schedule
+
+A caregiver medication schedule is one page that lists each medicine with the directions copied from its label. Write it with the person so that you both work from the same page. Give each medicine a row with its name, what the label says about when to take it and who prescribed it.
+Ask their pharmacist to read the finished page with you, because two labels can seem to disagree and a pharmacist can settle that. A printable medication list has the columns ready to fill in. Keep one copy where the medicine is stored and take a second copy to every appointment. Write the date on the page each time something changes.
+
+## Put a caregiver medication chart where the medicine is kept
+
+A caregiver medication chart is a grid with a row for each medicine and time and a box to tick for each day. The person ticks the box as they take the dose, and an empty box means the dose is still waiting. A printable weekly medication chart gives you that grid on one page.
+The chart is also how you find out what happened without asking a string of questions. You can read it on a visit or ask for a photo of it each evening. If the person is often unsure whether they took a dose, the guide on what to do when you can't remember if you took your medicine has more ways to record it. Ask the pharmacist before moving tablets to a pill organizer, because some medicines need to stay in their original packaging.
+
+## Set the reminder on their phone
+
+A reminder helps when it sounds where the person is, so set it on the phone they carry or on a clock in the room they use. A reminder on your phone tells you that a dose is due, and then you still have to call or text to pass it on.
+For a medicine taken at a set time each day, a repeating alarm in the phone's clock app rings at that time. Label the alarm with the name of the medicine so the person knows what it is for. Choose a sound they can hear from the next room and test it together. If they dislike alarms, a phone call from you at an agreed time does the same job.
+
+## What Timer Reminder can and cannot do for a caregiver
+
+Timer Reminder is a reminder that waits for an answer, and it runs on the person's phone and nowhere else. When a dose is due the alarm stays until they tap Taken, Snooze or Skip. The app saves each answer with its time when Keep a history is on, so the two of you can read the History screen together on your next visit.
+The app has no account and no sync, so a reminder rings only on the phone it is set on. It sends nothing to your phone and cannot tell you that a dose was missed. It also repeats by interval counted from the last answer and cannot ring at a set clock time, so it suits a medicine whose label gives a gap in hours. It is on Android now and the iPhone version is coming soon. It is a reminder tool and is not a medical device.
+
+## Agree how you will check in
+
+Decide together how you will learn that a dose was taken, because a reminder on their phone tells you nothing. Ask the person which of these they would prefer:
+- a short text from them after the morning dose
+- a photo of the chart each evening
+- a call from you at an agreed time
+- a look at the chart when you visit
+It is their medicine, so let them choose and keep the check-in light. If you share the care with a brother or sister, write on the chart who checks on which days so that nobody assumes the other one did.
+
+## When doses keep getting missed
+
+If doses are missed often, tell their doctor or pharmacist and bring the chart with you. The chart shows which doses are missed and on which days, and that gives the doctor something to work with. They may be able to simplify the routine.
+Do not settle a missed dose by guessing. Check the leaflet in the pack or ask the pharmacist what to do, because the answer depends on the medicine. If the person seems confused about their medicines or either of you is worried about their memory, raise that with their doctor too. For ideas the person can use on their side, see how to remember to take your medication.
+
+## Step by step
+
+1. Write the schedule together List each medicine with the directions from its label and ask the pharmacist to read the page with you.
+2. Put up a chart to tick Keep it beside the medicine with a pen so each dose is ticked as it is taken.
+3. Set the reminder on their phone Use a clock alarm for a set time of day or an interval reminder for a gap in hours.
+4. Agree on a check-in Choose a text, a photo of the chart or a call at a time you both keep to.
+
+## Common questions
+
+- Can I get someone else's medication reminders on my phone? Not from Timer Reminder, because it has no account or sync and a reminder rings only on the phone it is set on. You can set a matching alarm on your phone as a cue to call or text them.
+- How do I remind a parent who lives far away? Set the alarm on their phone and agree on a daily call or text after the dose. Ask for a photo of the chart once a week so you can see the boxes.
+- Is a caregiver medication schedule the same as a caregiver medication chart? They are two pages that work together. The schedule lists each medicine with the directions from its label, and the chart has a box to tick each time a dose is taken.
+- Does Timer Reminder tell me what dose to give? No, it does not know what anyone should take or when. It reminds at the intervals you set, so follow the instructions of the doctor or pharmacist.
+
+---
+
+# 20-20-20 rule reminder: how often it goes off and how to set one
+
+URL: https://backflippedstudios.com/timer-reminder/guides/20-20-20-rule-reminder/
+
+The American Optometric Association states the 20-20-20 rule as a 20-second break to view something 20 feet away every 20 minutes. A reminder for it is any timer that repeats every 20 minutes while you are at a screen, and eight hours of screen time comes to 24 prompts. The reminder is only the prompt, so the 20 seconds of looking away is still yours to do.
+
+## What the 20-20-20 rule says
+
+The rule says that every 20 minutes you take a 20-second break to view something 20 feet away. That wording comes from the American Optometric Association, which offers the rule as a way to help ease digital eyestrain. The same page also describes it as looking into the distance for 20 seconds after every 20 minutes of computer viewing.
+This guide makes no promise about what the rule will do for your eyes. If your eyes hurt or your vision changes, see an eye doctor about it.
+
+## How often the reminder should go off
+
+Set the reminder for every 20 minutes of screen time, which is three prompts an hour. Eight hours at a screen holds 24 of them and four hours holds 12. The chart for every 20 minutes lists the clock times from any start.
+Your real count depends on two things. The first is how long you are at a screen, because the reminder has no reason to run through lunch or a walk. The second is how the tool counts. A timer on a fixed cycle prompts at the same minutes past each hour. A reminder that restarts when you answer moves the next prompt later each time you answer late, so a day holds a few fewer than 24.
+If 24 prompts is more than you will answer, run the reminder for your longest screen stretch first and extend it later.
+
+## What to do when the reminder goes off
+
+Look at something about 20 feet away for 20 seconds and then go back to work. Twenty feet is about six meters, so a window or the far end of a hallway will do in most buildings. Pick the spot before you start so that the prompt asks for no decision.
+Most reminders do not time the 20 seconds, so count them slowly or watch the second hand of a clock. Leave your phone alone during the break, because the rule asks for something 20 feet away. Put the action in the reminder's name, for example Look out the window. The guide on taking breaks from sitting has more on stand and stretch breaks.
+
+## 20-20-20 rule reminder options for a phone or a Windows computer
+
+Any timer that can repeat every 20 minutes will work, and these are the common choices:
+- A countdown timer on your phone set to 20 minutes, which you restart after each break.
+- A timer in the Clock app on a Windows computer. Microsoft's help page describes preset and custom timers and does not describe one that repeats, so expect to restart it.
+- A repeating timer in a browser tab, which beeps every round for as long as the page stays open.
+- An interval reminder app on your phone, which repeats without a restart and can stay due until you answer.
+A timer you have to restart stops the first time you forget to restart it. A browser tab stops when you close it. Think about which of those failures you are more likely to hit before you choose.
+
+## Setting it up in Timer Reminder
+
+Timer Reminder is an app for reminders at any interval, and for this rule you type 20 and choose minutes. Add a reminder of type Other and name it after the action. When it alerts you tap Done after your break, and the next 20 minutes are counted from that tap.
+The app does not time the 20 seconds of looking away. The shortest interval is one minute and intervals are whole minutes, so the 20-second count is yours. To keep it to working hours, pause the reminder when you finish and resume it the next morning. Quiet hours can hold alerts overnight, but they use the same window every day and cannot be set for weekends only. It is on Android now with the iPhone version coming soon, and it is not offered for Windows.
+
+## Common questions
+
+- Is there a 20 20 20 rule reminder app? Any app that repeats a reminder every 20 minutes can do the job. Timer Reminder does it on Android with iPhone coming soon, and it does not time the 20 seconds.
+- Is there a 20 20 20 rule reminder for Windows? Timer Reminder is a phone app and is not offered for Windows. On a Windows computer you can use a timer in the Clock app or a repeating timer in a browser tab.
+- Does the 20-20-20 rule work? This guide makes no claim about results. The American Optometric Association suggests the rule to help ease digital eyestrain, and an eye doctor can advise you about your eyes.
+- What if nothing in my room is 20 feet away? Look out of a window or down a hallway if you can. The American Optometric Association also describes the break as looking into the distance for 20 seconds.
+
+---
+
+# How to stop forgetting things: the common mistakes and their fixes
+
+URL: https://backflippedstudios.com/timer-reminder/guides/how-to-stop-forgetting-things/
+
+Most everyday forgetting comes from keeping tasks in your head, so the fix is to move each one out of it the moment it comes up. Use one list for tasks, one home for the things you carry and a prompt for anything with a time. If forgetfulness is new or it worries you, see a doctor because this guide covers everyday habits only.
+
+## Mistake 1: planning to remember it later
+
+The fix is to write a task down within seconds of thinking of it. A thought that comes up in the shower or halfway through a conversation feels too obvious to forget, and an hour later it is gone. Pick one tool that is always within reach, such as a pocket notebook or the notes app on your phone.
+Write enough words that the note still makes sense tomorrow. Call the dentist about Thursday is a task you can act on. Dentist is a puzzle you will have to solve again later.
+
+## Mistake 2: writing things down in several places
+
+Keep one list, because a task written on the back of an envelope is as lost as one you never wrote. When notes are spread over sticky notes and several apps, no single place holds the whole picture. Choose one place and move everything there.
+Then give the list fixed reading times. First thing in the morning and the end of the working day are common choices. Tie each reading to something you already do, such as the first coffee or shutting the laptop.
+
+## Mistake 3: putting things down wherever you are
+
+Give the things you carry one home each, and put them there every time you come in. A bowl by the door for keys and a hook for the bag are enough. The habit feels fussy at first and then your hands take over.
+For things you need to take out with you, use the door. Put the library books or the parcel on top of your shoes the night before, or hang the bag on the door handle. You can't leave without touching them.
+
+## Mistake 4: using reminders that vanish when you swipe
+
+Use a prompt that fits the task and stays until you deal with it. A normal notification fires once and is gone after a swipe, so the task is back in your head.
+Match the tool to the timing:
+- a clock alarm for something at a set time of day
+- a calendar event for something on a date
+- an interval reminder for something you repeat every few hours or days
+- an object left in your way for something you do when you get home
+Timer Reminder covers the third kind. It is a reminder that stays due until you answer it, and it repeats at the gap you set. It cannot ring at a set clock time. The guide on why phone reminders get missed has more on this mistake.
+
+## How to stop forgetting things at work
+
+At work a common mistake is leaving a meeting or a conversation without writing down what you agreed to do. Before you leave the room, write each action with a name and a date beside it. Do the same after a phone call or a chat in the corridor.
+Interruptions are the other common cause at work. When someone pulls you away from a task, write one line about where you were before you turn around. At the end of the day, write the first thing you will do tomorrow at the top of the list. That line is where you start the next morning.
+
+## When the system still fails
+
+When something is still forgotten, find which step broke and change that one step. There are three places to look: the task never reached the list, the list was not read or the prompt was ignored.
+Fix the step and leave the rest alone. A new app every month is another form of the same mistake, because every switch leaves tasks behind in the old one. A simple log of when you last did something also helps with the tasks you do on autopilot and can't recall doing.
+See a doctor if forgetfulness is new, is getting worse or worries you or the people close to you. This guide does not diagnose anything.
+
+## Common questions
+
+- How can I stop forgetting things easily? The easiest change is to carry one list and write each task on it the moment it comes up. Read the list at the same times each day so that nothing depends on memory.
+- How do I stop forgetting things when I leave the house? Keep keys, wallet and phone in one spot by the door and put anything extra on top of your shoes. Check the spot with a glance before you open the door.
+- Is forgetting things a sign of something serious? This guide can't answer that because it covers everyday habits only. See a doctor if forgetfulness is new, is getting worse or worries you.
+- Can a reminder app fix forgetfulness? A reminder can prompt you for a task that has a time or a gap, and that is all it does. Timer Reminder repeats by interval, and it is a reminder tool and not a medical device.
+
+---
+
+# How to remember to water your plants
+
+URL: https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-water-plants/
+
+Set a repeating reminder to check your plants and water only the ones whose soil is dry when you look. A fixed watering day fails because pots dry out at different speeds, so treat the reminder as a prompt to check. Keep a filled watering can near the plants so the check takes a minute or two.
+
+## Why a fixed watering day goes wrong
+
+A fixed watering day goes wrong because each pot dries at a different speed. University of Maryland Extension says plants should not be watered on a schedule and should be watered when they need it. It lists potting media, humidity and temperature among the things that change how much water a plant needs.
+That is why this guide gives no number of days. A reminder cannot know whether the soil is dry. Use it to get to the plant on a regular beat, and let the soil tell you whether to water.
+
+## How to check whether a plant needs water
+
+Push a finger into the soil and water only if it feels dry. University of Maryland Extension suggests testing to a depth of about two inches. The same page suggests lifting the plant in its pot to feel how heavy it is.
+Tip out any water left standing in the saucer after you water, which the same page also advises. Plants differ a lot in how dry they like to get between waterings. Read the tag that came with each plant or ask the nursery where you bought it.
+
+## Set a reminder to check the soil
+
+Name the reminder Check the plants and treat your first gap as a guess. If the soil is still damp every time you check, make the gap longer. If you find a pot bone dry, make it shorter or check that one plant more often.
+Then choose between a set day and an interval. A set day such as Sunday morning is easy to keep and a calendar event does it. An interval counted from your last check suits weeks that vary. Timer Reminder is an interval reminder app that takes a number of days, and the count restarts when you tap Done. It cannot ring on a set day or at a set clock time. The guide on interval reminders and clock alarms compares the two.
+
+## When a new plant arrives or the season changes
+
+Check more often for a while whenever something changes, because the old gap may no longer fit. A new plant has no place in your round yet. Add it the day it comes home and feel its soil at every check until you know its pace.
+A change of season changes the room. Heating and air conditioning change the temperature and humidity around a pot, and those are two of the factors the extension page names. When the season turns, shorten the gap for two or three rounds and see what the soil says. Then settle on the new gap.
+
+## When you go away
+
+Before a trip, hand the checking to someone and leave them written notes. A date-based instruction such as water on Wednesday repeats the fixed-day mistake, so ask them to feel the soil first. Your note can be short:
+- which plants to check and where they are
+- how to test the soil with a finger
+- which plants like to dry out more than the others
+- where the watering can is and where to tip the saucers
+Move the pots to one or two groups before you leave so none is missed. Pause your reminder while you are away and resume it when you get back.
+
+## Make the round easy and keep a record
+
+The check gets done when it is quick, so keep a filled watering can beside the plants and walk the same route each time. Plants in an office or a spare room are easy to miss, so put them on the route or give them a separate reminder.
+Write down the date each time you water a pot. A strip of tape on the pot works, and so does a note on your phone. After a month the dates show how fast each plant dries and you can set the reminder gap from them. See how to keep a log of when you last did something for simple ways to do it.
+
+## Common questions
+
+- How often should I water my plants? No single number fits, because it depends on the plant and the pot and the room. Check the soil and water when it is dry.
+- Is a watering reminder better than checking the soil? They do different jobs and you need both. The reminder gets you to the plant, and the soil tells you whether to water.
+- Can Timer Reminder remind me every Sunday? No, it repeats by interval and cannot ring on a set day or at a set clock time. A 7-day interval alerts seven days after you last tapped Done, so it drifts when you answer late.
+- Does Timer Reminder have a plant list or care tips? No, it is a general interval reminder with no plant features. You name each reminder and choose the gap, and the app saves the time of each Done when Keep a history is on.
+
+---
+
+# Puppy potty training schedule: how to write one and stick to it
+
+URL: https://backflippedstudios.com/timer-reminder/guides/puppy-potty-training-reminder/
+
+A puppy potty training schedule is a written list of the moments in the day when someone takes the puppy out, kept the same every day by everyone in the house. Write it down, log every trip and set a reminder for the stretches when nothing else prompts you. How often your puppy needs to go out depends on the puppy, so get that gap from your vet or trainer.
+
+## What goes on a puppy potty schedule
+
+A potty schedule lists the fixed events of the puppy's day and puts a trip outside next to each one. The American Kennel Club says very young puppies should typically be taken out at these moments:
+- first thing in the morning and last thing at night
+- after a nap or time in a crate
+- after a meal or a drink of water
+- after indoor play or chewing a toy
+Write your household's version with real clock times for waking, meals and bedtime. Keep meals at the same times each day, because the trips that follow them then land at the same times too.
+
+## How often to take the puppy out between those moments
+
+How often depends on your puppy, so ask your vet or trainer for a gap and write it at the top of the schedule. This guide gives no number by age. Rules of thumb differ from one source to the next. Your vet knows your puppy's age, size and health.
+Ask two questions at the first visit: how long the puppy can go between trips in the day and what to do overnight. Expect the answer to change as the puppy grows, and update the schedule when it does.
+
+## Keep a potty log
+
+A potty log is a sheet by the door where you write the time of every trip and what happened. Four columns are enough:
+- the time
+- pee, poop or nothing
+- any accident indoors and where it was
+- the initials of whoever took the puppy out
+After a few days the log shows patterns you can plan around, such as how soon after breakfast the puppy needs to go. It also gives your vet or trainer facts to work from. The American Kennel Club notes that persistent house soiling can in some cases signal a medical problem, so take the log along if accidents carry on. The guide on keeping a log of when you last did something has more formats.
+
+## Share the schedule with everyone in the house
+
+Tape the schedule and the log to the door the puppy uses so that everyone reads the same page. Give each slot an owner by name. A trip that belongs to everybody gets skipped, because each person assumes someone else went.
+When the owner of a slot will be out, they hand it to someone by name. The American Kennel Club suggests asking a trusted friend, neighbor or dog walker to help when your schedule gets in the way. Show that person the log and ask them to fill it in the same way. The same method keeps a pet's medicine on track.
+
+## Use a reminder for the gaps between trips
+
+A reminder covers the quiet stretches when no meal or nap prompts a trip. Set it to the gap your vet or trainer gave you, and pick a tool that counts from the last trip.
+Timer Reminder is an interval reminder app that works this way. Tap Done when you come back in and the next gap starts from that tap. After an unplanned trip, tap Done on the reminder's card and the timer restarts from now. The app saves the time of each Done when Keep a history is on. It does not record what happened on the trip or who went. It also does not sync between phones, so the paper log stays the record the house shares.
+
+## Puppy potty training tips for when the schedule slips
+
+When an accident happens, write it in the log with the time and what came before it. The American Kennel Club calls accidents a normal part of learning and says to clean the area well. It also says to reward the puppy with praise and a treat as soon as it finishes in the right spot.
+Then look at the log for the cause you can fix. A slot nobody owned needs an owner. A gap that ran long needs a reminder or a shorter gap from your trainer. If the log shows no pattern at all, show it to your vet or trainer and follow their advice over anything written here.
+
+## Step by step
+
+1. List the fixed moments Write down when the puppy wakes, eats and goes to bed and put a trip next to each time.
+2. Get the gap from your vet or trainer Ask how long your puppy can go between trips and write the answer at the top.
+3. Tape a log to the door Whoever takes the puppy out writes the time and what happened before doing anything else.
+4. Set a reminder for the gaps Use the gap you were given and restart the timer after every trip.
+
+## Common questions
+
+- What puppy potty training tips help with keeping a schedule? Feed the puppy at the same times every day and write every trip in a log. Give each trip an owner by name so that no slot is left to chance.
+- Should the potty reminder run at night? Ask your vet or trainer whether your puppy needs a trip during the night. If it does, make sure no quiet hours cover that reminder so the alert is not held until morning.
+- Can two people share one potty reminder? Not in Timer Reminder, because it has no account or sync and a reminder rings only on the phone it is set on. Use the paper log by the door as the record everyone shares.
+- Does Timer Reminder have puppy training features? No, it is a general interval reminder and gives no training advice. You name the reminder and set the gap your vet or trainer gave you.

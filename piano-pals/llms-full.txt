@@ -52,6 +52,12 @@ Made for: Children who are starting piano at home on an acoustic piano or keyboa
 - [What to do when your child won't practice piano](https://backflippedstudios.com/piano-pals/guides/child-wont-practice-piano/): What to try when a child resists piano practice, from shorter sessions and small games to a streak chart.
 - [Do piano apps work for learning piano?](https://backflippedstudios.com/piano-pals/guides/do-piano-apps-work/): What piano apps teach well, what they cannot see or correct and what to check before you choose one.
 - [How to label piano keys with letters](https://backflippedstudios.com/piano-pals/guides/how-to-label-piano-keys/): Find C from the black keys, label the white keys around Middle C and take the labels off in stages.
+- [Twinkle Twinkle Little Star piano notes, in letters and numbers](https://backflippedstudios.com/piano-pals/guides/twinkle-twinkle-little-star-piano-notes/): The whole tune in letter names and key numbers, with right-hand finger numbers and a simple left hand.
+- [Happy Birthday piano notes in letters, the easy way](https://backflippedstudios.com/piano-pals/guides/happy-birthday-piano-notes/): The melody of Happy Birthday in letter names with help on the pickup notes, the leap to high G and the fingering.
+- [Piano finger numbers, with a chart and three songs to try](https://backflippedstudios.com/piano-pals/guides/piano-finger-numbers/): Which number belongs to which finger on each hand, what the numbers in a piano book mean and three tunes to play from them.
+- [Keyboard or piano for beginners: which one to start on](https://backflippedstudios.com/piano-pals/guides/keyboard-or-piano-for-beginners/): How a keyboard, a digital piano and an acoustic piano differ for a beginner and which one fits which family.
+- [How to practice piano without a piano](https://backflippedstudios.com/piano-pals/guides/practice-piano-without-a-piano/): What you can still practice with no keys nearby, the common mistakes and how to keep it from getting dull.
+- [How to prepare for a piano recital: a guide for a child's first one](https://backflippedstudios.com/piano-pals/guides/prepare-for-a-piano-recital/): How to help a child get ready for a first piano recital, from home run-throughs to clothes and nerves.
 
 ## Piano chords
 
@@ -1148,3 +1154,369 @@ You can remove them in stages. Leave only the C labels for a while and then only
 - How many labels do I need for 61 or 88 keys? A 61-key keyboard has 36 white keys and an 88-key piano has 52. A beginner needs far fewer, because 8 labels cover one octave from Middle C and 15 cover two.
 - Will stickers damage piano keys? Stickers for piano keys are sold as removable, but results vary by product. Test one on an end key for a day first. Use a strip behind the keys for an acoustic piano or any instrument you are unsure about.
 - Is it okay to label piano keys for a beginner? Yes, labels are a common aid for someone who is new to the keyboard. Teachers differ on labels, so ask yours if your child has lessons.
+
+---
+
+# Twinkle Twinkle Little Star piano notes, in letters and numbers
+
+URL: https://backflippedstudios.com/piano-pals/guides/twinkle-twinkle-little-star-piano-notes/
+
+Twinkle Twinkle Little Star starts on Middle C and the first line is C C G G A A G. The second line walks back down with F F E E D D C. The whole tune uses six white keys from C up to A and has no black keys.
+
+## The notes in letters, line by line
+
+The tune has six short lines of seven notes each, and there are only three different lines to learn. Line four is a repeat of line three. Lines five and six are lines one and two played again.
+- C C G G A A G
+- F F E E D D C
+- G G F F E E D
+- G G F F E E D
+- C C G G A A G
+- F F E E D D C
+Every letter is a white key and every C in the tune is Middle C. The where is C page shows how to find a C from the group of two black keys.
+
+## The notes in numbers
+
+Number the white keys from 1 on Middle C up to 6 on A and the same tune reads like this.
+- Line one: 1 1 5 5 6 6 5
+- Line two: 4 4 3 3 2 2 1
+- Line three: 5 5 4 4 3 3 2
+These are key numbers, so 1 means C and 5 means G. Some charts use numbers for fingers instead, and those come out a little different because a hand has no finger 6. Check which kind of chart you have before your child starts.
+
+## Right-hand finger numbers, starting with the thumb on C
+
+Put the right thumb on Middle C and rest one finger on each of the next four white keys. Finger 1 is the thumb and finger 5 is the little finger, so the hand covers the five keys from C up to G.
+- C C G G A A G is played 1 1 5 5 5 5 5
+- F F E E D D C is played 4 4 3 3 2 2 1
+- G G F F E E D is played 5 5 4 4 3 3 2
+The only note outside the hand is A. In line one the little finger plays G and then moves one key to the right for the two As and comes back for the last G. Some books finger that line 1 1 4 4 5 5 4 instead, which opens the hand so finger 5 is already waiting on A. Finger 4 then moves down to F for line two. Pick one way and keep to it. The piano finger numbers guide explains the numbering for both hands.
+
+## How long to hold each note
+
+In each line the first six notes are the same length and the seventh note lasts twice as long. Count a steady 1 2 3 4 and play one note on each count, then hold the last note of the line for two counts. Singing the words while playing gives the same result without any counting, because the long note is the last word of each line. Keep the count slow enough that the jump from C to G arrives on time.
+
+## What goes wrong and how to fix it
+
+Most slips in this tune happen in the same few places.
+- The jump from C to G lands on F or A. Have your child press C and G together a few times first so the hand learns the distance.
+- The hand drifts after the reach to A. Check that the thumb is back on C by the end of line two.
+- The notes come out uneven. Clap the line first and then play it at half the speed.
+- Line three gets mixed up with line two. Line three starts on G and stops on D, which is one key short of home.
+
+## Add a left hand when the tune is steady
+
+The C, F and G chords fit under the whole tune. The simplest start is one low C in the left hand at the beginning of every line. When that is easy, change chords as you go. Each chord below lasts for two notes of the tune, and the long note at the end of a line gets a chord too.
+- Line one: C C F C
+- Line two: F C G C
+- Line three: C F C G
+The piano chords pages show each chord on the keys.
+
+## Playing Twinkle in a piano app
+
+An app is most useful at the stage where your child knows the tune by ear and is still hunting for the keys. A wait mode piano app stops at every note until the right key is played, so the jump from C to G can take as long as it needs. Twinkle Twinkle Little Star is one of the built-in songs in Piano Pals, which is coming soon to iPhone and Android. The app checks which note was played and cannot see which finger played it, so someone still has to watch the hand. Once Twinkle is steady, easy first piano songs has five more tunes with letter notes.
+
+## Step by step
+
+1. Set the hand Put the right thumb on Middle C and one finger on each of the next four white keys.
+2. Learn line one Play C C G G A A G slowly and hold the last G for two counts.
+3. Learn line two Play F F E E D D C and check that the thumb finishes on Middle C.
+4. Learn line three Play G G F F E E D and then play the same line again.
+5. Play the whole tune Play lines one and two, then line three twice and then lines one and two again.
+
+## Common questions
+
+- Can you play Twinkle Twinkle Little Star with one hand? Yes, the whole melody fits in the right hand with the thumb on Middle C. The left hand is an extra that can be added later.
+- Does Twinkle Twinkle Little Star use any black keys? No, every note is a white key when the tune starts on C. Starting on some other notes brings black keys in, so begin on C.
+- What are the left-hand finger numbers for Twinkle Twinkle Little Star? Put the left little finger on the C below Middle C so the thumb rests on G. Line one is then 5 5 1 1 1 1 1 and the thumb reaches up one key for the two As.
+- Is the alphabet song the same tune? Yes, the alphabet song is sung to the same melody with small changes to the rhythm. A child who can play one can try the other on the same six keys.
+
+---
+
+# Happy Birthday piano notes in letters, the easy way
+
+URL: https://backflippedstudios.com/piano-pals/guides/happy-birthday-piano-notes/
+
+Happy Birthday in the key of C starts on G and the first line is G G A G C B. The tune uses white keys only and has 25 notes in four short lines. It ends on C, which is why this version is said to be in C even though the first note is G.
+
+## Happy Birthday notes in letters
+
+Each line below is one line of the song, and the letters are played from left to right.
+- G G A G C B
+- G G A G D C
+- G G G E C B A
+- F F E C D C
+Lines one, two and three all begin on the same G. In line three the third G is the next G to the right, which is the eighth white key if you count the starting G as one. Every other note sits between those two Gs, so the whole tune fits inside one octave.
+
+## Which G to start on
+
+Start on the G just above Middle C, which is the white key between the first and second keys in the nearest group of three black keys. Every other note in the tune is then to the right of that G and the high G is the top note. You can also start on the G below Middle C. Then the C in the tune is Middle C and the song ends on it, which suits a child whose keys are labeled around Middle C. The letters are the same in both places. The where is G page shows the key.
+
+## The pickup notes at the start of each line
+
+Every line opens with two quick notes that come before the main beat, and musicians call these pickup notes. In lines one to three they are the two Gs. In line four they are the two Fs. The song is counted in threes. The two pickup notes share count 3 and the third note of the line lands on count 1, so count 1 2 and start playing on 3.
+The first pickup note is a little longer than the second, which gives the long-short bounce that everyone sings. A beginner can play them as two even notes at first. The last note of line one and of line two is held for two counts.
+
+## The one stretch, up to high G
+
+The hard spot is in line three, where the tune leaps from the starting G to the G an octave higher. Play the two low Gs with the thumb and reach for the high G with the little finger. An octave is a wide stretch for a small hand. If your child can't reach it, let the whole hand hop up to the high G and carry on from there. After the leap the tune comes back down through E and C to B and A. Practice the leap alone a few times before adding the rest of the line.
+
+## Right-hand fingers for each line
+
+Rest the thumb on the starting G with one finger on each key up to D. Finger 1 is the thumb and finger 5 is the little finger.
+- G G A G C B is played 1 1 2 1 4 3
+- G G A G D C is played 1 1 2 1 5 4
+- G G G E C B A is played 1 1 5 3 1 3 2
+- F F E C D C is played 4 4 3 1 2 1
+In line three the little finger takes the high G, which puts the thumb on C. For the last two notes, finger 3 crosses over the thumb to B and finger 2 plays A. That is the same move as coming down a scale, and the C major scale guide shows it. Before line four, bring the thumb back to C so finger 4 sits on F. A young beginner can play the whole tune with one finger first and add the fingering later.
+
+## Getting it ready for the birthday
+
+A few short sessions in the days before the party are easier on a child than one long one that morning. Learn lines one and two first, because they differ only in their last two notes. Then spend the most time on line three. When people sing along they slow down on the name in line three, so practice waiting there. Have your child play the first G once and count 1 2 aloud before starting, so the singers know where to come in.
+Happy Birthday is among the built-in songs in Piano Pals, a wait mode piano app that is coming soon to iPhone and Android. The song pauses at each note until your child plays it. If the leap is too much for now, easy first piano songs has tunes that stay under five fingers.
+
+## Common questions
+
+- What is the easiest way to play Happy Birthday on piano? Play the melody alone with the right hand and start on G. A child can use one finger for every note at first and learn the finger numbers once the tune is steady.
+- Is Happy Birthday a hard piano song for kids? It is harder than most first songs because of the leap to high G and the pickup notes. Tunes that stay under five fingers are easier to begin with, and Happy Birthday is a good one to learn after them.
+- Does Happy Birthday use any black keys? No, the version in C uses white keys only. If you start on a note other than G, you will need at least one black key to make the tune sound right.
+- What chords go with Happy Birthday in C? The tune is usually accompanied with the C, F and G chords. The left hand can wait until the melody is comfortable.
+
+---
+
+# Piano finger numbers, with a chart and three songs to try
+
+URL: https://backflippedstudios.com/piano-pals/guides/piano-finger-numbers/
+
+Piano finger numbers run from 1 for the thumb to 5 for the little finger, and they are the same on both hands. The index finger is 2, the middle finger is 3 and the ring finger is 4. The small numbers printed above or below the notes in a piano book tell you which finger to use.
+
+## Piano finger numbers chart
+
+- 1 is the thumb
+- 2 is the index finger
+- 3 is the middle finger
+- 4 is the ring finger
+- 5 is the little finger
+The chart is the same for the left hand and the right hand. Hold both hands up with the palms facing away from you and the two thumbs point at each other. That means the numbers run 5 4 3 2 1 across the left hand and then 1 2 3 4 5 across the right hand. When a hand rests on five keys, the lowest key is under finger 5 of the left hand and under finger 1 of the right hand.
+
+## What the numbers in the music mean
+
+A finger number tells you which finger to press with, and it says nothing about which key to press. Finger 3 can play any key on the piano. The number sits above or below a note, usually at the start of a piece and at places where the hand has to move. A note with no number is played by whichever finger is already resting over that key.
+Beginners mix finger numbers up with two other kinds of numbers. Counting numbers such as 1 2 3 4 are for the beat. Some charts for young children also number the keys, where 1 means C and 2 means D. If a tune written in numbers goes above 5, it is using key numbers.
+
+## Where each finger rests in the first hand position
+
+Most first pieces start in the C position. Put the right thumb on Middle C and let each finger rest on the next white key.
+- Finger 1 on C
+- Finger 2 on D
+- Finger 3 on E
+- Finger 4 on F
+- Finger 5 on G
+The left hand mirrors the right hand in this position. Put the left little finger on the C below Middle C and one finger on each key up to G, where the thumb rests. Going up the keys the left hand plays 5 4 3 2 1 while the right hand plays 1 2 3 4 5. If you aren't sure which C is which, see how to find Middle C.
+
+## Three songs written in finger numbers
+
+With the right hand in the C position, these tunes can be played from the numbers alone.
+- Hot Cross Buns: 3 2 1 then 3 2 1 then 1 1 1 1 2 2 2 2 then 3 2 1
+- Mary Had a Little Lamb: 3 2 1 2 3 3 3 then 2 2 2 then 3 5 5 then 3 2 1 2 3 3 3 then 3 2 2 3 2 1
+- Ode to Joy, first line: 3 3 4 5 5 4 3 2 then 1 1 2 3 3 2 2
+Hot Cross Buns needs only fingers 1 to 3 and Mary Had a Little Lamb adds finger 5. Ode to Joy uses all five fingers. The letters for these tunes are in easy first piano songs.
+
+## Mistakes beginners make with finger numbers
+
+These four mix-ups are common in the first weeks and each has a quick fix.
+- Counting the left hand from the wrong side. The left thumb is 1 even though it is on the right side of that hand.
+- Playing every note with the index finger. Cover the five keys first and then move one finger at a time.
+- Changing fingers each time the tune is played. Use the same finger on the same key every time so the tune feels the same on every try.
+- Thinking finger 1 always plays C. That is true only in the C position, and the numbers move with the hand.
+
+## Games for learning finger numbers
+
+These games need no piano and take a minute or two.
+- Trace both hands on paper and write the number on each finger.
+- Call out a number and have your child wiggle that finger on both hands.
+- Tap patterns such as 1 3 5 or 5 4 3 2 1 on a table top.
+- Rest the hand on five keys and call out numbers for your child to play.
+Piano Pals has first piano lessons for kids that include a five-finger scale with the thumb on C and one finger for each key up to G. The app hears which note was played and cannot see which finger played it, so someone still has to watch the hand.
+
+## Common questions
+
+- Do you have to follow the finger numbers in a piano book? The printed fingering is a suggestion that suits most hands. A teacher may change it for a small hand, and the useful habit is to play the piece with the same fingering each time.
+- What do finger numbers look like in sheet music? They are small digits from 1 to 5 printed above or below the notes. They are much smaller than the two stacked numbers of the time signature at the start of the piece.
+- What are the finger numbers for the C major scale? Going up, the right hand plays 1 2 3 and then 1 2 3 4 5. The thumb tucks under after finger 3 to reach the fourth note.
+- Do left-handed players use different finger numbers? No, the numbering is the same for everyone. The thumb is 1 on each hand whichever hand you write with.
+
+---
+
+# Keyboard or piano for beginners: which one to start on
+
+URL: https://backflippedstudios.com/piano-pals/guides/keyboard-or-piano-for-beginners/
+
+A beginner can learn on a keyboard, a digital piano or an acoustic piano. You do not need a real piano to start, and a keyboard with full-size keys that respond to touch is enough for the first tunes. A digital piano or an acoustic piano is usually the better fit once a child has regular lessons and plans to keep going.
+
+## Keyboard, digital piano and acoustic piano: what each one is
+
+- A keyboard is light and portable. Many have 61 keys with a light spring action and a lot of built-in sounds.
+- A digital piano is built to feel and sound like a piano. Most have 88 weighted keys and fewer extra sounds, and many come with a stand and pedals.
+- An acoustic piano makes its sound with hammers and strings and needs no power. It has 88 keys and is the instrument the other two are built to copy.
+Shops do not always use these words the same way, so go by the description more than the name.
+
+## Do you need a piano to learn piano?
+
+No, you can start without one. First tunes use a handful of white keys in the middle of the instrument and any keyboard with full-size keys has those. Two things are worth checking before you rely on a keyboard for lessons. The keys should be the same width as piano keys, and they should play louder when pressed harder. Very small toy keyboards usually fail both checks.
+The number of keys is a separate question, and how many keys a beginner keyboard needs covers it.
+
+## Keyboard or digital piano for a beginner
+
+The main difference is how the keys feel. A digital piano's weighted keys push back like the keys of an acoustic piano, so the touch is close to what a child meets on a teacher's piano. A keyboard's light keys are easier for small fingers to press, and a child who has only played light keys may need time to adjust to a heavier instrument.
+A keyboard usually costs less and is easier to store or carry. A digital piano takes up more room and sits more steadily under the hands. Nearly all of both kinds have a headphone socket and neither one needs tuning.
+
+## Digital piano or acoustic piano
+
+An acoustic piano has the touch and sound that a digital piano imitates. It is also heavy and hard to move, and it needs a visit from a tuner from time to time. An ordinary acoustic piano has no volume control and no headphone socket, which can be a problem with close neighbors or a sleeping baby.
+A digital piano has a volume control and a headphone socket and never needs tuning. It needs a power socket, and the sound comes from speakers. A second-hand acoustic piano can be a good instrument, and it is wise to have a tuner or teacher look at it before you agree to take it.
+
+## Which one fits your family
+
+The right choice depends on how sure you are that your child will keep playing and on the room you have.
+- Your child is trying piano out and may not continue: a keyboard with full-size keys that respond to touch.
+- Your child has weekly lessons: ask the teacher before buying, because the teacher knows what your child will play next.
+- You have close neighbors or need quiet practice: a digital piano or a keyboard with headphones.
+- You already have a piano or have been offered one: have it checked and tuned and then use it.
+- You have very little space: a keyboard that can be put away after practice.
+Whatever you choose, set it at a height where your child's forearms are about level with the keys.
+
+## Does the choice change which piano apps you can use?
+
+It can change which apps work, because apps check what your child plays in one of two ways. Some listen through the phone's microphone and others need a cable or Bluetooth connection to the instrument.
+A microphone app works with an acoustic piano and with any keyboard or digital piano whose speakers are on. It cannot hear an instrument played through headphones. A connected app needs a keyboard or digital piano with a USB or Bluetooth output, which an ordinary acoustic piano doesn't have. Piano Pals is a piano app that listens through the microphone, so it is made for the first group. The guide on how piano apps hear your piano explains both.
+
+## Common questions
+
+- Is it OK to learn piano on a keyboard? Yes, a keyboard with full-size keys that respond to touch is fine for the first stage. Ask your child's teacher when it is time to move to weighted keys.
+- Can a child switch from a keyboard to a piano later? Yes, the notes and the layout of the keys are the same. The piano's keys are heavier, so it can take a while to get used to the feel.
+- Does a beginner need pedals? Not at the start, because first pieces are played without them. A socket for a sustain pedal is useful later.
+- Should a beginner learn keyboard or piano first? The first steps are the same on both, so start on whichever instrument you have. Finding the notes, playing with five fingers and reading simple music work the same way on each.
+
+---
+
+# How to practice piano without a piano
+
+URL: https://backflippedstudios.com/piano-pals/guides/practice-piano-without-a-piano/
+
+You can practice piano without a piano by working on the parts that don't need keys. Tap the fingering on a table and clap the rhythm, then read the note names aloud and listen to the piece. The usual mistakes are to skip practice altogether or to tap at random, and both are easy to fix.
+
+## What you can practice without a keyboard
+
+Four parts of a beginner's practice need no keys at all.
+- Fingering, by tapping the right fingers in the right order on a table
+- Rhythm, by clapping and counting aloud
+- Note reading, by naming notes on the page or on flashcards
+- Knowing the tune, by listening to it and singing along
+What you can't practice is the feel and sound of real keys, such as how hard to press and how long a note rings. Save those for the next time a piano or keyboard is in reach.
+
+## Mistake: tapping any fingers on the table
+
+Table practice is most useful when the fingers do what they would do on the keys. Rest the hand in a curved shape as if it sat on five keys, and tap each note of the tune with the finger that plays it. Say the letter name or the finger number aloud as you tap. Do one hand at a time first and then tap both hands together if the piece uses both. Keep the taps light, because pressing hard into a table tightens the hand. If your child doesn't know the numbers yet, start with piano finger numbers.
+
+## Mistake: using a phone screen like real keys
+
+A piano on a screen is good for finding notes and hearing a tune, and it is a poor stand-in for the feel of keys. On a phone the screen keys are narrower than piano keys and have no weight, so the hand can't rest in a five-finger position. Use a screen piano with one finger to check which key is which and how a phrase should sound. This site's virtual piano runs in a browser and can show the note names on the keys.
+A paper keyboard is another option. Print or draw one with keys as close to real size as you can and lay it on a table, then your child can place all five fingers on the right keys.
+
+## Mistake: leaving out rhythm and reading
+
+Rhythm and note reading are the two skills that need a piano least. Clap the rhythm of the piece while counting the beats aloud, then tap it on your knees with the hand that plays it. For reading, point to each note in the music and say its letter name. Flashcards can be used on a bus or in a waiting room. The guide on how to read treble clef notes has the line and space names.
+
+## How to practice without getting bored
+
+Practice away from the piano gets dull fast when it is one long block of the same thing. Keep each activity to a couple of minutes and change to a different one before your child loses interest.
+- Play a recording and have your child tap the fingers along with it.
+- Take turns clapping a short rhythm for the other person to copy.
+- Hide note flashcards around the room and name each one as it is found.
+- Let your child teach you the fingering of their piece on the table.
+Stop while it is still fun and write down which line you worked on, so the next session at a real piano can start there.
+
+## Practicing in a piano app when there is no piano
+
+Some piano apps include an on-screen keyboard, which lets a child keep working on note names and the order of the notes in a song. Piano Pals is one of them. Every song, lesson and flashcard set in it can be done by tapping the on-screen keys. Its piano note flashcards show a note on the treble staff and your child answers by tapping the matching key. The app is made to be used at a real piano with the phone listening, so treat the screen keys as a stopgap. Piano Pals is coming soon to iPhone and Android.
+
+## Step by step
+
+1. Listen to the piece Play a recording once and follow the music with a finger on the page.
+2. Clap and count Clap the rhythm of one line while counting the beats aloud.
+3. Name the notes Point to each note in that line and say its letter name.
+4. Tap the fingering Tap the line on a table with the same fingers you would use on the keys.
+5. Check it on a screen piano Play the line with one finger on a virtual piano to hear whether the notes were right.
+
+## Common questions
+
+- Can you learn piano without a piano or keyboard at all? You can learn note names, rhythm and finger numbers without one. Playing takes real keys, so look for regular time at an instrument somewhere such as a school or a relative's house.
+- Does practicing piano on a table help? It lets you rehearse which finger plays next and in what rhythm, which are two things a table can stand in for. It does not train how hard to press or how the notes sound.
+- How can my child practice piano on holiday? Take the music and a paper keyboard and do five minutes of tapping and note naming a day. If the place you are staying has a piano, ask whether your child may use it.
+- Can I use a computer keyboard to practice piano? A computer keyboard can play the notes of a virtual piano, which helps with learning where the notes are. The letter keys are laid out differently from piano keys, so the fingering does not carry over.
+
+---
+
+# How to prepare for a piano recital: a guide for a child's first one
+
+URL: https://backflippedstudios.com/piano-pals/guides/prepare-for-a-piano-recital/
+
+Prepare for a piano recital by learning the piece well ahead of the day and then practicing the whole performance from the walk to the bow. In the last week, play it for people at home and try the outfit and shoes at the piano. On the day, arrive early and keep things calm.
+
+## When to start preparing for a recital
+
+Start as soon as the teacher chooses the piece, and aim to have the notes secure with time to spare. The last stretch before the date is then for practicing the performance and no longer for learning notes. Ask the teacher these things early.
+- The date, the place and the time to arrive
+- Whether your child plays from memory or with the music
+- What students are expected to wear
+- Whether students bow and where they sit
+- How many guests you may bring
+
+## How to practice performing at home
+
+Playing a piece in practice and performing it are different jobs, and the second one needs rehearsal too. A performance has no second tries, so the main skill is to keep going after a slip.
+- Play the piece from start to finish once a day without stopping for mistakes.
+- Practice starting from two or three places in the middle so there is somewhere to pick up after a slip.
+- Rehearse the walk to the piano and the bow as well as the piece.
+- Hold a home concert for the family or a row of soft toys.
+- Record a run-through on a phone and watch it together.
+- Play the piece on a different piano before the day if you can.
+A wait mode piano app with a slow speed can help earlier on while your child is finding the notes of a tune. It can't rehearse the performance, where the music has to keep moving. If you don't play, the guide on helping your child practice when you don't play has questions to ask while you listen.
+
+## What to wear to a piano recital
+
+Wear something neat that your child can move in, and check with the teacher for a dress code first. Sleeves should leave the wrists and arms free. Shoes should be flat or low and secure, because a slippery or bulky shoe makes a pedal harder to use. Leave off bracelets and anything that jingles or slides down the wrist. Have your child play the piece once in the full outfit and shoes a few days before, so an itchy collar or a stiff sleeve shows up at home. Bring a light layer in case the hall is cold.
+
+## What to bring to a piano recital
+
+- The sheet music, even if the piece is memorized
+- A bottle of water
+- A light sweater or jacket for a cold room
+- Anything the teacher asked for, such as a footstool or a cushion
+- A quiet activity for younger brothers and sisters
+- A phone or camera, if the teacher allows recording
+Pack the bag the night before and put the music in first. On a cold day, gloves on the way there keep the fingers warm for playing.
+
+## On the day of the recital
+
+Keep the day ordinary and arrive early. One or two calm run-throughs at home are enough, and a last-minute cram tends to add nerves. At the venue, find your seats and let your child look at the piano if that is allowed. Have your child wash and warm their hands before the start. Remind them of the plan for a slip, which is to carry on from the next note they know. Then sit where your child can see you and listen to the other players too.
+
+## Helping with nerves and mistakes
+
+Nerves before a first recital are normal, and you can say so plainly. Tell your child that the fluttery feeling is nerves and that plenty of performers feel it. Avoid promising that it will go perfectly. Say what you can promise, which is that you will be glad to hear them play however it goes. A few slow breaths before walking up can help.
+Afterward, name one thing you enjoyed before anyone mentions a mistake. Leave corrections to the teacher at the next lesson. If your child wants to talk about what went wrong, listen first and then ask which part they were happiest with.
+
+## Step by step
+
+1. Ask the teacher for the details Find out the date and arrival time, the dress code and whether the piece is played from memory.
+2. Finish learning the notes early Aim to have the notes secure with time to spare before the date.
+3. Run the piece without stopping Play it from start to finish once a day and keep going after a slip.
+4. Hold a home concert Have your child walk up, play and bow for the family.
+5. Try the outfit at the piano Play the piece once in the full outfit and shoes a few days before.
+6. Pack the bag the night before Put the sheet music in first and add water and a light layer.
+
+## Common questions
+
+- Does my child have to memorize the piece for a recital? Some teachers ask for memory and others are happy with the music on the stand, so ask early. Bring the sheet music even when the piece is memorized.
+- What if my child makes a mistake in the recital? The best response is to keep going from the next note they know. Listeners who don't know the piece often won't notice a small slip.
+- How long does a piano recital last? It depends on the number of players, so ask the teacher. Plan to stay to the end, because leaving after your own child's turn is hard on the children who play later.
+- What do you say to a child before a piano recital? Keep it short and warm, such as telling them you are looking forward to hearing the piece. Leave out last-minute reminders about notes or fingering.

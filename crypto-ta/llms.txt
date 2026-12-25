@@ -61,6 +61,11 @@ Made for: People who follow crypto prices and want to read charts with technical
 - [Crypto technical analysis for beginners: what to learn first](https://backflippedstudios.com/crypto-ta/guides/crypto-technical-analysis-for-beginners/): What technical analysis is and the four things to learn first on a crypto chart, with a way to practice on past candles.
 - [Crypto support and resistance: how to find the levels](https://backflippedstudios.com/crypto-ta/guides/find-support-and-resistance-crypto/): What support and resistance mean on a crypto chart, four common ways to mark the levels and why any level can break.
 - [How to set a crypto price alert](https://backflippedstudios.com/crypto-ta/guides/how-to-set-a-crypto-price-alert/): What a crypto price alert needs and how to choose the level, with the steps for setting one in an app that has no account.
+- [Does crypto trade on weekends?](https://backflippedstudios.com/crypto-ta/guides/does-crypto-trade-on-weekends/): Crypto trades every day of the week. Here is when the daily candle closes and what to check on a weekend chart.
+- [How many indicators should you use on a chart?](https://backflippedstudios.com/crypto-ta/guides/how-many-indicators-to-use/): No number is right for everyone. Four common mistakes with indicators on a crypto chart and a fix for each one.
+- [How to check and monitor crypto prices](https://backflippedstudios.com/crypto-ta/guides/how-to-check-crypto-prices/): Ways to check a crypto price without an account, what the numbers mean and how to monitor a price without watching it.
+- [Stoch RSI on a crypto chart: Stochastic RSI vs RSI vs Stochastic](https://backflippedstudios.com/crypto-ta/guides/stochastic-rsi-crypto/): What Stochastic RSI measures and how it differs from RSI and the Stochastic Oscillator, with the limits of its readings.
+- [What is Bitcoin dominance?](https://backflippedstudios.com/crypto-ta/guides/what-is-bitcoin-dominance/): What the Bitcoin dominance percentage means and how it is calculated, plus why trackers disagree about the number.
 
 ## Indicator reference
 

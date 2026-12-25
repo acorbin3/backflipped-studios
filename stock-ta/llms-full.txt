@@ -62,6 +62,12 @@ Made for: People who read US stock charts on a phone or tablet and want indicato
 - [How to tell if a stock is overbought or oversold](https://backflippedstudios.com/stock-ta/guides/stock-overbought-or-oversold/): What overbought and oversold mean, with the standard RSI and Stochastic readings and why a stock can stay overbought for weeks.
 - [How to find support and resistance levels](https://backflippedstudios.com/stock-ta/guides/find-support-and-resistance-levels/): How to mark support and resistance zones on a stock chart from past turning points and calculated levels.
 - [How to practice trading without money](https://backflippedstudios.com/stock-ta/guides/practice-trading-without-money/): Three free ways to practice trading and the limits of each, including why practice results do not carry over to real money.
+- [What is VWAP in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-vwap/): What the VWAP line is and how price and volume build it, with the daily reset and the limits.
+- [Premarket vs after hours: when US stocks trade](https://backflippedstudios.com/stock-ta/guides/premarket-vs-after-hours/): When the premarket, regular and after-hours sessions run and why some charts leave two of them out.
+- [What is divergence in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-divergence-in-stocks/): What bullish and bearish divergence look like on RSI and MACD, with a way to check one by hand and the reasons it fails.
+- [What is the Stochastic Oscillator?](https://backflippedstudios.com/stock-ta/guides/what-is-the-stochastic-oscillator/): How the two stochastic lines are calculated and what fast and slow versions change, with the meaning of 80 and 20.
+- [What is a false breakout in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-a-false-breakout/): What a breakout is and why many reverse, with the common mistakes in reading one and a fix for each.
+- [How many indicators should you use on a chart?](https://backflippedstudios.com/stock-ta/guides/how-many-indicators-to-use/): Why more indicators do not mean more information, with the common beginner mistakes and a plain fix for each.
 
 ## Candlestick patterns
 
@@ -1259,3 +1265,326 @@ It can also backtest a trading strategy on stocks with six preset rules on the c
 - How long should I practice before using real money? No length of practice makes real trading safe, so there is no number to give. Practice shows whether you can follow a written process, and real trading always carries the risk of loss.
 - Is paper trading the same as real trading? The screens are much the same and the results are different. Simulated orders fill more easily than real ones, and virtual losses don't feel like real losses.
 - Do I need a broker account to practice trading? You need one only for that broker's paper trading account. A journal on real charts and a backtest need a charting tool and no broker.
+
+---
+
+# What is VWAP in stocks?
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-vwap/
+
+VWAP stands for volume weighted average price. It is the average price a stock has traded at so far today, with each price counted by how many shares traded there. Charts draw it as one line on an intraday chart, and the line starts over at each morning's open.
+
+## How is VWAP calculated?
+
+VWAP is the total dollars traded so far in the session divided by the total shares traded so far. Charts work it out candle by candle:
+- Find the candle's typical price by averaging its high, low and close.
+- Multiply that price by the candle's volume.
+- Add the result to a running total that began at the open.
+- Keep a second running total of the volume.
+- Divide the first total by the second.
+The first value of the day equals the first candle's typical price. A strict VWAP counts every single trade, and charts use candles as a close stand-in. That is why a 1-minute chart and a 15-minute chart can show slightly different values at the same moment.
+
+## Why does VWAP reset every day?
+
+VWAP resets because it measures one session and reports the average price paid that day. Both running totals return to zero at the open, so yesterday's trades play no part. Early in the day the line jumps around because it holds only a few candles. By the afternoon it barely moves, since each new candle is a small slice of the day's volume.
+The reset also makes VWAP an intraday tool. On a daily chart each candle is a whole session, so a session VWAP would have one candle to average. Some charting tools offer an anchored VWAP that starts from a date you pick and runs across many days. It uses the same arithmetic with a different starting point.
+
+## What does it mean when the price is above or below VWAP?
+
+A price above VWAP means the stock is trading higher than the average price paid so far today, and a price below means it is trading lower. Think of it as a statement about today's buyers as a group. When the price sits above the line, the average share bought today shows a gain at that moment. When it sits below, the average share shows a loss.
+The line began as a benchmark for large orders. An institution that buys shares all day can compare its average fill with VWAP to judge how well the order was handled. For someone reading a chart it is a reference line. It does not say a stock is cheap below the line or expensive above it.
+
+## How is VWAP different from a moving average?
+
+A moving average counts every candle in its window equally and VWAP counts each candle by its volume. A 20-period simple average on a 5-minute chart covers the last 100 minutes and drops the oldest candle as each new one arrives. VWAP drops nothing during the session, so its window grows from one candle at the open to the whole day at the close.
+Volume weighting moves the line toward the busiest prices. Trading is usually heaviest near the open and the close, so those candles pull VWAP harder than the quiet midday ones. A burst of heavy trading at one price can hold the line near that price for hours. The 50-day and 200-day moving averages ignore volume and are read on daily charts.
+
+## Where does VWAP mislead?
+
+VWAP lags the price and says nothing about what comes next. It averages trades that already happened, and the lag grows through the day as more candles pile into the totals. A stock can stay above the line all session on a strong day or below it all session on a weak one. A cross of the line is no promise of a turn.
+- The first minutes after the open give an erratic line because the totals are tiny.
+- Some charts start the totals in the premarket and others at the regular open, so two tools can disagree.
+- Volume counts differ between data sources, which shifts the line a little.
+- An index chart may show no volume at all, and then VWAP has nothing to weight.
+How to read volume on a stock chart explains why volume figures vary from one source to the next.
+
+## Which VWAP does a charting app draw?
+
+Charting tools draw one of three versions, so check which one yours uses before you compare numbers. The standard VWAP restarts at each open. An anchored VWAP starts at a date you choose. A rolling VWAP weights only the last few candles and never resets.
+Stock-TA draws the rolling kind, which weights the typical price by volume over the last 7 candles. You can set that window from 1 to 20 candles and use it on any of the nine time periods. It will not match the session VWAP on a broker's screen, and the app has no session or anchored VWAP. The line is in the Trend group of this stock chart app with technical indicators.
+
+## Common questions
+
+- What is VWAP used for in trading? Institutions use it as a benchmark to grade the average price of a large order. Chart readers use it as a reference line for where today's volume traded, and it gives no instruction to buy or sell.
+- Is VWAP only for intraday charts? The standard VWAP is built for intraday charts because it restarts at each open. On daily or weekly charts people use an anchored version that starts from a chosen date.
+- Why is VWAP different on two apps? The apps may use different versions, start times or volume data. A session VWAP that includes premarket trades differs from one that starts at the regular open, and a rolling VWAP differs from both.
+- Is VWAP a buy or sell signal? VWAP is an average and gives no signal. A price above or below the line shows where the stock trades against today's average, and the stock can move in any direction afterward.
+
+---
+
+# Premarket vs after hours: when US stocks trade
+
+URL: https://backflippedstudios.com/stock-ta/guides/premarket-vs-after-hours/
+
+The regular US stock session runs from 9:30 a.m. to 4:00 p.m. Eastern time on business days. Premarket trading commonly runs from 4:00 a.m. to 9:30 a.m. Eastern and after-hours trading from 4:00 p.m. to 8:00 p.m. Eastern. The hours you can use depend on your broker, and both outer sessions have fewer traders and wider price swings.
+
+## What time does each session start and end?
+
+Every session is set in Eastern time, which follows New York's clock through the year. These are the times that FINRA and the exchanges publish:
+- Premarket runs from 4:00 a.m. to 9:30 a.m.
+- The regular session runs from 9:30 a.m. to 4:00 p.m.
+- After-hours runs from 4:00 p.m. to 8:00 p.m.
+- Some venues add an overnight session between 8:00 p.m. and 4:00 a.m.
+The market is shut on weekends and exchange holidays. On a few half days each year the regular session ends at 1:00 p.m. Eastern. A broker can offer a shorter window than the exchange does, so the hours in your account may start later or end earlier. Your broker's help pages list the sessions it supports.
+
+## How is premarket different from after hours?
+
+The two sessions work the same way and differ mainly in the news they react to. After-hours trading starts at the 4:00 p.m. close, which is when many companies publish earnings. The first reaction to those results shows up there. Premarket trading picks up whatever arrived overnight. That includes early earnings releases, economic reports and moves in overseas markets.
+Premarket also leads into the opening auction at 9:30 a.m. Eastern. The exchange matches the waiting buy and sell orders at one price, and that price becomes the official open. After-hours trading has no auction at the end. Why stocks gap at the open follows the overnight move onto the chart.
+
+## What is the point of premarket and after-hours trading?
+
+Extended hours let people trade on news that arrives while the regular session is shut. Earnings are the main case because most reports come out before the open or after the close. Without these sessions an investor would wait until the next morning to act on a report released just after the close. The sessions also suit people in other time zones and people who can't trade during a workday.
+Extended hours also show the market's first reaction. A premarket price hints at where the stock may open, although the official open can land somewhere else. The regular session still sets the day's reference prices. The official closing price comes from the regular session, and extended-hours trades leave it as it was.
+
+## Why are extended-hours prices less reliable?
+
+Prices outside the regular session come from far fewer orders, so each trade can move the price more. FINRA's guide for investors lists these risks:
+- Fewer buyers and sellers, which can mean a partial fill or no fill.
+- Wider gaps between the bid and the ask.
+- Larger price swings, especially after news.
+- Prices that differ from the next regular open.
+- Broker limits on order types, such as accepting limit orders only.
+A big premarket move on light volume can fade once the full market arrives at the open. It can also hold or grow, and the thin session cannot tell you which. Why stock quotes are delayed covers a separate reason a price on your screen may be stale.
+
+## Why does my chart not show premarket or after-hours candles?
+
+Many charts draw the regular session only, so premarket and after-hours trades never appear as candles. On those charts an after-hours move shows up the next morning as a jump between the last candle of one day and the first candle of the next. A chart that includes extended hours draws the same move as a run of small candles on light volume.
+Stock-TA draws the regular session only. This candlestick chart app for stocks loads candles for the regular session and shows a "Market closed" label outside those hours. It has no setting that adds premarket or after-hours candles, and the price it shows comes from the regular session. Its indicators are calculated from regular-session candles too.
+
+## Common questions
+
+- Can anyone trade in premarket and after hours? Access to extended hours depends on your broker. Many brokers offer these sessions to ordinary customers, and each one sets the hours and order types it allows. FINRA rules require a broker to give you a risk disclosure before you trade in them.
+- Is the premarket price the opening price? No, the two prices can differ. The official open comes from the opening auction at 9:30 a.m. Eastern, and it can be higher or lower than the last premarket trade.
+- What time does the stock market open in other US time zones? The regular session opens at 9:30 a.m. Eastern. That is 8:30 a.m. Central, 7:30 a.m. Mountain and 6:30 a.m. Pacific.
+- Why do stocks move so much after hours? Earnings and other news often come out right after the close, and few orders are in the market to absorb the reaction. Prices can jump on small volume and may not hold into the next day.
+
+---
+
+# What is divergence in stocks?
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-divergence-in-stocks/
+
+Divergence is when a stock's price and a momentum indicator move in different directions. The usual case is a price that makes a higher high while RSI or MACD makes a lower high, or a price that makes a lower low while the indicator makes a higher low. It shows that the latest push was weaker than the one before, and it does not tell you the price will turn.
+
+## What are bullish and bearish divergence?
+
+Bearish divergence is a higher high in price with a lower high on the indicator, and bullish divergence is a lower low in price with a higher low on the indicator. Both compare two turning points in the price with the indicator's readings at those same points.
+- Bearish divergence appears at tops, where the price sets a new high and the indicator peaks lower than last time.
+- Bullish divergence appears at bottoms, where the price sets a new low and the indicator bottoms higher than last time.
+The names come from the turn that chart readers watch for afterward. A bearish divergence says the second rally had less momentum behind it than the first. A bullish one says the second decline was weaker, and neither name is a forecast.
+
+## What does RSI divergence look like?
+
+RSI divergence is two price peaks or two price lows whose RSI readings slope the other way. Say a stock peaks at $50 with RSI at 78 and then pulls back. A few weeks later it climbs to $53 and RSI reaches only 66. The price made a higher high and RSI made a lower high, so that is a bearish divergence.
+The arithmetic behind RSI explains why this happens. RSI compares recent gains with recent losses over 14 periods, so a slow climb to $53 scores lower than a fast climb to $50. The reading tells you the second rally was more gradual, and a gradual rally can keep going for a long time. What RSI is in stocks covers the formula.
+
+## What is divergence in MACD?
+
+MACD divergence is the same comparison made with the MACD line or its histogram in place of RSI. The price makes a higher high while the MACD line peaks lower, or the price makes a lower low while the MACD line bottoms higher. Some people read the histogram and compare the height of two humps.
+MACD measures the distance between a 12-period and a 26-period exponential average. A lower MACD peak means the two averages were closer together on the second high, which happens when the rise has slowed. MACD is built from averages, so it tends to react later than RSI and the two can disagree about the same pair of peaks. How to read MACD explains each part.
+
+## How do I check for divergence on a chart?
+
+You check for divergence by lining up two price turns with the indicator's turns at the same places. A chart with one indicator pane is enough:
+- Put RSI or MACD under a daily chart.
+- Find two clear peaks or two clear lows in the price, with a pullback between them.
+- Read the indicator value at each of the two turns.
+- Compare the direction of the price pair with the direction of the indicator pair.
+- Call it divergence only when the two directions are opposite.
+Use the indicator's turn that sits at the price turn. Picking a distant candle with a more convenient value is the usual way people talk a divergence into existence.
+
+## Why does divergence often fail?
+
+Divergence often fails because slowing momentum is normal inside a trend and a trend can slow without reversing. A stock can rise for months while RSI makes one lower high after another. Each of those is a bearish divergence, and the price keeps climbing through all of them.
+- It is clear only afterward, because a peak is not a peak until the price has fallen away from it.
+- Two readers can pick different turning points and reach opposite answers.
+- Changing the indicator's period can make a divergence appear or vanish.
+- An earnings gap can bend the indicator on one candle and create a reading that means little.
+A divergence gives no timing for a turn. Old charts make it look better than it is, because the failed ones do not catch the eye.
+
+## Can an app find divergence?
+
+Some charting tools mark divergences automatically, and the result depends on how the tool picks turning points. Stock-TA does not detect or mark divergence. It is a stock chart app with technical indicators that draws RSI, MACD and other oscillators in panes under the price. All of the panes share one time axis. A long-press puts a crosshair through every pane and shows each indicator's value on that candle, which is what the manual check above needs.
+Alerts in the app are for price levels only, so it cannot notify you about an indicator pattern.
+
+## Common questions
+
+- What is hidden divergence? Hidden divergence is the reverse comparison. The price makes a higher low while the indicator makes a lower low, or the price makes a lower high while the indicator makes a higher high. Chart readers treat it as a sign of a trend continuing, and it carries the same limits as regular divergence.
+- Which indicator is best for divergence? No indicator is best for it. People most often use RSI and MACD. The Stochastic Oscillator and On Balance Volume are used too, and each one can show a divergence that the others miss.
+- Does divergence mean the stock will reverse? No, it only shows that the latest move had less momentum than the one before. A trend can continue through several divergences in a row.
+- Which time frame is best for spotting divergence? No time frame is best for every purpose. Daily and weekly charts give fewer divergences that take longer to form, and intraday charts give many more that pass quickly.
+
+---
+
+# What is the Stochastic Oscillator?
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-the-stochastic-oscillator/
+
+The Stochastic Oscillator shows where a stock's latest close sits inside its recent high to low range, on a scale from 0 to 100. A reading near 100 means the close is at the top of the range of the last 14 periods, and a reading near 0 means it is at the bottom. The indicator has two lines called %K and %D.
+
+## How is the Stochastic Oscillator calculated?
+
+The %K line is the close minus the lowest low of the last 14 periods, divided by the highest high minus that lowest low and multiplied by 100. The %D line is a 3-period simple average of %K.
+Take a stock whose last 14 daily candles reached a high of $60 and a low of $50. If today's close is $58 then the close sits $8 above the low in a $10 range, so %K is 80. A close of $51 would give 10. The result depends only on the range and the close, so a quiet stock and a wild one can both read 80.
+George Lane developed the indicator in the late 1950s. The common default is still 14 periods for %K and 3 for %D.
+
+## What do %K and %D show?
+
+The %K line is the raw reading and %D is a smoothed copy that trails it. Because %D averages the last three %K values, it turns later and moves less. Charts draw both so you can see when the fast line crosses the slow one.
+A cross of %K above %D means the latest reading is higher than its three-period average. A cross below means it is lower. These crosses are frequent, and many of them mark small wiggles inside the range.
+
+## What is the difference between fast, slow and full stochastic?
+
+The three versions differ only in how much %K is smoothed. Check which one a chart draws before you compare readings from two tools.
+- Fast stochastic plots the raw %K and a 3-period average of it as %D.
+- Slow stochastic averages the raw %K over 3 periods first and then averages that line again for %D.
+- Full stochastic lets you set the lookback and both smoothing periods.
+The fast version is jumpy and the slow version is calmer and later. The slow %K line is the same line as the fast %D. A full stochastic with a lookback of 14 and both smoothing periods at 3 draws the same lines as the slow version.
+
+## What do readings above 80 and below 20 mean?
+
+A reading above 80 means the close is in the top fifth of its 14-period range, and a reading below 20 means it is in the bottom fifth. Chart readers call these zones overbought and oversold. The words describe position in a range and say nothing about what the stock is worth.
+In a steady uptrend a stock keeps closing near its recent highs, so the oscillator can stay above 80 for weeks. The same holds below 20 in a long decline. A high reading is what a strong trend looks like on this indicator. How to tell if a stock is overbought or oversold compares these readings with RSI and Bollinger Bands.
+
+## How is it different from RSI?
+
+Stochastic measures where the close sits in a range and RSI measures the size of recent gains against recent losses. Stochastic uses the highs and lows of each candle and RSI uses closing prices only. Stochastic reads 100 whenever the close is the highest point of the window, so it reaches its extremes more often than RSI does.
+The two can disagree on the same candle because they measure different things. There is also a Stochastic RSI, which applies the stochastic formula to RSI values in place of prices. It is a third indicator with a similar name, so check the label on your chart.
+
+## Where does the Stochastic Oscillator mislead?
+
+It misleads most in trends and in narrow ranges. In a trend the reading pins near one end and stays there. In a tight range a move of a few cents can swing %K from 20 to 80 because the high to low range in the formula is small.
+- One spike high or low stays in the 14-period window and bends every reading until it drops out.
+- An earnings gap can reset the range in a single candle.
+- Different time periods give different readings for the same stock at the same moment.
+- Crosses of %K and %D are frequent and many reverse within a few candles.
+You can see each of these on a stock chart app with technical indicators by changing the period and watching the line move.
+
+## Common questions
+
+- What is the stochastic oscillator used for in trading? Chart readers use it to see whether a close is near the top or the bottom of its recent range. It describes recent position and gives no instruction to buy or sell.
+- What are the best settings for the Stochastic Oscillator? No setting is best for every stock. The common default is 14 periods with a 3-period average for the second line, and a shorter period gives a jumpier line with more extreme readings.
+- Is the Stochastic Oscillator a leading or lagging indicator? It is often called a leading indicator because it reacts quickly to a new close. It is still built from past prices, so it describes what happened and cannot see ahead.
+- Does the Stochastic Oscillator work on any time frame? The formula works on any candle size from 1 minute to 1 month. The 14 periods then cover 14 of those candles, so a daily reading and a weekly reading can differ a lot.
+
+---
+
+# What is a false breakout in stocks?
+
+URL: https://backflippedstudios.com/stock-ta/guides/what-is-a-false-breakout/
+
+A breakout is a move in a stock's price beyond a level that held it before, such as a resistance area or the edge of a chart pattern. A false breakout is one that reverses and brings the price back inside the old range. You can tell the two apart only afterward, and most mistakes come from calling a breakout too early.
+
+## What does breakout mean in stocks?
+
+A breakout means the price has moved through a level where it stopped before and has stayed beyond it. The level can be a resistance zone above the price or a support zone below it. A move down through support is often called a breakdown. How to find support and resistance levels covers how those zones are marked.
+Chart patterns have breakout points too. An ascending triangle has a flat upper line, and a double top has a trough between its two peaks. A close beyond those lines is what chart readers call the pattern completing. The word breakout describes where the price is and says nothing about how far the move will go.
+
+## What is a false breakout?
+
+A false breakout is a move beyond a level that fails to hold, so the price returns to the old range. A false move above resistance is also called a bull trap. A false move below support is called a bear trap, and traders use the word fakeout for both.
+Take a stock that has turned down near $50 three times. One afternoon it trades up to $50.80 and people call it a breakout. By the close it is back at $49.60. The daily candle shows a long upper wick above the level and a close below it. On a 5-minute chart that same session looked like a breakout for an hour.
+
+## Why do breakouts fail?
+
+Breakouts fail when the push through the level runs out of new buyers or sellers. A level is only a price area where turns happened before, and nothing forces a trend to start on the other side. These are the reasons people give most often:
+- The move came on light volume, so little trading stood behind it.
+- Orders waiting just past the level were filled and nothing followed them.
+- News moved the price for a few minutes and then faded.
+- The wider market turned the other way on the same day.
+None of these can be confirmed while the move is happening. They are explanations that people settle on once the candle has closed.
+
+## Which mistakes do beginners make with breakouts?
+
+The most common mistake is calling a breakout before the candle has closed. Each mistake below comes with a plain fix, and no fix makes a breakout certain.
+- A wick can cross a level and retreat before the candle ends, so wait for the close of the time period you are reading.
+- A level drawn as a single price breaks on a move of a few cents, so mark a zone and look for a close beyond the whole zone.
+- A breakout on an ordinary volume bar had little extra trading behind it, so compare the bar with the stock's typical volume.
+- A 5-minute breakout can be a blip on the daily chart, so check whether the daily candle also closed past the level.
+- An earnings report can throw the price across a level for one session, so check the calendar before you read the move as a pattern.
+These checks cut down how often a wick fools you. They also make you later, and a breakout that passes every check can still reverse the next day.
+
+## Can volume or a retest confirm a breakout?
+
+Volume and a retest are the two checks chart readers lean on most, and neither one is proof. Higher volume on the breakout candle shows that more trading than usual happened at the new prices. A retest is a pullback to the broken level that holds, with old resistance now watched as support.
+Both checks fail often enough that neither settles the question. Heavy volume can also appear on the day a move ends. Many breakouts never pull back for a retest, and some retests fall straight through the level. How to read volume on a stock chart covers what a volume bar does and does not show. Old breakouts on a chart look cleaner than they were, because you already know how each one ended.
+
+## What can a chart app show about a breakout?
+
+A chart app can show the level, the close and the volume. It cannot tell you whether the breakout will hold. Stock-TA has price alerts, so you can set one above a resistance zone or below a support zone. The stock price alert app page explains how alerts are checked on your phone and why they can arrive some minutes late.
+An alert fires when a price check finds the stock beyond your level, and that can be a wick that later reverses. After it fires you can open the chart and long-press the candle to read its close and its volume. The app does not detect breakouts or chart patterns, and it has no drawing tools for marking a level.
+
+## Common questions
+
+- What is a breakout stock? A breakout stock is one whose price has just moved above a resistance level or out of a chart pattern. The label describes a recent price move and is not a rating of the company.
+- How long does a breakout have to hold to be real? No fixed time makes a breakout real. Some chart readers wait for one close beyond the level and others wait for several, and a breakout can fail after any of them.
+- Is a false breakout a reversal signal? Some chart readers treat a failed breakout as a sign that the price may head the other way. That reading fails too, because the price can return to the level and break it on the next attempt.
+- What is the difference between a breakout and a breakdown? A breakout usually means a move up through resistance and a breakdown means a move down through support. Many people use breakout for both directions.
+
+---
+
+# How many indicators should you use on a chart?
+
+URL: https://backflippedstudios.com/stock-ta/guides/how-many-indicators-to-use/
+
+No fixed number is correct, and a common rule of thumb is one indicator for each thing you want to measure. That usually means two to four on a chart. Pick them from different groups such as trend, momentum and volume. Adding more from the same group repeats the same information and does not make a reading more reliable.
+
+## Why isn't a chart with more indicators better?
+
+More indicators are not better because most of them are built from the same few inputs. Nearly every indicator starts from the four prices in a candle and its volume. RSI and the Stochastic Oscillator and Williams %R all turn recent prices into a momentum number, so they rise and fall in about the same places.
+Statisticians call this multicollinearity, and John Bollinger has described it as counting the same information more than once. Three momentum indicators that agree are one piece of evidence shown three times. They feel like confirmation because the panes line up.
+
+## How many indicators is a sensible number?
+
+A common rule of thumb is one indicator from each group you care about, which comes to between two and four. Each group measures a different thing:
+- Trend indicators such as moving averages show the direction of recent closes.
+- Momentum indicators such as RSI show how fast the price has been moving.
+- Volatility indicators such as Bollinger Bands show how wide the swings have been.
+- Volume indicators such as On Balance Volume show how much trading stood behind a move.
+The rule is a habit among practitioners and has no proof behind it. Some people read a bare candlestick chart with volume bars and nothing else. A workable test is whether you can say what each line on your chart measures.
+
+## Which mistakes do beginners make with indicators?
+
+The usual mistake is adding indicators until they agree. Each mistake below comes with a plain fix, and none of the fixes makes a chart predictive.
+- Three oscillators stacked in three panes repeat each other, so keep one and switch the others off.
+- Adding a new indicator each time the last one misled you never ends, so write down what each one is for before you add it.
+- Tuning a period until old signals look perfect fits the line to past prices, so leave the default until you have a reason to move it.
+- Reading an indicator before the price puts the summary ahead of the data, so look at the candles first.
+- Treating a signal's name as an instruction confuses a label with a forecast, so read what the line measures.
+
+## How do I tell if two indicators repeat each other?
+
+Two indicators repeat each other when their lines turn on the same candles. You can test any pair in a minute:
+- Switch on the two indicators you want to compare.
+- Scroll back through several months of candles.
+- Note whether the two lines peak and bottom on the same candles.
+- Keep one if they move together and keep both if they often disagree.
+Indicators from different groups usually pass this test. A moving average and a volume indicator are built from different inputs, so they can disagree in ways that tell you something. Disagreement between two tools is normal, and is technical analysis reliable explains why.
+
+## What does a cluttered chart cost you?
+
+A cluttered chart hides the candles, which are the only real data on the screen. Every indicator is a calculation on those candles. On a phone each extra pane also shrinks the price chart, so the thing you came to read gets smaller.
+Clutter also makes every chart seem to support what you already think. With eight lines on the screen, one of them will agree with you. A short list makes it easier to notice when the evidence is thin. To see how a single rule behaved on past prices you can run a backtest, and what is backtesting covers how that is done and what it cannot prove.
+
+## How do I keep a chart readable in an app?
+
+Keep a chart readable by switching on only the lines you can name and checking the count now and then. Stock-TA is a stock chart app with technical indicators that sorts its 57 indicators into five groups. The Indicators button under the chart shows how many are switched on. The Active filter in the tray lists them so you can turn some off.
+Only 22 of the indicators draw on the candles and the other 35 open a separate pane, so a few pane indicators fill a phone screen quickly. Having 57 to choose from is no reason to use many at once. The app does not suggest a set of indicators or tell you which ones work.
+
+## Common questions
+
+- What is the best combination of indicators? No combination is best, and none is known to work on every stock. A common starting point is one trend indicator and one momentum indicator with volume bars, because each measures a different thing.
+- Is it bad to use too many indicators? Too many indicators crowd the chart and repeat each other. Extra lines from the same group add no new information, and they make it easier to find one that agrees with you.
+- Can I read a chart with no indicators at all? Yes, many people read candles and volume alone. Indicators are calculations on those same prices, so a bare chart already holds the data they summarize.
+- Should I use the same indicators on every time frame? You can, and the readings will differ because each time frame counts different candles. A 14-period RSI on a weekly chart covers 14 weeks and the same setting on a daily chart covers 14 days.

@@ -61,6 +61,11 @@ Made for: People who follow crypto prices and want to read charts with technical
 - [Crypto technical analysis for beginners: what to learn first](https://backflippedstudios.com/crypto-ta/guides/crypto-technical-analysis-for-beginners/): What technical analysis is and the four things to learn first on a crypto chart, with a way to practice on past candles.
 - [Crypto support and resistance: how to find the levels](https://backflippedstudios.com/crypto-ta/guides/find-support-and-resistance-crypto/): What support and resistance mean on a crypto chart, four common ways to mark the levels and why any level can break.
 - [How to set a crypto price alert](https://backflippedstudios.com/crypto-ta/guides/how-to-set-a-crypto-price-alert/): What a crypto price alert needs and how to choose the level, with the steps for setting one in an app that has no account.
+- [Does crypto trade on weekends?](https://backflippedstudios.com/crypto-ta/guides/does-crypto-trade-on-weekends/): Crypto trades every day of the week. Here is when the daily candle closes and what to check on a weekend chart.
+- [How many indicators should you use on a chart?](https://backflippedstudios.com/crypto-ta/guides/how-many-indicators-to-use/): No number is right for everyone. Four common mistakes with indicators on a crypto chart and a fix for each one.
+- [How to check and monitor crypto prices](https://backflippedstudios.com/crypto-ta/guides/how-to-check-crypto-prices/): Ways to check a crypto price without an account, what the numbers mean and how to monitor a price without watching it.
+- [Stoch RSI on a crypto chart: Stochastic RSI vs RSI vs Stochastic](https://backflippedstudios.com/crypto-ta/guides/stochastic-rsi-crypto/): What Stochastic RSI measures and how it differs from RSI and the Stochastic Oscillator, with the limits of its readings.
+- [What is Bitcoin dominance?](https://backflippedstudios.com/crypto-ta/guides/what-is-bitcoin-dominance/): What the Bitcoin dominance percentage means and how it is calculated, plus why trackers disagree about the number.
 
 ## Indicator reference
 
@@ -1323,3 +1328,265 @@ Crypto-TA is a crypto price alert app with no account, so alerts are stored and 
 - Can a crypto alarm app wake me up like an alarm clock? Many price alerts arrive as an ordinary notification, so they follow your phone's sound and focus settings. A phone on silent or in a sleep mode can hold one back until morning.
 - Can a Bitcoin alert app warn me about a percentage move? Some apps offer percentage alerts and others take only a fixed price. You can work out the price for a fixed-price app, so a 5% rise from 60,000 is an alert above 63,000.
 - Are crypto price alerts free? Some apps include price alerts at no charge and others limit them to a paid plan. Alerts in Crypto-TA are part of the app and it has no in-app purchases and no ads.
+
+---
+
+# Does crypto trade on weekends?
+
+URL: https://backflippedstudios.com/crypto-ta/guides/does-crypto-trade-on-weekends/
+
+Yes, crypto trades on weekends and on public holidays too. Bitcoin and other coins change hands around the clock on every day of the year because no central exchange sets opening hours. Since the market never closes, most charts end the daily candle at midnight UTC.
+
+## Is the crypto market open on Saturday and Sunday?
+
+The crypto market is open on Saturday and Sunday the same as on any weekday. Coins trade on many separate exchanges that run day and night, and no opening or closing bell applies to them. A trade at 3 a.m. on a Sunday goes through the same way as a trade at noon on a Tuesday.
+One exchange can still go offline for a while. Exchanges schedule maintenance and they sometimes pause trading during an outage. Other exchanges keep running while that happens, so the coin still has a price somewhere.
+
+## What does not trade on weekends?
+
+Anything listed on a stock exchange follows the stock exchange's hours, so it does not trade on weekends. A spot Bitcoin fund is the usual example. The fund trades only while the stock market is open, so its price stands still on a Saturday while Bitcoin keeps moving. When the stock market opens again the fund can start well away from its last close.
+Moving regular money can be slower too. A bank transfer to an exchange often waits for the next business day, so money sent on a weekend may arrive on Monday. Futures and other contracts follow the schedule of the venue that lists them, so look up the hours for the product you're watching.
+
+## What time does the daily candle close?
+
+On most crypto charts the daily candle closes at midnight UTC and the next one opens at the same moment. UTC has no daylight saving time, so the close stays fixed while your local clock time moves by an hour with the seasons. Here is midnight UTC in four cities:
+- New York: 7 p.m. on standard time and 8 p.m. on daylight time
+- Los Angeles: 4 p.m. on standard time and 5 p.m. on daylight time
+- London: midnight in winter and 1 a.m. in summer
+- Tokyo: 9 a.m. all year
+Midnight UTC is a convention and no rule enforces it. Some charts let you pick a time zone and some data sources cut the day at another hour. A chart with a different cut-off draws different daily candles from the same trades. The weekly candle usually runs from Monday to Sunday in UTC.
+
+## Is a weekend chart different from a weekday chart?
+
+A weekend chart is built the same way as a weekday chart, with a full candle for every period. A daily chart of a coin has seven candles a week. A daily chart of a stock has five, and the weekend's news can show up as a jump between Friday's close and Monday's open.
+Indicators count candles, so the same setting covers a different stretch of the calendar. A 14-period RSI on a daily crypto chart covers two weeks. The same setting on a daily stock chart covers almost three weeks because only weekdays have candles. Remember this when you set a coin next to a stock or a Bitcoin fund.
+People often say weekends are quieter. You can check that for any coin by comparing the volume bars under the weekend candles with the weekday ones. A quiet stretch tells you how much was traded, and it does not tell you what the price will do next.
+
+## What to check before you compare two daily charts
+
+Before you compare two daily charts of the same coin, check four things:
+- The time zone or cut-off each chart uses for the day
+- The exchange or data source behind each chart
+- The pair, because BTC/USD and BTC/USDT are separate markets
+- Whether the newest candle has closed yet
+Today's candle keeps changing until the cut-off, and any indicator value built on it changes too. The guide on which time frame to use covers unfinished candles. The guide on why prices differ between exchanges covers the data source.
+
+## Daily candles in Crypto-TA
+
+Crypto-TA is a crypto candlestick chart app for iPhone and Android, and its daily candles start at midnight UTC. Weekly candles start on Monday at midnight UTC. The app has no setting that moves the cut-off to another time zone. Saturdays and Sundays get candles like any other day.
+The dates along the bottom of the chart are written in your phone's local time. West of UTC that puts the label of a daily candle on the evening the candle started, which is one calendar day before its UTC date. The name of the data source is at the top right of the chart.
+
+## Common questions
+
+- Does Bitcoin trade on Sunday? Yes, Bitcoin trades on Sunday the same as on any other day. The exchanges that list it run around the clock and stay open through the weekend.
+- Does crypto trade on holidays? Yes, crypto exchanges stay open on public holidays. Funds and other products listed on a stock exchange stop on those days because the stock exchange is closed.
+- What time does the Bitcoin daily candle close in Eastern time? On most charts the daily candle closes at midnight UTC. That is 7 p.m. Eastern on standard time and 8 p.m. Eastern on daylight time.
+- Do crypto prices move less on weekends? Nobody can say that as a rule. Compare the weekend candles and their volume bars with the weekday ones on the chart you use, and remember that past weekends do not predict future ones.
+
+---
+
+# How many indicators should you use on a chart?
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-many-indicators-to-use/
+
+No number is right for everyone, and a common habit is to keep two to four indicators on a chart. Each one should measure something the others don't. Three momentum indicators built from the same closing prices repeat one reading three times, and no set of indicators can tell you what a price will do next.
+
+## How many indicators is too many?
+
+A chart has too many indicators when two of them rise and fall in the same places or when you can no longer see the candles. Chart educators call the first problem multicollinearity, which means counting the same information more than once without noticing.
+You can test for it on the chart you use. Put the two indicators on the same stretch of candles and scroll back through a few months. If both lines turn up and turn down in the same areas, they are telling you the same thing and one of them can go.
+
+## Mistake 1: stacking indicators from the same group
+
+The first mistake is adding several indicators that do the same job. Indicators are usually sorted into groups by what they measure:
+- Trend: moving averages and Ichimoku Cloud
+- Momentum: RSI, Stochastic and Williams %R
+- Volatility: Bollinger Bands and Keltner Channel
+- Volume: volume bars and On Balance Volume
+The three momentum indicators in that list tend to be high together and low together. The fix is to keep one indicator from a group and switch the others off. One trend tool with one momentum tool and the volume bars gives you three different measurements. That mix is a way to avoid repeats and it is no promise that the readings will be right.
+
+## Mistake 2: treating agreement as proof
+
+The second mistake is reading three matching indicators as three separate pieces of evidence. Three momentum indicators at the top of their scales are one fact shown three times.
+Indicators from different groups overlap less, yet every one of them is arithmetic on the same past prices and volume. The fix is to ask what each line is built from before you count it. No amount of agreement turns a chart reading into a forecast, because past prices do not predict future ones.
+
+## Mistake 3: changing settings until the chart looks right
+
+The third mistake is tuning an indicator's periods until its turns line up with the past highs and lows on your screen. Almost any indicator can be made to fit one stretch of history this way. The fit belongs to those candles and it often falls apart on the next coin or the next month.
+The fix is to start from the standard defaults, such as 14 for RSI and 20 for Bollinger Bands. If you do change a setting, change one at a time and look at the result on other coins and other time periods. The guide on what backtesting is explains why a rule that fits the past proves little.
+
+## Mistake 4: reading the newest candle as final
+
+The fourth mistake is trusting an indicator value that is still changing. The newest candle keeps moving until its period ends, and every indicator built on it moves with it. A cross or a reading above a line can be there at 2 p.m. and gone by the close.
+The fix is to note a reading only after the candle has closed. On a daily crypto chart that usually means after midnight UTC. The guide on weekend trading and the daily close lists that time for several cities.
+
+## Keeping the count down in Crypto-TA
+
+Crypto-TA is a crypto chart app with RSI and MACD and more than 50 other indicators, so it is easy to switch on too many. The indicator tray sorts them into five groups and you can filter the list to one group at a time. That makes it simple to see when two of your choices come from the same group.
+An Active filter in the tray shows only the indicators that are switched on, which is the quick way to turn some off. The Indicators button under the chart shows how many are on. The app draws the lines and leaves the reading to you. It does not produce buy or sell signals and it gives no financial advice.
+
+## Step by step
+
+1. Switch every indicator off Start from bare candles so you can see the price again.
+2. Add one trend tool Put one moving average on the candles and say in one sentence what question it answers.
+3. Add one momentum tool Pick RSI or another oscillator and leave the similar ones switched off.
+4. Add the volume bars Volume is the one measurement on the chart that isn't calculated from price.
+5. Question anything else Add another indicator only when it answers a question that none of the others answers.
+
+## Common questions
+
+- Which indicators go together? Indicators from different groups overlap the least, such as one moving average with RSI and the volume bars. That pairing avoids repeated information and it is no guarantee that any reading will be right.
+- Can you use too many indicators? Yes, extra indicators from the same group repeat information you already have and they hide the candles. More lines on a chart do not make a reading more reliable.
+- Is one indicator enough? One indicator is enough to answer one question, such as where the price sits against its 20-period average. No single indicator and no group of them can tell you what the price will do next.
+- Should I use the same indicators on every time frame? You can, and the values will differ because indicators count candles. A 14-period RSI covers 14 hours on a 1-hour chart and two weeks on a daily chart.
+
+---
+
+# How to check and monitor crypto prices
+
+URL: https://backflippedstudios.com/crypto-ta/guides/how-to-check-crypto-prices/
+
+You can check a crypto price without an account by searching the coin's name with the word price, or by opening a price tracker or a charting app. Each source shows a slightly different number because a coin has no single official price. To follow a price without looking all day, set a price alert at the level you care about.
+
+## Where to check a crypto price without an account
+
+You can check a price for free in four kinds of places and most of them need no sign-in:
+- A search engine, where you type the coin's name and the word price
+- A price tracker, which lists many coins with a price and a market cap
+- An exchange's public price page, which shows the last trade on that exchange
+- A charting app, which draws the price history as candles
+A search result is the fastest and it gives one number with little context. A tracker adds the day's change and the size of the coin. A chart shows where the price has been over the last hours or months. Search by the coin's full name as well as its ticker, because two coins can share a ticker.
+
+## What the numbers next to the price mean
+
+A price is always quoted in something, so check the currency first. BTC/USD is priced in US dollars and BTC/USDT is priced in a stablecoin that aims to be worth one dollar. The two are separate markets and their prices differ a little.
+Three more figures usually sit next to the price:
+- 24-hour change: the price now compared with the price 24 hours ago
+- Market cap: the price multiplied by the coins in circulation
+- 24-hour volume: how much of the coin was traded in the last day
+The 24-hour change is a rolling window, so it can flip from green to red during the day without any news. The page on market cap has a worked example of that calculation.
+
+## Why two sources show different prices
+
+Two sources show different prices because every exchange is a separate market and each app chooses where its number comes from. An exchange shows the last trade made there. A tracker usually blends many exchanges into one average and refreshes on a schedule. A chart app may follow one exchange only.
+The gaps between large exchanges are usually small and they grow when the market moves fast. The price that counts for your coins is the one on the exchange where you would trade. The guide on why prices differ between exchanges goes through the causes one by one.
+
+## How to check what your coins are worth
+
+The value of a holding is the amount you hold multiplied by the current price. If you hold 2.5 coins and the price is 40 dollars, the value is 100 dollars. Use the price from the exchange where you hold the coins, because that is the market you would sell in.
+That figure is only an estimate. Selling costs a fee and a large sale can push the price down while it fills. The value also moves every time the price does, and a past price says nothing about the next one. An exchange or wallet app normally shows this total for the coins it holds.
+
+## How to monitor a price without checking all day
+
+The simplest way to monitor a price is a price alert, which sends a notification when the coin crosses a level you chose. You pick the price once and stop watching. The guide on how to set a crypto price alert covers choosing the level and what to do when an alert doesn't fire.
+Two other habits help with this as well. Keep a short watchlist of the coins you follow so one screen answers most of your questions. Then check at a fixed time each day, such as after the daily candle closes. An alert can arrive late on any app, so use a second source for anything urgent.
+
+## Checking prices in Crypto-TA
+
+Crypto-TA is a crypto market cap list app for iPhone and Android with no account to create. Its Markets tab lists the top 250 coins by market cap. Each row shows the price in US dollars with the 24-hour change and a small 7-day trend line. Star a coin and it stays at the top of the list.
+The list uses CoinGecko data and you can pull down to refresh it. Tap a coin to open its candlestick chart, where the data source is named at the top right. The bell on a row sets a price alert for that coin. Market data can be delayed, so don't rely on the app as your only source of prices. The app has no wallet and no portfolio, so it can't total up what you hold.
+
+## Common questions
+
+- How do I check the Bitcoin price right now? Type bitcoin price into a search engine or open any price tracker or charting app. The number is the latest price from that source and it can differ slightly from the price on your exchange.
+- Do I need an account to check crypto prices? No, you can look at prices on search engines and price trackers without signing in. You need an account only when you want to buy or sell on an exchange.
+- How often do crypto prices update? The market trades around the clock, so the price can change every second. How often you see a new number depends on the source, which may stream trades live or refresh on a timer.
+- Is there one official Bitcoin price? No, Bitcoin has no official price because it trades on many separate exchanges at once. Each exchange and each tracker shows a number from the data it uses.
+
+---
+
+# Stoch RSI on a crypto chart: Stochastic RSI vs RSI vs Stochastic
+
+URL: https://backflippedstudios.com/crypto-ta/guides/stochastic-rsi-crypto/
+
+Stochastic RSI shows where RSI sits inside the range of its recent values, on a scale of 0 to 1 or 0 to 100. It is an indicator of an indicator, so it moves faster than RSI and reaches its extremes far more often. RSI compares recent gains with recent losses and the Stochastic Oscillator places the close inside the recent price range.
+
+## What is Stochastic RSI?
+
+Stochastic RSI is the Stochastic formula applied to RSI values in place of prices. Tushar Chande and Stanley Kroll introduced it in their 1994 book The New Technical Trader. The calculation takes the last N readings of RSI, and N is 14 on most charts:
+StochRSI = (RSI − lowest RSI) / (highest RSI − lowest RSI)
+Say RSI is 60 now and its lowest and highest readings over the last 14 candles were 40 and 70. StochRSI is (60 − 40) / (70 − 40), which is 0.67 or 67 on a 0 to 100 scale. Many charts then smooth the result into two lines called K and D with short moving averages.
+
+## Stochastic RSI vs RSI vs Stochastic: what each one measures
+
+The three indicators answer three different questions about recent trading:
+- RSI compares the average gain with the average loss over the last 14 candles
+- The Stochastic Oscillator shows where the close sits between the highest high and the lowest low of the last 14 candles
+- Stochastic RSI shows where RSI sits between the highest and lowest RSI of the last 14 candles
+All three run on a fixed scale. RSI uses lines at 70 and 30. The other two use 80 and 20, or 0.8 and 0.2 on a 0 to 1 scale. The guide on how to read RSI and the reference page for the Stochastic Oscillator have the formulas for those two.
+
+## Why Stochastic RSI moves so much faster
+
+Stochastic RSI moves faster because it stretches whatever RSI did recently across the whole scale. If RSI has only wandered between 48 and 52, Stochastic RSI still swings from 0 to 1. A raw reading of 1 means RSI is at its highest point of the last 14 candles, which can still be a middling RSI of 52.
+Chande and Kroll built it for that sensitivity, because RSI can spend long stretches between its lines without touching one. The cost of that speed is a lot more noise. Stochastic RSI crosses 0.8 and 0.2 far more often than RSI crosses 70 and 30, and on short crypto time periods the lines can flip within a few candles.
+
+## What a reading above 80 or below 20 means
+
+A reading above 80 means RSI is near the top of its recent range, and a reading below 20 means it is near the bottom. Charts label those zones overbought and oversold by convention. The page on overbought and oversold explains what those labels do and don't say.
+Neither zone says the price is too high or about to turn. In a steady trend the lines can sit at one extreme for many candles while the price keeps going. People also watch the K line cross the D line, and those crosses come often because the indicator is so quick. Every reading describes candles that have already closed, and past prices do not predict future ones.
+
+## Which of the three should you use?
+
+None of the three is better at telling you what comes next, so choose by the question you want answered. Use RSI for a slower read on how one-sided recent trading has been. Use the Stochastic Oscillator to see where the close sits in the recent high to low range. Use Stochastic RSI when RSI has been stuck in the middle and you want to see its smaller swings.
+You rarely need all three at once. They are momentum oscillators built from the same recent prices, so they are often high together and low together. The guide on how many indicators to use explains why stacking similar ones adds little.
+
+## Stochastic RSI in Crypto-TA
+
+Crypto-TA is a crypto chart app with RSI and MACD, and the Stochastic Oscillator is in the same Momentum group. The current version of the app also lists Stochastic RSI there. It is drawn in a separate panel under the candles as a K line and a D line on a 0 to 100 scale.
+It starts with an RSI period of 14 and a stochastic period of 14. The K line is a 3-candle average of the raw value and the D line is a 3-candle average of K. You can change all four numbers. If your copy of the app is older, type stoch in the indicator tray's search box to see whether Stochastic RSI is listed. The app draws the lines and does not produce buy or sell signals.
+
+## Common questions
+
+- What are the best Stochastic RSI settings for crypto? No setting is best for every coin or time period. A common starting point is 14 for both periods with 3 and 3 for smoothing, and longer periods give smoother lines that turn later.
+- Is Stochastic RSI better than RSI? Stochastic RSI is faster than RSI and nobody can say it is better. It reaches its extremes more often, so it gives more readings and more of them fade within a few candles.
+- Is Stochastic RSI the same as the Stochastic Oscillator? No, they use the same formula on different inputs. The Stochastic Oscillator works on the highs and lows and closes of the price, while Stochastic RSI works on RSI values.
+- Why does Stochastic RSI sit at 0 or 100 so often? It reaches the bottom of its scale whenever RSI is at its lowest reading of the window and the top when RSI is at its highest. That happens often because the window is only 14 candles on most charts.
+
+---
+
+# What is Bitcoin dominance?
+
+URL: https://backflippedstudios.com/crypto-ta/guides/what-is-bitcoin-dominance/
+
+Bitcoin dominance is Bitcoin's share of the total market cap of all cryptocurrencies, written as a percentage. If Bitcoin's market cap were 600 billion dollars and the whole market were 1 trillion, dominance would be 60%. The figure compares sizes and it does not tell you where any price goes next.
+
+## How is Bitcoin dominance calculated?
+
+Bitcoin dominance is Bitcoin's market cap divided by the total crypto market cap and then multiplied by 100. Market cap is the price of one coin multiplied by the coins in circulation. The total is the sum of that figure for every coin the tracker counts.
+Here is an example with made-up numbers. Bitcoin's market cap is 600 billion dollars and all other coins add up to 400 billion, so the total is 1 trillion. Dominance is 600 divided by 1,000, which is 60%. The page on market cap explains the supply figure behind the calculation.
+
+## Why do trackers show different dominance numbers?
+
+Trackers show different numbers because each one counts a different set of coins in the total. One tracker may list more small coins than another. The usual figure also counts stablecoins, which are tokens that aim to hold a value of one dollar. Some charts publish a second version that leaves stablecoins out, and that version always shows a higher dominance.
+Price sources and supply estimates differ too. Before you compare two dominance figures, check what each total includes. A gap of a few points between two sites usually comes from the method and says nothing about the market.
+
+## What makes dominance go up or down?
+
+Dominance goes up when Bitcoin's market cap grows faster than the rest of the market or shrinks more slowly. It is a ratio, so it can rise while Bitcoin's price falls. Take the example above and let Bitcoin fall 10% while the other coins fall 20%. Bitcoin is now 540 billion and the rest is 320 billion, so dominance rises to about 62.8%.
+Dominance can also fall while Bitcoin is rising, as long as the other coins gain more. It falls when new coins launch or more stablecoins are issued too, because both add to the total without any change in Bitcoin.
+
+## What does dominance have to do with altseason?
+
+Altseason is an informal name for a stretch when many altcoins rise faster than Bitcoin, and dominance falls during such a stretch by plain arithmetic. That is why people who talk about altseason watch the dominance line. The word has no agreed definition and no dominance level marks the start of one.
+A falling line also can't tell you why it fell. The cause might be altcoins rising, Bitcoin dropping faster than the rest or a wave of new stablecoins. A dominance chart describes how the market's size was split in the past. It does not predict what Bitcoin or any altcoin will do next, and this guide is no financial advice.
+
+## How to read a Bitcoin dominance chart
+
+A Bitcoin dominance chart is a line that plots the percentage over time, and you read it next to Bitcoin's price and the total market cap. Go through these four checks:
+- Check whether the total includes stablecoins
+- Look at Bitcoin's price over the same dates
+- Look at the total market cap over the same dates
+- Work out which side of the ratio moved
+Dominance is about the whole market, so it hides what single coins did. To compare one coin with Bitcoin, look at that coin priced in BTC. The guide on BTC pairs vs USD pairs shows how to read that kind of chart.
+
+## Does Crypto-TA show Bitcoin dominance?
+
+No, Crypto-TA does not show a Bitcoin dominance figure or a dominance chart. The app is a crypto market cap list and charting tool. Its Markets tab ranks the top 250 coins by market cap and shows each coin's market cap in short form. It has no total for the whole market, so you would need a price tracker for the dominance number.
+The app can show one coin against Bitcoin. On the chart you can price a coin in BTC in place of US dollars, which shows how that coin has moved against Bitcoin. The guide on what market cap rank means explains the ranking in the Markets list.
+
+## Common questions
+
+- At what Bitcoin dominance does altseason start? No dominance level starts an altseason. The word is an informal label for a period when many altcoins outpace Bitcoin, and there is no agreed test for when one begins.
+- Is high Bitcoin dominance good or bad? It is neither good nor bad. A high figure means Bitcoin makes up a large share of the market's total size, and it says nothing about future prices.
+- Does Bitcoin dominance include stablecoins? The usual figure does count stablecoins in the total. Some charts offer a version without them and that version shows a higher dominance, so check which one you're reading.
+- Where can I see a Bitcoin dominance chart? Most large price trackers publish one on their global market or charts pages. Crypto-TA does not have a dominance chart.
