@@ -1,4 +1,6 @@
 /* Talk About The Day: midnight navy, stars, warm lamp glow */
+@font-face { font-family: "Instrument Serif Fallback"; src: local("Georgia"), local("Times New Roman"), local("Noto Serif"); size-adjust: 65%; }
+@font-face { font-family: "Figtree Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 100%; }
 :root {
   color-scheme: dark;
   --bg: #121831;
@@ -13,8 +15,8 @@
   --on-accent: #14130f;
   --link: #A8B4E6;
   --tint: #2a314e;
-  --display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-  --body: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Instrument Serif', 'Instrument Serif Fallback', Georgia, 'Times New Roman', serif;
+  --body: 'Figtree', 'Figtree Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 /* Layout: left-aligned editorial column, phone screenshot beside the pitch,
    hairline-separated sections. Colours and fonts come from the :root block above. */

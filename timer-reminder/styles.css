@@ -1,4 +1,6 @@
 /* Timer Reminder: clean blue, white cards, calm */
+@font-face { font-family: "Archivo Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 99%; }
+@font-face { font-family: "Figtree Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 100%; }
 :root {
   color-scheme: light;
   --bg: #fbfaf7;
@@ -13,8 +15,8 @@
   --on-accent: #ffffff;
   --link: #1c64cc;
   --tint: #e5ecf4;
-  --display: 'Archivo', ui-rounded, system-ui, sans-serif;
-  --body: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Archivo', 'Archivo Fallback', ui-rounded, system-ui, sans-serif;
+  --body: 'Figtree', 'Figtree Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 /* Layout: left-aligned editorial column, phone screenshot beside the pitch,
    hairline-separated sections. Colours and fonts come from the :root block above. */

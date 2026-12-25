@@ -1,4 +1,6 @@
 /* PlanMyPlate: warm cream paper, terracotta accents, serif headings */
+@font-face { font-family: "Outfit Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 96%; }
+@font-face { font-family: "Figtree Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 100%; }
 :root {
   color-scheme: light;
   --bg: #fbfaf7;
@@ -13,8 +15,8 @@
   --on-accent: #ffffff;
   --link: #9b5835;
   --tint: #f3ebe4;
-  --display: 'Outfit', ui-rounded, system-ui, sans-serif;
-  --body: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Outfit', 'Outfit Fallback', ui-rounded, system-ui, sans-serif;
+  --body: 'Figtree', 'Figtree Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 /* Layout: left-aligned editorial column, phone screenshot beside the pitch,
    hairline-separated sections. Colours and fonts come from the :root block above. */

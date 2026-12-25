@@ -1,4 +1,6 @@
 /* Color by Numbers: soft lavender, bright numbered paint pots */
+@font-face { font-family: "Baloo 2 Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 92%; }
+@font-face { font-family: "Nunito Fallback"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"); size-adjust: 101%; }
 :root {
   color-scheme: light;
   --bg: #f7f3fc;
@@ -13,8 +15,8 @@
   --on-accent: #ffffff;
   --link: #3F51DD;
   --tint: #e5e3f9;
-  --display: 'Baloo 2', ui-rounded, system-ui, sans-serif;
-  --body: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Baloo 2', 'Baloo 2 Fallback', ui-rounded, system-ui, sans-serif;
+  --body: 'Nunito', 'Nunito Fallback', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 /* Layout: left-aligned editorial column, phone screenshot beside the pitch,
    hairline-separated sections. Colours and fonts come from the :root block above. */
