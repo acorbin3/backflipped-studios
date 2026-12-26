@@ -14,8 +14,12 @@
 <meta property="og:title" content="Stock percentage gain and loss calculator">
 <meta property="og:description" content="Enter a buy price and a sell or current price to get the percentage gain or loss and the dollar amount. Formula and a worked example included.">
 <meta property="og:url" content="https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/">
-<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/icon.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://backflippedstudios.com/stock-ta/assets/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stock-TA: Stock charts with 57 technical indicators, strategy backtests and price alerts.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://backflippedstudios.com/stock-ta/assets/social.jpg">
 <meta name="theme-color" content="#0d1117">
 <link rel="icon" type="image/png" href="../../assets/icon.png">
 <link rel="apple-touch-icon" href="../../assets/icon.png">
@@ -23,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="../../styles.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/", "url": "https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/", "name": "Stock percentage gain and loss calculator", "description": "Enter a buy price and a sell or current price to get the percentage gain or loss and the dollar amount. Formula and a worked example included.", "inLanguage": "en", "dateModified": "2026-12-24", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/", "url": "https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/", "name": "Stock percentage gain and loss calculator", "description": "Enter a buy price and a sell or current price to get the percentage gain or loss and the dollar amount. Formula and a worked example included.", "inLanguage": "en", "dateModified": "2026-12-25", "isPartOf": {"@id": "https://backflippedstudios.com/stock-ta/#website"}, "publisher": {"@type": "Organization", "@id": "https://backflippedstudios.com/#org", "name": "Backflipped Studios LLC", "url": "https://backflippedstudios.com/", "email": "hello@backflippedstudios.com"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lede"]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Stock-TA", "item": "https://backflippedstudios.com/stock-ta/"}, {"@type": "ListItem", "position": 2, "name": "Stock calculators", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/"}, {"@type": "ListItem", "position": 3, "name": "Stock percentage gain and loss calculator", "item": "https://backflippedstudios.com/stock-ta/stock-calculators/percentage-gain-loss-calculator/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate percentage gain on a stock?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the price you paid from the current or sale price, divide the result by the price you paid, and multiply by 100. For $40 to $46 that is 6 divided by 40, or 15 percent."}}, {"@type": "Question", "name": "Do I divide by the buy price or the sell price?", "acceptedAnswer": {"@type": "Answer", "text": "The buy price. Percent change is always measured against the starting value."}}, {"@type": "Question", "name": "How do I calculate a percentage loss?", "acceptedAnswer": {"@type": "Answer", "text": "The same way. The result comes out negative. A stock bought at $50 and now at $42 has changed by minus 8 divided by 50, a loss of 16 percent."}}, {"@type": "Question", "name": "Does this include dividends or fees?", "acceptedAnswer": {"@type": "Answer", "text": "No. It compares two prices. To get a total return, add any dividends received per share to the new price and account for trading costs yourself."}}]}</script>
 <style>
@@ -70,7 +74,7 @@ color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
 .x-tight td,.x-tight th{padding:8px 6px}
 </style></head>
 <body>
-<header class="top wrap">
+<div class="topbar"><header class="top wrap">
   <a class="brand" href="../../"><img src="../../assets/icon-96.png" alt="" width="36" height="36"><span>Stock-TA</span></a>
   <nav class="main" aria-label="Main">
     <a href="../../#features">Features</a>
@@ -78,7 +82,7 @@ color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
     <a href="../../guides/">Guides</a><a href="../../#tools">Tools</a>
     <a class="btn primary small js-get" href="#get">Get the app</a>
   </nav>
-</header>
+</header></div>
 <main>
 <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Stock-TA</a> <span aria-hidden="true">/</span> <a href="../">Stock calculators</a></nav>
@@ -112,7 +116,7 @@ color:var(--ink);min-height:7.5rem;resize:vertical;display:block}
 </ul>
 <p>If you bought the same stock at several prices, use the <a href="../stock-average-price-calculator/">average price calculator</a> first and enter that average as the buy price. For reading the daily percent change you see next to a ticker, the guide on <a href="../../guides/how-to-read-a-stock-chart/">how to read a stock chart</a> is a good start.</p>
 </article>
-  <aside class="side late"><div class="sidebox"><p><strong>Percent change in Stock-TA</strong></p><p>The Markets tab in Stock-TA lists up to 100 of the most active US stocks with the latest price and today&#x27;s percent change. Prices may be delayed, and the app gives no advice.</p><p><a href="../../most-active-stocks-app/">An app that lists the most active US stocks</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-percentage-gain-loss-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div><p class="note">Free to download, with no ads, no account and no in-app purchases.</p></div></aside>
+  <aside class="side late"><div class="sidebox"><p><strong>Percent change in Stock-TA</strong></p><p>The Markets tab in Stock-TA lists up to 100 of the most active US stocks with the latest price and today&#x27;s percent change. Prices may be delayed, and the app gives no advice.</p><p><a href="../../most-active-stocks-app/">An app that lists the most active US stocks</a></p><div class="cta-row"><a class="btn primary store" data-store="ios" href="https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn primary store" data-store="android" href="https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&amp;referrer=utm_source%3Dlanding_page%26utm_campaign%3Dstock-calculators-percentage-gain-loss-calculator" rel="noopener"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Get it on</small>Google Play</span></a></div></div></aside>
   </div>
 </div>
 <section class="wrap" id="faq"><h2>Common questions</h2><div class="faq"><div class="qa"><h3>How do I calculate percentage gain on a stock?</h3><p>Subtract the price you paid from the current or sale price, divide the result by the price you paid, and multiply by 100. For $40 to $46 that is 6 divided by 40, or 15 percent.</p></div><div class="qa"><h3>Do I divide by the buy price or the sell price?</h3><p>The buy price. Percent change is always measured against the starting value.</p></div><div class="qa"><h3>How do I calculate a percentage loss?</h3><p>The same way. The result comes out negative. A stock bought at $50 and now at $42 has changed by minus 8 divided by 50, a loss of 16 percent.</p></div><div class="qa"><h3>Does this include dividends or fees?</h3><p>No. It compares two prices. To get a total return, add any dividends received per share to the new price and account for trading costs yourself.</p></div></div></section>
@@ -166,6 +170,6 @@ show("pg-sub",t);});
   </div>
   <p class="wrap fine">© 2026 <a href="https://backflippedstudios.com/">Backflipped Studios LLC</a>. Apple, App Store, iPhone and iPad are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC.</p>
 </footer>
-<script>(function(){var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null;if(k&&u[k])document.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]})})();</script>
+<script>(function(){var d=document,tb=d.querySelector('.topbar');function s(){if(tb)tb.classList.toggle('stuck',scrollY>8)}addEventListener('scroll',s,{passive:true});s();var u={"ios": "https://apps.apple.com/us/app/stock-ta-chart-analysis/id6840147045", "android": "https://play.google.com/store/apps/details?id=com.backflippedstudios.stockta&referrer=utm_source%3Dlanding_page%26utm_campaign%3Dheader"},a=navigator.userAgent,k=/iPhone|iPad|iPod/.test(a)?'ios':/Android/.test(a)?'android':null,n=k&&d.querySelector('.btn.ghost[data-store='+k+']');if(k&&(u[k]||n)){d.documentElement.dataset.os=k;d.querySelectorAll('.js-get').forEach(function(x){x.href=u[k]||n.href;if(!u[k])x.textContent='Get notified'})}})();</script>
 </body>
 </html>

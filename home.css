@@ -83,7 +83,7 @@ h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 7.4
 .tools .lede { color: #cfcbd6; margin-top: 14px; }
 .kits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px 28px; margin-top: 40px; }
 .kit h3 { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 800; font-size: 1.08rem;
-  letter-spacing: -0.01em; }
+  letter-spacing: -0.01em; min-height: 44px; }
 .kit h3 img { width: 32px; height: 32px; border-radius: 9px; }
 .kit ul { margin-top: 12px; border-top: 1px solid #3a3842; }
 .kit li a { display: flex; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid #3a3842;
@@ -121,7 +121,7 @@ h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 7.4
   .shelf img { width: 54px; height: 54px; border-radius: 14px; }
   .tile { grid-template-columns: minmax(0, 1fr); padding: 26px 26px 0; min-height: 0; border-radius: 26px; }
   .tile-text { padding-bottom: 24px; }
-  .tile-shot { height: 250px; }
+  .tile-shot { height: 200px; }
   .tile-shot picture, .tile-shot > img { left: 12%; right: 12%; top: 0; }
   .tile-shot.art .keys { left: -26px; right: -26px; border-radius: 0; }
   .contact { grid-template-columns: minmax(0, 1fr); gap: 14px; }

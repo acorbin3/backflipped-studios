@@ -22,7 +22,6 @@ Made for: Children who are starting piano at home on an acoustic piano or keyboa
 
 ## Not the right fit for
 
-- Downloading today, because the app isn't released yet
 - Keyboards played through headphones, because the microphone can't hear them
 - Young children on their own, because lesson instructions are written and not read aloud
 
