@@ -2,7 +2,7 @@
 
 > Photograph your kids' art and projects, saved with their age and grade.
 
-Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
+Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
 
 Made for: Parents who want a record of the drawings, models and school projects their kids make without keeping every piece.
 
@@ -22,21 +22,21 @@ Made for: Parents who want a record of the drawings, models and school projects 
 
 ## Not the right fit for
 
-- iPhone users today, because the iPhone version is coming soon
 - Printed photo books, because Mantel doesn't print anything
 - Videos, because it saves photos only
 
 ## Get the app
 
+- [App Store](https://apps.apple.com/us/app/mantel-save-kids-projects/id6840049390)
 - [Google Play](https://play.google.com/store/apps/details?id=com.corbin.capture_kids_projects)
 
 ## Features
 
-- [Mantel overview](https://backflippedstudios.com/mantel/): Photograph your kids' drawings, models and school projects. Mantel adds their age and grade. Free on Android, saved on your phone. iPhone coming soon.
-- [Photograph your kids' artwork before you throw it away](https://backflippedstudios.com/mantel/photograph-kids-artwork/): Take a photo of each drawing before it leaves the fridge. Mantel saves it with your kid's name, age and grade in a few taps. Free on Android.
-- [Organize your kids' artwork by age and grade](https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/): Add each kid's birthday once. Mantel labels every drawing and project with their age and school grade on that date. Free on Android.
-- [Save your kids' school projects when you can't keep the real thing](https://backflippedstudios.com/mantel/save-kids-school-projects/): The diorama can't live on the counter forever. Photograph it from every side and keep the story, the kid and the grade with it. Free on Android.
-- [Share your kids' artwork with grandparents](https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/): Send a project's photos and a ready-made caption to grandparents by text or email. They don't need the app or an account. Free on Android.
+- [Mantel overview](https://backflippedstudios.com/mantel/): Photograph your kids' drawings, models and school projects. Mantel adds their age and grade. Free on iPhone and Android, saved on your phone.
+- [Photograph your kids' artwork before you throw it away](https://backflippedstudios.com/mantel/photograph-kids-artwork/): Take a photo of each drawing before it leaves the fridge. Mantel saves it with your kid's name, age and grade in a few taps. Free on iPhone and Android.
+- [Organize your kids' artwork by age and grade](https://backflippedstudios.com/mantel/organize-kids-artwork-by-age/): Add each kid's birthday once. Mantel labels every drawing and project with their age and school grade on that date. Free on iPhone and Android.
+- [Save your kids' school projects when you can't keep the real thing](https://backflippedstudios.com/mantel/save-kids-school-projects/): The diorama can't live on the counter forever. Photograph it from every side and keep the story, the kid and the grade with it. Free on iPhone and Android.
+- [Share your kids' artwork with grandparents](https://backflippedstudios.com/mantel/share-kids-artwork-with-grandparents/): Send a project's photos and a ready-made caption to grandparents by text or email. They don't need the app or an account. Free on iPhone and Android.
 - [A private app for your kids' artwork, with no account needed](https://backflippedstudios.com/mantel/private-kids-artwork-app/): Mantel keeps your kids' artwork photos on your phone. No account and no ads. See exactly what is stored on the device and what is collected.
 - [Back up your kids' artwork photos so a lost phone doesn't lose them](https://backflippedstudios.com/mantel/back-up-kids-artwork-photos/): Mantel Cloud backs up your kids' projects and photos to your account for $5.99 a month or $29.99 a year, so a lost phone doesn't take them too.
 
@@ -158,7 +158,7 @@ Made for: Parents who want a record of the drawings, models and school projects 
 ## Common questions
 
 - Is Mantel free? Yes. The app is free with no limit on projects. Mantel Cloud, the optional backup, costs $5.99 a month or $29.99 a year in the US.
-- Is Mantel available for iPhone? Not yet. Mantel is on Google Play for Android now, and the iPhone version is coming soon.
+- Is Mantel available for iPhone? Yes, Mantel is on the App Store for iPhone and iPad. The Android version is on Google Play.
 - Do I need an account? No. You can use the whole free app without one. You only need an account if you turn on cloud backup.
 - Where are my photos stored? On the free plan they are stored on your phone only. With Mantel Cloud they are also saved to your account so you can restore them on a new phone.
 - What happens if I lose my phone? On the free plan the projects are gone, because they only existed on that phone. With Mantel Cloud you sign in on the new phone and they download again.
