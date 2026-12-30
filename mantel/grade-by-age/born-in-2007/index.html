@@ -115,8 +115,12 @@ function ageWindow(n,ty,tm,td){var ly=ty-n,ey=ly-1;return[nextDay([ey,tm,Math.mi
 function gradeWindow(i,sy){var ky=sy-(i-2);return[[ky-6,9,2],[ky-5,9,1]]}
 function th(s){return'<th scope="row">'+s+"</th>"}
 function td(s){return"<td>"+s+"</td>"}
+function gSlug(i){return i<2?"preschool-and-pre-k":i===2?"kindergarten":GR[i].replace(" ","-")}
+function gLink(i,ky,p){var t=gradeText(i,ky);return i>=0&&i<=14?'<a href="'+p+"grades/"+gSlug(i)+'/">'+t+"</a>":t}
+function enText(n){return n<0?"Not at school yet":n>13?"Past Year 13":n?"Year "+n:"Reception"}
+function enLink(n,u){var t=enText(n);return n>=0&&n<=13?'<a href="'+u+(n?"year-"+n:"reception")+'/">'+t+"</a>":t}
 
-function yearTbody(by,sy){var s=segs([by,1,1],[by,12,31],9,1),h="";for(var i=0;i<s.length;i++){var r=rowInfo(s[i][0],sy,9,1);h+="<tr>"+th(segLabel(s[i][0],s[i][1]))+td(r.age)+td(gradeText(r.idx,r.ky))+td("Fall "+r.ky)+td(r.ky+13)+"</tr>"}return h}
+function yearTbody(by,sy){var s=segs([by,1,1],[by,12,31],9,1),h="";for(var i=0;i<s.length;i++){var r=rowInfo(s[i][0],sy,9,1);h+="<tr>"+th(segLabel(s[i][0],s[i][1]))+td(r.age)+td(gLink(r.idx,r.ky,"../../"))+td("Fall "+r.ky)+td(r.ky+13)+"</tr>"}return h}
 function bornAgeText(by,ty,tm,dd){var a=ty-by,d=fmtDate([ty,tm,dd]);if(tm===12&&dd===31)return"On "+d+", everyone born in "+by+" is "+a+" years old.";return"On "+d+", someone born in "+by+" is "+a+" if their birthday this year has arrived, and "+(a-1)+" if it is still to come."}
 
 var T=new Date(),Q=/[?&]today=(\d{4})-(\d\d)-(\d\d)/.exec(location.search),ty=Q?+Q[1]:T.getFullYear(),tm=Q?+Q[2]:T.getMonth()+1,dd=Q?+Q[3]:T.getDate(),SY=syStart(ty,tm);

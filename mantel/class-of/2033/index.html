@@ -113,6 +113,10 @@ function ageWindow(n,ty,tm,td){var ly=ty-n,ey=ly-1;return[nextDay([ey,tm,Math.mi
 function gradeWindow(i,sy){var ky=sy-(i-2);return[[ky-6,9,2],[ky-5,9,1]]}
 function th(s){return'<th scope="row">'+s+"</th>"}
 function td(s){return"<td>"+s+"</td>"}
+function gSlug(i){return i<2?"preschool-and-pre-k":i===2?"kindergarten":GR[i].replace(" ","-")}
+function gLink(i,ky,p){var t=gradeText(i,ky);return i>=0&&i<=14?'<a href="'+p+"grades/"+gSlug(i)+'/">'+t+"</a>":t}
+function enText(n){return n<0?"Not at school yet":n>13?"Past Year 13":n?"Year "+n:"Reception"}
+function enLink(n,u){var t=enText(n);return n>=0&&n<=13?'<a href="'+u+(n?"year-"+n:"reception")+'/">'+t+"</a>":t}
 
 function classStatus(c,ty,tm,dd){var sy=syStart(ty,tm),ky=c-13,i=2+sy-ky,d=fmtDate([ty,tm,dd]);
 if(i>14)return"On "+d+", the class of "+c+" has finished high school. Graduation was in spring "+c+".";

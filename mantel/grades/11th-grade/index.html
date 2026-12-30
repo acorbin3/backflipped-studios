@@ -74,7 +74,7 @@
 <p>11th grade is junior year, the third of the four high school years. It is year 12 of the 13 school years from kindergarten to 12th grade, with one more to go after it.</p>
 <p>A common split is elementary school for kindergarten to 5th grade, middle school for 6th to 8th and high school for 9th to 12th. Districts draw the lines differently: some keep 6th grade in elementary school, some run kindergarten to 8th grade in one building, and some have a junior high for 7th and 8th or 7th to 9th. High school years also have names: 9th is <a href="../../grade-names/freshman/">freshman</a>, 10th is <a href="../../grade-names/sophomore/">sophomore</a>, 11th is <a href="../../grade-names/junior/">junior</a> and 12th is <a href="../../grade-names/senior/">senior</a>.</p>
 <h2>11th grade compared with England</h2>
-<p>Students of 11th grade age in England are in <strong><a href="../../uk-year-groups/year-12/">Year 12</a></strong>, for ages 16 to 17, which is sixth form or college. Year numbers in England run one ahead of US grade numbers because Year 1 lines up with kindergarten.</p>
+<p>Students of 11th grade age in England are in <strong><a href="../../uk-year-groups/year-12/">Year 12</a></strong>, for ages 16 to 17, which is sixth form or college. Year numbers in England run one ahead of US grade numbers because Year 1 lines up with kindergarten. The <a href="../../uk-year-groups/uk-year-to-us-grade/#11th-grade">UK year to US grade converter</a> opens on 11th grade and matches any other grade to a year group.</p>
 <p>England groups children by their age on August 31, so a year group holds birthdays from September 1 to August 31. In 2026-27, Year 12 is for children born from September 1, 2009 to August 31, 2010. That is one day off the September 1 version of the US rule: a child born on September 1 is the youngest in a US class and would be the oldest in the year group below in England. This is an age comparison only. <a href="../../uk-year-groups/scotland/">Scotland</a> and <a href="../../uk-year-groups/northern-ireland/">Northern Ireland</a> use different names and cutoff dates.</p>
 <h2>Why a child's age might not match</h2>
 <p>The ages above are the usual ones. A 11th grade class also holds students who are older or younger, for ordinary reasons:</p>
@@ -116,6 +116,10 @@ function ageWindow(n,ty,tm,td){var ly=ty-n,ey=ly-1;return[nextDay([ey,tm,Math.mi
 function gradeWindow(i,sy){var ky=sy-(i-2);return[[ky-6,9,2],[ky-5,9,1]]}
 function th(s){return'<th scope="row">'+s+"</th>"}
 function td(s){return"<td>"+s+"</td>"}
+function gSlug(i){return i<2?"preschool-and-pre-k":i===2?"kindergarten":GR[i].replace(" ","-")}
+function gLink(i,ky,p){var t=gradeText(i,ky);return i>=0&&i<=14?'<a href="'+p+"grades/"+gSlug(i)+'/">'+t+"</a>":t}
+function enText(n){return n<0?"Not at school yet":n>13?"Past Year 13":n?"Year "+n:"Reception"}
+function enLink(n,u){var t=enText(n);return n>=0&&n<=13?'<a href="'+u+(n?"year-"+n:"reception")+'/">'+t+"</a>":t}
 
 function gradeTbody(i,sy){var h="";for(var s=sy-2;s<=sy+5;s++){var w=gradeWindow(i,s);h+="<tr"+(s===sy?' class="x-now"':"")+">"+th(syLabel(s)+(s===sy?NOW:""))+td(fmtDate(w[0])+" to "+fmtDate(w[1]))+td(s-(i-2)+13)+"</tr>"}return h}
 function gradeBorn(i,sy){var w=gradeWindow(i,sy);return fmtDate(w[0])+" to "+fmtDate(w[1])}
