@@ -66,6 +66,7 @@ Made for: People who cook dinner for a household and want the week's meals and t
 - [Meal planning with a baby: dinners for the newborn weeks](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-with-a-newborn/): Stock the freezer early and give helpers a night to cover. Plan dinners that need almost no work.
 - [How to plan Thanksgiving dinner](https://backflippedstudios.com/plan-my-plate/guides/how-to-plan-thanksgiving-dinner/): Set the serving time, map where each dish cooks and work back to a timeline for the days before.
 - [Meal planning for one person](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-one/): Cook two recipes a week, freeze half in single portions and buy amounts one person can finish.
+- [Mealime alternatives now that Mealime has closed](https://backflippedstudios.com/plan-my-plate/guides/mealime-alternative-apps/): Where former Mealime users can plan dinners and get a grocery list now. Prices were checked on December 30, 2026.
 
 ## Meal planner templates
 
@@ -1673,3 +1674,60 @@ The app does not resize recipes, so the list shows the full recipe amounts. If y
 - What are good dinners to cook for one person? Soups, curries and pasta sauces portion and reheat well. Omelets and stir-fries are quick to make as a single serving on the nights between.
 - How do I meal plan for one when my schedule keeps changing? Plan two cooking nights and treat the other nights as flexible. Frozen portions wait until you need them, so a last-minute night out wastes nothing.
 - Do I need single-serving recipes to meal plan for one? No, regular recipes work when you portion and freeze what you do not eat. Single-serving recipes are handy for the nights between.
+
+---
+
+# Mealime alternatives now that Mealime has closed
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/mealime-alternative-apps/
+
+Mealime's closing notice says the app was discontinued as of October 21, 2026. Its owner sends former users to Meals Hub inside Albertsons Companies store apps, and several other apps cover the same weekly job of choosing dinners and writing the grocery list. The best fit depends on which part of Mealime you used most: recipes matched to your diet or the shopping list that came with them.
+
+## What happened to Mealime and who wrote this page
+
+Checked on December 30, 2026 against each company's published pages. Mealime's closing notice gives October 21, 2026 as the date the app was discontinued. It also says all personal data would be deleted at shutdown. Mealime was no longer listed on the US App Store or Google Play when we looked.
+This page is written by the maker of PlanMyPlate, one of the apps listed below. We have not used the other products. What we say about them comes from each company's site or store listing, and prices are US prices.
+PlanMyPlate is the wrong pick if you chose Mealime for recipes matched to a diet. It has no diet, allergy or dislike settings and no nutrition data. It also has no web app and no link to a grocery store's cart.
+
+## What Mealime did that a replacement has to cover
+
+Mealime's site is still online and describes the app in three steps: plan, shop and cook. You chose a plan type and a number of servings. You could also name allergies and foods you dislike, and the site counts over 200 personalization options in all. The recipes were written to take about 30 minutes. The week's ingredients arrived as one grocery list sorted into categories.
+A replacement has two jobs to cover. One is choosing recipes that suit how you eat, and the other is turning a week of dinners into one organized list. The apps below are grouped by the job they are built around.
+
+## Apps that choose or suggest the recipes
+
+- Meals Hub is where Mealime's notice sends you. The notice calls it 100% free and says it has every Mealime recipe plus thousands more. You open it from the More menu of an Albertsons Companies store app such as Safeway.
+- eMeals publishes weekly meal plans in styles such as 30 Minute and Kid Friendly. You pick recipes from the week's plan and the app writes the shopping list, which can be sent to grocers including Walmart and Kroger. It is a subscription, as low as $4.99 a month on a 12-month plan after a 14-day free trial.
+- Eat This Much generates meal plans around nutrition targets and diet filters. Its free plan generates daily meal plans. Planning a week and the automatic grocery list are Premium features at $5 a month with an annual subscription.
+- Samsung Food is free to download. Its App Store listing describes over 240,000 recipes with filters for 14 diets, plus weekly meal plans and shopping lists. Samsung Food+ adds weekly plans personalized by AI and was $6.99 a month or $59.99 a year on the US App Store.
+
+## Apps built around the plan and the grocery list
+
+These expect you to choose the meals, and they organize the week and the shopping.
+- Plan to Eat saves recipes from websites and social apps and puts them on a meal planning calendar. Its grocery list is built from the plan and organized by store and aisle. It costs $5.95 a month or $49 a year after a 14-day trial, and its pricing page says there is no free plan.
+- AnyList is a shared grocery list app first. Lists and list sharing are free. The meal planning calendar is part of AnyList Complete, which is $9.99 a year for one person or $14.99 a year for a household.
+- PlanMyPlate is our app for iPhone, iPad and Android. You choose a dinner for each day and the app builds the grocery list from the meal plan, grouped by store section. Planning, grocery lists and sharing are free.
+- Paper or the reminders app already on your phone costs nothing. With either one you work out the ingredients from your recipes by hand.
+
+## What PlanMyPlate does and where it is weaker
+
+PlanMyPlate covers the planning and shopping half of Mealime. The week view shows seven dinners on one screen. Each planned dinner adds its ingredients to that week's list, and you can start without an account. You pick from the built-in meals or add yours by hand or from a recipe link.
+It is weaker than Mealime was in these ways:
+- It has about 200 built-in meals, and none are filtered by diet or allergy.
+- It is built around dinner and has no separate breakfast and lunch slots.
+- The free version holds 30 of your own meals and 3 recipe imports.
+- Auto-plan and recipe fill need Premium, which was $4.99 a month or $34.99 a year on the US App Store.
+- Editing a plan that someone else shared with you needs Premium on one of the two accounts.
+- It has no nutrition information, no web app and no grocery delivery.
+
+## What you can and cannot bring from Mealime
+
+Mealime's notice does not mention an export. It says Mealime's recipes stay available in Meals Hub, and that certain preferences and settings have to be set up there. With personal data deleted and no export named, expect to start any other app with an empty library.
+The quickest restart is to write down the dinners you remember making most often. Ten is enough to plan a week from. Look each recipe up again in Meals Hub or on the site it first came from, then save it in the app you choose. How to meal plan for a week explains a method that works in any of these apps.
+PlanMyPlate is not affiliated with Mealime, Albertsons Companies or any other product named on this page.
+
+## Common questions
+
+- Is Mealime coming back? Nothing on Mealime's site says so. The closing notice describes Meals Hub as the main recipe and meal planning platform from now on.
+- Do I need to live near an Albertsons store to use Meals Hub? Mealime's notice says Meals Hub can still be used without a store nearby. You can browse recipes and build meal plans and shopping lists there.
+- Which Mealime alternatives have a free version? Meals Hub is free according to Mealime's notice. Samsung Food and PlanMyPlate have free versions with paid upgrades, and AnyList keeps lists free but charges for meal planning. Plan to Eat and eMeals are paid after a 14-day trial.

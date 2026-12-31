@@ -64,6 +64,7 @@ Made for: Parents who want a spoken record of their own days and of their kids' 
 - [How to remember a trip or vacation](https://backflippedstudios.com/talk-about-the-day/guides/how-to-remember-a-vacation/): Ways to keep a vacation from blurring: a few lines each evening, a voice journal and a sort in the first week home.
 - [One line a day journal: paper book, notes app or a spoken line](https://backflippedstudios.com/talk-about-the-day/guides/one-line-a-day-journal/): How a one line a day journal works and whether to keep it on paper, in a notes app or by voice.
 - [Memory jar ideas and how to set one up](https://backflippedstudios.com/talk-about-the-day/guides/memory-jar-ideas/): How a memory jar works and what to write on the slips, with ideas for birthdays and retirement parties and memorials.
+- [Best voice journal apps compared](https://backflippedstudios.com/talk-about-the-day/guides/best-voice-journal-app/): Six voice journal apps compared on free limits and price, with who each one suits.
 
 ## Question lists
 
@@ -1679,3 +1680,61 @@ Afterward, put the slips in an envelope marked with the year and start the jar a
 - What do you do with the notes after you read them? Put the slips in an envelope with the year written on it and keep the envelopes together in one box. You can also photograph the slips or glue your favorites into a scrapbook.
 - What is the difference between a memory jar and a gratitude jar? A gratitude jar holds notes about things you are thankful for, and a memory jar holds any moment you want to keep. You can mix both kinds of note in one jar.
 - How many notes does a memory jar need? There is no set number, and one slip a week from each person fills a family jar by the end of the year. For a party, plan on one card for each guest and a few spares.
+
+---
+
+# Best voice journal apps compared
+
+URL: https://backflippedstudios.com/talk-about-the-day/guides/best-voice-journal-app/
+
+No single voice journal app is best for everyone. AudioDiary's free plan transcribes every short entry and Apple's Journal app costs nothing on an iPhone. Day One suits people who also write, and Talk About The Day is built for parents saving family voices by date. This page is written by the maker of Talk About The Day.
+
+## How these apps were compared
+
+Checked on December 30, 2026: every price and limit here was read that day on the product's site or store listing. We make Talk About The Day and have not used the other apps as customers. So this page compares what each company publishes and makes no claim about how well any app works.
+Skip Talk About The Day if you want photos or typed entries, because it records voice only. A free account gets 5 transcripts in total, and a cloud AI service writes them. People who want a free transcript of every entry should look at AudioDiary or Apple's Journal app first.
+
+## Six voice journal apps and who each one suits
+
+- AudioDiary is a voice diary with automatic transcripts on iPhone and Android. Premium adds AI feedback and spoken conversations about your entries.
+- Day One is a written journal with photos, printed books and shared journals. Audio recording and transcription come with its paid Silver and Gold plans. Its help guide says transcription works in the iOS app only.
+- Untold is a voice journal built around AI, on iPhone and Android. Its site describes questions that follow what you say and insights drawn from your entries.
+- Echo Journal is an iPhone app that turns spoken entries into text. Its App Store listing says one entry can run up to an hour and can hold photos.
+- Apple's Journal app is free on iPhone, iPad and Mac. Its listing says you can record your voice into an entry and have it transcribed automatically.
+- Voice Memos on an iPhone and Recorder on a Pixel phone are built-in recorders that can transcribe speech. Their listings describe them for lectures and song ideas as well as family moments.
+- Talk About The Day is our app, for parents who want to hear their family's voices again years later. It files each recording under its date and can offer one from the same date in an earlier year. It runs on iPhone and Android.
+
+## What you get for free
+
+- AudioDiary's site says a free main recording can last up to 3 minutes and comes with a searchable transcript. Free accounts can export their audio too.
+- Day One's free Basic plan covers text entries with one photo each on one device. Recording audio needs a paid plan.
+- Untold's store listings do not spell out a free limit, so look inside the app before you rely on it.
+- Echo Journal's App Store listing advertises the first three months free for new users.
+- Apple's Journal app is free and its listing shows no in-app purchases.
+- Talk About The Day does not cap free recording. The calendar and search are free, and so is importing old audio files. Signing in gives you 5 free transcripts, and cloud backup needs Premium.
+
+## What each app costs
+
+These are US prices as shown on December 30, 2026. Stores in other countries show different amounts.
+- AudioDiary Premium is $10.99 a month or $59.99 a year on the US App Store. Google Play shows a different range of in-app prices, so check inside the app on Android.
+- Day One Silver is $49.99 a year and Gold is $74.99 a year on its plans page.
+- Untold Premium is $12.99 a month or $107.99 a year on the US App Store.
+- Echo Journal lists $2.99 a month or $29.99 a year on the US App Store.
+- Talk About The Day Premium is $3.99 a month or $34.99 a year on the US App Store. The monthly plan starts with a 7-day free trial for new subscribers.
+
+## Which one to pick
+
+Pick AudioDiary if you want a transcript of every entry without paying. Its free recordings stop at 3 minutes, so people who talk for longer will need Premium. Pick Day One if you mostly write and want audio as an extra inside a journal with photos and printed books. Untold fits people who want an AI to ask questions about what they said.
+On an iPhone with no budget, start with Apple's Journal app. If you have not settled on talking over typing yet, our guide to voice journaling vs written journaling compares the two.
+
+## Where Talk About The Day fits
+
+Our app does one narrow thing: it stores dated voice recordings of a family's days. There are no prompts, and no mood tracking or AI chat. Nobody else can join your journal, because the app has no shared or family accounts. It is built for phones, while AudioDiary and Day One also have Mac and web versions.
+Transcripts are made by a cloud AI service when you ask for one, and the app asks before it sends audio. The page on our voice journal with transcription explains what is free and what is paid. If the goal is a family record, how to start a family voice journal covers the habit with any app.
+Talk About The Day is not affiliated with any of the products or companies named on this page.
+
+## Common questions
+
+- Which voice journal apps work on both iPhone and Android? AudioDiary and Day One have both App Store and Google Play listings. So do Untold and Talk About The Day. Apple's Journal app is for Apple devices.
+- Do voice journal apps keep the audio or only the text? AudioDiary and Talk About The Day store the recording next to its transcript. Day One's help guide says saved audio stays playable even after a subscription ends. Untold's listing does not say whether the audio is kept.
+- Are voice journal transcripts made on the phone? Talk About The Day and AudioDiary both send audio to an online speech service for transcripts. Day One's guide says its iOS transcription uses Apple's speech recognition, which runs on the device on some iPhones and on Apple's servers on others.

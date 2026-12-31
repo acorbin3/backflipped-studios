@@ -65,6 +65,7 @@ Made for: People who need to do something every few hours and want an alarm that
 - [How to stop forgetting things: the common mistakes and their fixes](https://backflippedstudios.com/timer-reminder/guides/how-to-stop-forgetting-things/): The habits that cause everyday forgetting at home and at work, with one fix for each.
 - [How to remember to water your plants](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-water-plants/): Use a reminder as a prompt to check the soil and plan ahead for new plants, new seasons and trips away.
 - [Puppy potty training schedule: how to write one and stick to it](https://backflippedstudios.com/timer-reminder/guides/puppy-potty-training-reminder/): How to write a potty schedule, keep a log the whole house fills in and use a reminder between trips.
+- [Free Medisafe alternatives and who each one suits](https://backflippedstudios.com/timer-reminder/guides/free-medisafe-alternatives/): Medisafe is now paid outside the US. Here are six free ways to get medication reminders on Android and what each one leaves out.
 
 ## Every N hours
 
@@ -1479,3 +1480,50 @@ Then look at the log for the cause you can fix. A slot nobody owned needs an own
 - Should the potty reminder run at night? Ask your vet or trainer whether your puppy needs a trip during the night. If it does, make sure no quiet hours cover that reminder so the alert is not held until morning.
 - Can two people share one potty reminder? Not in Timer Reminder, because it has no account or sync and a reminder rings only on the phone it is set on. Use the paper log by the door as the record everyone shares.
 - Does Timer Reminder have puppy training features? No, it is a general interval reminder and gives no training advice. You name the reminder and set the gap your vet or trainer gave you.
+
+---
+
+# Free Medisafe alternatives and who each one suits
+
+URL: https://backflippedstudios.com/timer-reminder/guides/free-medisafe-alternatives/
+
+Medisafe's help center says the app is now fully paid for users outside the United States, after a 14-day trial. Free medication reminder apps on Android include MedTimer, MyTherapy and Pillo. They differ on ads and on how much the free version covers.
+
+## Who wrote this and when it was checked
+
+Checked on December 30, 2026 against each product's own site or Google Play listing. We make Timer Reminder, which is one of the options further down. We have not used the other apps, so we report what their makers publish and give no verdict on quality.
+Timer Reminder is the wrong pick if your medicine is due at a set clock time. It repeats by interval counted from your last answer and cannot ring at a fixed time of day. It is on Android only today and the iPhone version is coming soon. It has no refill reminders, no caregiver sharing and no export. There is no field for a dose amount and no backup to another phone.
+
+## What changed at Medisafe
+
+Medisafe says in its help center that the app is now fully paid for users outside the United States. The article names January 1, 2026 as the date the subscription became a requirement. New users get a 14-day trial and then the app locks until they subscribe. The listed price is US$4.99 a month or US$39.99 a year.
+For the United States, the Google Play listing says Medisafe is free to download and use with Premium as an optional subscription. It says Premium includes unlimited medications, but it does not say where the free version stops. We found no limit published by Medisafe, so none is quoted here.
+The two sources differ on ads. The help center says Medisafe is ad-free and will remain so, while the Google Play listing carries the label Contains ads.
+
+## Free Android apps that handle clock-time schedules
+
+These four are full medication reminder apps. MedTimer comes first because its listing shows no ads and nothing to buy.
+- MedTimer is described in its listing as a free app without ads and its code is open source. Reminders can be at set times or at intervals, and the listing says the number of medications is unlimited. It can export your history as a CSV file.
+- MyTherapy says on its site that it has always been free to use and will remain free. Its Google Play listing is labeled Contains ads and In-app purchases. The listing also describes refill reminders and family profiles.
+- Pillo says it is free for unlimited medications with an optional paid plan. Its listing carries the same two labels. The listing describes an alarm that keeps ringing until you respond, along with refill reminders and caregiver alerts.
+- Dosecast has a free edition and a paid Pro edition. Its listing is labeled In-app purchases and carries no ads label. Dose history and refill alerts are in the Pro edition. The listing was last updated on August 27, 2025.
+
+## Free options if you only used the alarm
+
+If the alarm was the only part of Medisafe you used, these two free options cover that much.
+- The Clock app on your phone is free and already installed. Google's help page describes alarms set for a time of day that can repeat. It has no record of what you took, so pair it with a paper chart.
+- Timer Reminder is free with no ads, no purchases and no account. You type the gap in hours that your doctor or pharmacist gave you and each alarm waits for Taken, Snooze or Skip. The next alert is counted from your answer and the history saves the time of each one. It cannot ring at the same clock time every day.
+Timer Reminder was built for medication reminders during a recovery week. If you are not sure which kind of schedule you have, read how interval reminders and clock alarms differ.
+
+## How to choose and what to do before you switch
+
+Start from how your medicine is scheduled. If the label gives times of day, pick an app with clock-time schedules and leave out Timer Reminder. If someone else needs to be told about a missed dose, Pillo's listing describes caregiver alerts. If ads are the reason you are leaving, MedTimer's listing is the only one of the four that says in words that it has none.
+Save your records before you remove Medisafe. Its help page says that even a locked account can open Support and data management and choose Export data to download a history report. Then enter your schedule in the new app from your prescription label, and ask your pharmacist if anything on it is unclear. A reminder app follows the times you type in and cannot tell you when a medicine is due.
+Timer Reminder is not affiliated with any of the products named on this page.
+
+## Common questions
+
+- Is Medisafe still free in the United States? Its Google Play listing says that in the United States Medisafe is free to download and use, with Premium as an optional subscription. That is what the listing said on the day we checked.
+- How much does Medisafe cost outside the US? The help center lists US$4.99 a month or US$39.99 a year after a 14-day trial. The Google Play listing says pricing details are shown before you buy.
+- Can I move my Medisafe history into another app? Medisafe's help page describes an export that downloads a report of your history. None of the listings we read mentions importing that report, so plan to re-enter your schedule by hand.
+- Is Timer Reminder a full replacement for Medisafe? No, it replaces the alarm and only for a medicine given to you as a gap in hours. It has no clock-time schedule, no refill reminders and no caregiver features. It is a reminder tool that is not a medical device.
