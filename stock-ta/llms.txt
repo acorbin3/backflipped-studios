@@ -68,6 +68,7 @@ Made for: People who read US stock charts on a phone or tablet and want indicato
 - [What is the Stochastic Oscillator?](https://backflippedstudios.com/stock-ta/guides/what-is-the-stochastic-oscillator/): How the two stochastic lines are calculated and what fast and slow versions change, with the meaning of 80 and 20.
 - [What is a false breakout in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-a-false-breakout/): What a breakout is and why many reverse, with the common mistakes in reading one and a fix for each.
 - [How many indicators should you use on a chart?](https://backflippedstudios.com/stock-ta/guides/how-many-indicators-to-use/): Why more indicators do not mean more information, with the common beginner mistakes and a plain fix for each.
+- [Apps like TradingView but free: what you get and what you give up](https://backflippedstudios.com/stock-ta/guides/apps-like-tradingview-but-free/): TradingView's free caps next to free charting apps from brokers and others, with what each one gives up.
 
 ## Candlestick patterns
 

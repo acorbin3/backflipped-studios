@@ -66,6 +66,7 @@ Made for: People who follow crypto prices and want to read charts with technical
 - [How to check and monitor crypto prices](https://backflippedstudios.com/crypto-ta/guides/how-to-check-crypto-prices/): Ways to check a crypto price without an account, what the numbers mean and how to monitor a price without watching it.
 - [Stoch RSI on a crypto chart: Stochastic RSI vs RSI vs Stochastic](https://backflippedstudios.com/crypto-ta/guides/stochastic-rsi-crypto/): What Stochastic RSI measures and how it differs from RSI and the Stochastic Oscillator, with the limits of its readings.
 - [What is Bitcoin dominance?](https://backflippedstudios.com/crypto-ta/guides/what-is-bitcoin-dominance/): What the Bitcoin dominance percentage means and how it is calculated, plus why trackers disagree about the number.
+- [TabTrader alternatives for crypto charts, alerts and trading](https://backflippedstudios.com/crypto-ta/guides/tabtrader-alternative-apps/): TabTrader is reported closed, so here is what replaces the terminal and what replaces only the charts and alerts.
 
 ## Indicator reference
 

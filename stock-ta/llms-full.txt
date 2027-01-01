@@ -68,6 +68,7 @@ Made for: People who read US stock charts on a phone or tablet and want indicato
 - [What is the Stochastic Oscillator?](https://backflippedstudios.com/stock-ta/guides/what-is-the-stochastic-oscillator/): How the two stochastic lines are calculated and what fast and slow versions change, with the meaning of 80 and 20.
 - [What is a false breakout in stocks?](https://backflippedstudios.com/stock-ta/guides/what-is-a-false-breakout/): What a breakout is and why many reverse, with the common mistakes in reading one and a fix for each.
 - [How many indicators should you use on a chart?](https://backflippedstudios.com/stock-ta/guides/how-many-indicators-to-use/): Why more indicators do not mean more information, with the common beginner mistakes and a plain fix for each.
+- [Apps like TradingView but free: what you get and what you give up](https://backflippedstudios.com/stock-ta/guides/apps-like-tradingview-but-free/): TradingView's free caps next to free charting apps from brokers and others, with what each one gives up.
 
 ## Candlestick patterns
 
@@ -1588,3 +1589,68 @@ Only 22 of the indicators draw on the candles and the other 35 open a separate p
 - Is it bad to use too many indicators? Too many indicators crowd the chart and repeat each other. Extra lines from the same group add no new information, and they make it easier to find one that agrees with you.
 - Can I read a chart with no indicators at all? Yes, many people read candles and volume alone. Indicators are calculations on those same prices, so a bare chart already holds the data they summarize.
 - Should I use the same indicators on every time frame? You can, and the readings will differ because each time frame counts different candles. A 14-period RSI on a weekly chart covers 14 weeks and the same setting on a daily chart covers 14 days.
+
+---
+
+# Apps like TradingView but free: what you get and what you give up
+
+URL: https://backflippedstudios.com/stock-ta/guides/apps-like-tradingview-but-free/
+
+The closest free match is TradingView's own Basic plan, which allows 2 indicators per chart and 3 price alerts. Several other free apps list dozens of indicators and publish no per-chart cap. Each one asks for something in return, such as a brokerage sign-up or ads or delayed prices.
+
+## Who wrote this and how it was checked
+
+Every fact below was checked on December 30, 2026. This page is written by Backflipped Studios. We make Stock-TA, which is one of the apps listed. The facts about other products come from their sites and store listings. We have not tested those apps, so nothing here is a verdict on quality.
+Stock-TA is the wrong pick for some readers. Its prices may be delayed, often by 15 minutes or more. It has no drawing tools at all. It covers US stocks, funds and indexes only. Its backtests are six fixed presets, and its alerts are price-only alerts checked on your phone. If one of those rules it out, another app below will suit you better.
+
+## What TradingView's free plan gives you
+
+TradingView's pricing page lists the free plan as Basic at $0. It is a full charting product with caps. You choose from 400+ built-in indicators and 150K+ community ones, but only 2 can be on a chart at once. The plan includes 90+ drawing tools with up to 30 drawings per chart. Pine Script and paper trading are included too, along with bar replay on daily and higher time frames.
+The main caps on Basic are:
+- 2 indicators per chart
+- 3 active price alerts, each lasting up to 1 month
+- 1 chart per tab and 1 saved chart layout
+- 1 watchlist of 30 symbols
+- charts that show ads
+- no desktop app, though the mobile apps are included
+The first paid plan is Essential at $12.95 a month billed annually. It raises the caps to 5 indicators and 20 price alerts and removes the ads.
+
+## Free charts inside broker apps: Webull and thinkorswim
+
+Two brokers include charting in their free trading apps.
+- Webull lists 60+ indicators and 20+ drawing tools on its mobile app, desktop app and web platform. The app is free on the App Store. Webull is a brokerage and its listing leads with trading stocks and options.
+- thinkorswim is the trading platform of Charles Schwab. Its App Store listing describes charts with hundreds of studies and drawings that sync across its platforms. Schwab offers a 30-day Guest Pass that needs no Schwab account and opens a practice mode. After that you need a Schwab brokerage account, which Schwab says has no account minimum and no opening or maintenance fee.
+Neither product publishes a per-chart indicator cap that we could find. Both are trading platforms, and this page takes no view on which broker to use.
+
+## Free apps that don't place trades
+
+- Investing.com says in its App Store listing that the app is free to download and use. The listing names 100+ technical indicators, drawing tools and price alerts across 300,000+ instruments worldwide. The free version shows ads, and a paid Pro plan removes them. The listing also says you cannot trade in the app.
+- StockCharts has free charts in a web browser. Its help centre says non-paying users see ads and that free users can see daily and weekly charts. The same help centre describes its iOS app as a companion for members.
+- Apple's Stocks app is part of the iPhone. Apple's user guide describes watchlists, news and price charts over set time ranges. It describes no technical indicators, so the app suits a quick price check more than chart analysis.
+
+## Where Stock-TA fits
+
+Stock-TA is the app we make. It is free on the App Store and on Google Play. It has no ads, no in-app purchases and no account. It has 57 indicators, and the app sets no cap on how many you switch on at once. A phone screen still gets crowded after a few. The indicator page lists all 57.
+It also has price alerts and six preset backtests on past prices. Next to TradingView it comes up short in several ways:
+- 57 indicators against 400+, and no custom scripts
+- no drawing tools of any kind
+- US stocks, funds and indexes only
+- prices that may be delayed, for reasons this guide explains
+- one chart at a time, on a phone or tablet only
+- no sync between devices, because there is no account
+
+## How to choose between them
+
+- You draw trend lines or use community scripts: TradingView's free plan has both, within its 2 indicators.
+- You already plan to open a brokerage account: look at the charts in that broker's app first.
+- You follow crypto or markets outside the US: Investing.com and TradingView both cover them.
+- You want more than 2 indicators on US stock charts with no sign-up: Stock-TA does that, with the limits listed above.
+- You only check prices: the Stocks app already on your iPhone may be enough.
+None of this is advice on what to buy or where to trade. Stock-TA is not affiliated with any of the products named on this page.
+
+## Common questions
+
+- Is the TradingView mobile app free? The App Store lists the TradingView app as free with in-app purchases. TradingView's pricing page lists the mobile apps as included on the free Basic plan, with that plan's caps.
+- Which free charting app has the most indicators? The largest published number is TradingView's 400+ built-in indicators. Investing.com lists 100+ and Webull lists 60+. Schwab says thinkorswim has hundreds of studies, and Stock-TA has 57. TradingView's free plan shows 2 of them on a chart at a time.
+- Can I draw trend lines in Stock-TA? No, Stock-TA has no drawing tools. TradingView's free plan allows 30 drawings per chart.
+- Are the prices in free charting apps real time? That varies by app and by exchange. Stock-TA's prices may be delayed, often by 15 minutes or more. TradingView sells official real-time exchange data as an extra on top of a paid plan.

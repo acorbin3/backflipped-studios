@@ -66,6 +66,7 @@ Made for: People who follow crypto prices and want to read charts with technical
 - [How to check and monitor crypto prices](https://backflippedstudios.com/crypto-ta/guides/how-to-check-crypto-prices/): Ways to check a crypto price without an account, what the numbers mean and how to monitor a price without watching it.
 - [Stoch RSI on a crypto chart: Stochastic RSI vs RSI vs Stochastic](https://backflippedstudios.com/crypto-ta/guides/stochastic-rsi-crypto/): What Stochastic RSI measures and how it differs from RSI and the Stochastic Oscillator, with the limits of its readings.
 - [What is Bitcoin dominance?](https://backflippedstudios.com/crypto-ta/guides/what-is-bitcoin-dominance/): What the Bitcoin dominance percentage means and how it is calculated, plus why trackers disagree about the number.
+- [TabTrader alternatives for crypto charts, alerts and trading](https://backflippedstudios.com/crypto-ta/guides/tabtrader-alternative-apps/): TabTrader is reported closed, so here is what replaces the terminal and what replaces only the charts and alerts.
 
 ## Indicator reference
 
@@ -1590,3 +1591,57 @@ The app can show one coin against Bitcoin. On the chart you can price a coin in 
 - Is high Bitcoin dominance good or bad? It is neither good nor bad. A high figure means Bitcoin makes up a large share of the market's total size, and it says nothing about future prices.
 - Does Bitcoin dominance include stablecoins? The usual figure does count stablecoins in the total. Some charts offer a version without them and that version shows a higher dominance, so check which one you're reading.
 - Where can I see a Bitcoin dominance chart? Most large price trackers publish one on their global market or charts pages. Crypto-TA does not have a dominance chart.
+
+---
+
+# TabTrader alternatives for crypto charts, alerts and trading
+
+URL: https://backflippedstudios.com/crypto-ta/guides/tabtrader-alternative-apps/
+
+TabTrader is reported to have closed in August 2026, and its website and store listings were unreachable when this page was checked. What replaces it depends on what you used. A trading terminal or your exchange's app replaces order placement, and a simpler chart app can replace the charts and price alerts.
+
+## Who wrote this page and when it was checked
+
+This page is written by the maker of Crypto-TA, which is one of the apps listed below. Checked on December 30, 2026 against each product's own site or store listing. We have not used the other products, so this page compares what each one publishes.
+Crypto-TA is the wrong pick if you placed orders through TabTrader. It has no exchange connection, no trading and no portfolio. It also has no drawing tools and its coin list stops at about 250 coins.
+
+## What happened to TabTrader
+
+BitcoinWorld reported on August 23, 2026 that TabTrader had stopped operating two days earlier. Its article says paid subscribers got a short email and that the company posted no public notice. We could not find a statement from TabTrader, so treat the closure as reported.
+What we could see on December 30, 2026 fits that report. The address tabtrader.com did not resolve. The App Store and Google Play pages for the app both returned a "not found" error.
+The same article passes on two pieces of advice from former users. Revoke any API keys you made for TabTrader at each exchange. If you paid for a subscription, check your email and payment provider for a refund notice.
+
+## If you placed orders through TabTrader
+
+The report describes TabTrader as a mobile terminal that connected to exchanges for charts, alerts and order placement. These are the kinds of tool that cover the order side today.
+- The app from the exchange you already use is the free option and needs no API keys. Look at its help pages to see what charts and alerts it has.
+- Altrady describes a trading workspace for 19 or more exchanges with web, desktop and phone apps. Each plan covers a set number of exchange API keys. Plans start at €20 a month billed yearly or €28 billed monthly, after a 5-day trial. Its pricing page says the account moves to a free plan when the trial ends.
+- TradingView says in its App Store listing that you can trade from its charts through brokers it has integrated. Look up your exchange in its broker list before you count on that.
+This page doesn't say where to trade. Read a company's security pages before you give it an API key.
+
+## If you used TabTrader for charts and price alerts
+
+These apps cover watching prices and reading charts. You will have to set up your watchlist and alerts again in any of them.
+- TradingView lists 90 or more drawing tools on every plan and charts stocks and forex as well as crypto. Its free Basic plan allows 2 indicators per chart and 3 active price alerts.
+- The CoinGecko app lists more than 10,000 coins with price alerts, a portfolio and home screen widgets. It is free with ads. CoinGecko Premium is $9.90 a month on the App Store.
+- The CoinMarketCap app has price alerts, watchlists and a portfolio. Its listing says you can use it without logging in. It is free with ads and has in-app purchases from $11.99 a month.
+- Crypto-TA draws candlestick charts for about 250 coins with more than 50 indicators and price alerts. It is free with no ads and no account. Alerts are checked on your phone, so they can be minutes late.
+
+## What Crypto-TA covers and what it leaves out
+
+Crypto-TA is a candlestick chart app for iPhone, iPad and Android. It has 13 time periods from 1 minute to 1 week. The app sets no cap on how many indicators are switched on at once.
+Price alerts work without an account. You type a price in US dollars and choose above or below. The check happens on your phone: about once a minute while the app is open and about every 15 minutes in the background on Android. On iPhone the system controls the timing. The guide on why price alerts arrive late explains the trade-off.
+It does not replace a terminal. There is no order placement and no exchange API connection. It has no portfolio and nothing syncs between devices.
+
+## Before you move to a new app
+
+Start by revoking old API keys at each exchange, even though the app that used them is gone. Write down the price levels you had alerts on if you still remember them, because a new app will not have them.
+Then pick by the part you used most. Orders point to your exchange's app or a terminal. Charts and alerts point to the tracker and chart apps above.
+Crypto-TA is not affiliated with any of the products named on this page.
+
+## Common questions
+
+- Is TabTrader shut down for good? That is what BitcoinWorld reported in August 2026. We found no statement from the company. Its site and store listings were unreachable on December 30, 2026.
+- Can I get my TabTrader watchlists and alerts back? We found no way to do that. The BitcoinWorld report says users lost access to their watchlists, alerts and chart layouts when the service stopped.
+- Does Crypto-TA connect to my exchange account? No, Crypto-TA has no exchange connection and places no orders. It shows charts, indicators and price alerts using market data from Coinbase and CoinGecko.
+- Is Crypto-TA free? Yes, it is free on the App Store and Google Play. Both listings showed no in-app purchases and no ads on December 30, 2026.
