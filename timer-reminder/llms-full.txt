@@ -66,6 +66,7 @@ Made for: People who need to do something every few hours and want an alarm that
 - [How to remember to water your plants](https://backflippedstudios.com/timer-reminder/guides/how-to-remember-to-water-plants/): Use a reminder as a prompt to check the soil and plan ahead for new plants, new seasons and trips away.
 - [Puppy potty training schedule: how to write one and stick to it](https://backflippedstudios.com/timer-reminder/guides/puppy-potty-training-reminder/): How to write a potty schedule, keep a log the whole house fills in and use a reminder between trips.
 - [Free Medisafe alternatives and who each one suits](https://backflippedstudios.com/timer-reminder/guides/free-medisafe-alternatives/): Medisafe is now paid outside the US. Here are six free ways to get medication reminders on Android and what each one leaves out.
+- [Pill reminder apps with no ads on Android](https://backflippedstudios.com/timer-reminder/guides/pill-reminder-apps-without-ads/): Android pill reminder apps that say they show no ads, with the free limit of each one and how to check a listing for ads.
 
 ## Every N hours
 
@@ -1527,3 +1528,48 @@ Timer Reminder is not affiliated with any of the products named on this page.
 - How much does Medisafe cost outside the US? The help center lists US$4.99 a month or US$39.99 a year after a 14-day trial. The Google Play listing says pricing details are shown before you buy.
 - Can I move my Medisafe history into another app? Medisafe's help page describes an export that downloads a report of your history. None of the listings we read mentions importing that report, so plan to re-enter your schedule by hand.
 - Is Timer Reminder a full replacement for Medisafe? No, it replaces the alarm and only for a medicine given to you as a gap in hours. It has no clock-time schedule, no refill reminders and no caregiver features. It is a reminder tool that is not a medical device.
+
+---
+
+# Pill reminder apps with no ads on Android
+
+URL: https://backflippedstudios.com/timer-reminder/guides/pill-reminder-apps-without-ads/
+
+MedTimer, OkiDose and Sipwhile each say in their Google Play listing that they show no ads. MedTimer is free with nothing to buy, while the other two limit how many medications the free version holds. No ads often comes with a paid tier, so read the In-app purchases label as well.
+
+## Who wrote this and when it was checked
+
+Checked on December 30, 2026 against each app's Google Play listing in the US store. We make Timer Reminder, which is one of the apps on this page. We have not used the others, so we report what their makers publish and give no verdict on quality.
+Skip Timer Reminder if your pills are due at set clock times. It repeats by interval counted from your last answer and cannot ring at a fixed time of day. It has no refill reminders, no caregiver sharing and no field for a dose amount. It is on Android only for now, with iPhone coming soon.
+
+## How to tell whether a pill reminder has ads
+
+Google Play prints the label Contains ads under an app's name. A second label reads In-app purchases and tells you there is something to pay for inside the app. Look for both before you install.
+On the day we checked, the listings for MyTherapy and Pillo carried the Contains ads label. The listing for Medisafe carried it too, although the Medisafe help center says the app is ad-free. Medisafe is also fully paid outside the United States after a 14-day trial, according to the same help center. The four apps in the next section did not carry the ads label.
+
+## Pill reminder apps with no ads label
+
+MedTimer comes first because its listing shows nothing to buy. The rest follow in order of how many medications the free version holds, where the listing gives a number.
+- MedTimer is described in its listing as a free app without ads and its code is open source. It has reminders at set times or at intervals, and the listing says the number of medications is unlimited.
+- OkiDose says it has no ads and no account. The free version holds up to 5 medications. Premium is a yearly subscription or a one-time payment for a year, and it adds unlimited medications.
+- Sipwhile says it has no ads and no account. The free version holds up to 3 medications with 30 days of history. The full version is listed at $6.99 a year or $19.99 once.
+- Dosecast has a free edition and a paid Pro edition. Its listing carries no ads label but does not say in words that the app has none. The listing was last updated on August 27, 2025.
+
+## Two simpler choices with no ads
+
+- Timer Reminder is free with no ads, no purchases and no account. You type the gap your doctor or pharmacist gave you and each alarm waits for Taken, Snooze or Skip. It saves the time of each answer and it cannot ring at a set clock time.
+- The Clock app on your phone is free and already installed. Google's help page describes alarms set for a time of day that can repeat. It has no record of what you took.
+Timer Reminder was built for a short course with several medicines, where each one has a gap in hours. For pills you take at the same time every day, a clock alarm or one of the apps above is the better fit. The guide to remembering to take your medication covers habits that work with any of them.
+
+## The catch with no ads and how to choose
+
+No ads does not always mean nothing to pay. OkiDose and Sipwhile limit the free version and sell an upgrade. MedTimer and Timer Reminder have nothing to buy, and Timer Reminder does one narrow job.
+Start by counting your medicines and how each one is scheduled. If you take more than a few, a limited free version will ask you to pay. MedTimer's listing is the one to read first in that case. If you want refill alerts or a report for your doctor, check which tier of OkiDose or Sipwhile includes them. If one medicine was given to you as a gap in hours for a short course, Timer Reminder may be enough.
+Whichever app you pick, type in the schedule from your prescription label and follow your doctor or pharmacist. A reminder app cannot tell you when a medicine is due. Timer Reminder is not affiliated with any of the products named on this page.
+
+## Common questions
+
+- Is there a completely free pill reminder with no ads? MedTimer's Google Play listing calls it a free app without ads and shows no in-app purchases. Timer Reminder is also free with no ads and no purchases, but it only repeats by interval.
+- Does Medisafe have ads? Medisafe's help center says the app is ad-free and will remain so. Its Google Play listing still carried the Contains ads label on the day we checked. We cannot tell you which of the two is current.
+- Do MyTherapy and Pillo show ads? Both Google Play listings carried the Contains ads label on the day we checked. MyTherapy's site says the app is free to use, and Pillo's site says it is free for unlimited medications.
+- Is Timer Reminder available on iPhone? The iPhone version is not out yet and is coming soon. The Android version is on Google Play now.

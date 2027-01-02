@@ -67,6 +67,7 @@ Made for: People who cook dinner for a household and want the week's meals and t
 - [How to plan Thanksgiving dinner](https://backflippedstudios.com/plan-my-plate/guides/how-to-plan-thanksgiving-dinner/): Set the serving time, map where each dish cooks and work back to a timeline for the days before.
 - [Meal planning for one person](https://backflippedstudios.com/plan-my-plate/guides/meal-planning-for-one/): Cook two recipes a week, freeze half in single portions and buy amounts one person can finish.
 - [Mealime alternatives now that Mealime has closed](https://backflippedstudios.com/plan-my-plate/guides/mealime-alternative-apps/): Where former Mealime users can plan dinners and get a grocery list now. Prices were checked on December 30, 2026.
+- [Mealime has shut down: what happened and what to use now](https://backflippedstudios.com/plan-my-plate/guides/mealime-shutting-down/): What Mealime's closing notice says about the shutdown and your data, and how to plan this week without it.
 
 ## Meal planner templates
 
@@ -1731,3 +1732,66 @@ PlanMyPlate is not affiliated with Mealime, Albertsons Companies or any other pr
 - Is Mealime coming back? Nothing on Mealime's site says so. The closing notice describes Meals Hub as the main recipe and meal planning platform from now on.
 - Do I need to live near an Albertsons store to use Meals Hub? Mealime's notice says Meals Hub can still be used without a store nearby. You can browse recipes and build meal plans and shopping lists there.
 - Which Mealime alternatives have a free version? Meals Hub is free according to Mealime's notice. Samsung Food and PlanMyPlate have free versions with paid upgrades, and AnyList keeps lists free but charges for meal planning. Plan to Eat and eMeals are paid after a 14-day trial.
+
+---
+
+# Mealime has shut down: what happened and what to use now
+
+URL: https://backflippedstudios.com/plan-my-plate/guides/mealime-shutting-down/
+
+Mealime's closing notice says the app was discontinued as of October 21, 2026. Albertsons Companies has owned Mealime since 2021 and now sends its users to Meals Hub, a free recipe and meal planning section of its grocery store apps. The notice says all personal data would be deleted at shutdown and names no export, so expect to rebuild your week in whichever app you use next.
+
+## Why Mealime shut down
+
+Checked on December 30, 2026 against Mealime's closing notice. The notice says Albertsons Companies acquired Mealime in 2021. It adds that Mealime's recipes and meal planning tools have been available in Albertsons Companies grocery apps since then. It describes the shutdown as moving customers to Meals Hub as the main recipe and meal planning platform in those store apps.
+Paid plans were wound down before the app closed. The notice says Pro subscribers would not be charged again before the shutdown and that Pro recipes and features were opened to every user until then. Mealime was no longer listed on the US App Store or Google Play when we looked.
+This page is written by the maker of PlanMyPlate, a dinner planning app that comes up near the end. We have not used Meals Hub or the other apps named here, so what we say about them comes from what each company publishes. If you chose Mealime for its diet and allergy settings, PlanMyPlate is not a replacement because it has none.
+
+## What Meals Hub is and how to find it
+
+Meals Hub is the recipe and meal planning section of Albertsons Companies grocery apps. Safeway is one of those stores. Mealime's notice gives these facts about it:
+- It is described as 100% free, including recipes that were part of Mealime Pro.
+- It has all the Mealime recipes plus thousands more.
+- The same core team that made Mealime's recipes supports it.
+- You open it by tapping More in the bottom right corner of the store app and then Meals Hub.
+- It is also on the stores' websites once you select your local store.
+- You can browse recipes and make meal plans and shopping lists without shopping at one of the stores.
+- Dietary preferences are set in your Meals Hub profile after you sign in.
+We have not used Meals Hub, so we can't tell you how its planner compares with the Mealime app. A rival app called Plan to Eat has published a review listing features it lacks. We could not check those claims in a store app and left them out.
+
+## What happens to your recipes, plans and account
+
+The notice says all personal data would be deleted when the Mealime app shut down. It does not describe a way to export recipes or move an account. Its answer on transferring account information is that you sign in to a store app and set up certain preferences and settings again inside Meals Hub.
+Mealime's published recipes are treated differently, and the notice says all of them stay available in Meals Hub. A rival app called Eat This Much reported that saved recipes and meal plans are deleted with the account. It also reported that recipes you wrote in Mealime are not carried into Meals Hub.
+The notice does not mention refunds for Pro payments already made.
+
+## How to rebuild this week's dinners
+
+You don't need your old account to get a plan back. A handful of dinners you remember is enough to start from.
+- Write down the dinners you made from Mealime that you would cook again.
+- Find each recipe again in Meals Hub or on the site it came from.
+- Give each cooking night this week one of those dinners.
+- Write one grocery list from the plan and cross off what is already in your kitchen.
+The method is the same on paper or in an app. There is more detail in how to meal plan for a week and in how to make a grocery list from a meal plan.
+
+## Other apps to plan with
+
+Meals Hub is the closest thing to Mealime because it holds the same recipes. The other options below show prices as published on December 30, 2026.
+- eMeals supplies weekly menus and builds the shopping list from the recipes you pick. It costs as low as $4.99 a month on a 12-month subscription after a 14-day free trial.
+- Eat This Much generates plans around nutrition targets. Week planning and the automatic grocery list are Premium features at $5 a month with an annual subscription.
+- Samsung Food is free to download. Its App Store listing describes weekly meal plans and shopping lists along with filters for 14 diets.
+- Plan to Eat organizes recipes you save into a calendar and a grocery list. It is $5.95 a month or $49 a year after a 14-day trial.
+- Paper works too, and so does the notes or reminders app already on your phone.
+
+## Where PlanMyPlate fits and where it does not
+
+PlanMyPlate is our app for iPhone, iPad and Android. It shows the week as seven days with a dinner on each, and a month view shows the weeks ahead. Each dinner you plan adds its ingredients to that week's grocery list, which is grouped by store section and can be used at any store. Planning, grocery lists and sharing are free.
+It is weaker than Meals Hub in several ways. It has about 200 built-in meals against a catalogue described as thousands of recipes. It has no diet or allergy settings and no nutrition data. It has no web app and no way to send the list to a store's cart.
+The free version holds 30 of your own meals and 3 recipe imports. Premium adds Auto-plan and recipe fill and removes both limits. It was $4.99 a month or $34.99 a year on the US App Store on the date above, with a 7-day free trial for new subscribers.
+PlanMyPlate is not affiliated with Mealime, Albertsons Companies or any other product named on this page.
+
+## Common questions
+
+- Is Meals Hub the same as Mealime? It is a different product that holds Mealime's recipes. The notice says the same core team supports it, and you reach it inside an Albertsons Companies store app.
+- Will I be charged again for Mealime Pro? Mealime's notice says Pro subscribers would not be charged any further subscription fees before the shutdown. It does not mention refunds for earlier payments.
+- Can I get my Mealime data back? Mealime's notice says all personal data would be deleted when the app shut down. It names no way to export or restore an account.
